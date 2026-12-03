@@ -1,9 +1,9 @@
 {
- "date": "2026-12-01",
- "result": "queued_unverified",
- "reason": "poster sent, reel queued",
+ "date": "2026-12-02",
+ "result": "posted",
+ "reason": "",
  "poster": "sent",
- "reel": "queued",
- "run": "https://github.com/NewCoderInc/panamalive-daily/actions/runs/46768552004",
- "at": "2026-12-01T23:29:37Z"
+ "reel": "sent",
+ "run": "https://github.com/NewCoderInc/panamalive-daily/actions/runs/47035374789",
+ "at": "2026-12-03T04:35:36Z"
 }
