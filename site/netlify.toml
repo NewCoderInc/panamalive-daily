@@ -1,0 +1,21 @@
+# PanamaLive.Ai — the weekly page plus the rooftop vote endpoint.
+#
+# Netlify's "Base directory" for this project is `site`, so every path below is
+# relative to this folder.
+#
+# `publish = "."` ships this folder as-is: the page is a single self-contained
+# index.html, so there is nothing to compile. The only dynamic piece is the vote
+# counter, a Netlify Function backed by Netlify Blobs.
+#
+# `ignore` is the important line. CI in this repo commits to main every day
+# ("Daily post status for …") and those commits do not touch the site. Without
+# this, each one would trigger a pointless rebuild and a new deploy id. The
+# command exits 0 — "ignore this build" — when nothing under site/ changed.
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+  ignore = "git diff --quiet HEAD^ HEAD -- ."
+
+[functions]
+  node_bundler = "esbuild"
