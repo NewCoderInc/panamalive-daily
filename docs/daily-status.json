@@ -1,9 +1,9 @@
 {
- "date": "2026-12-08",
- "result": "skipped",
- "reason": "no events on panamalive.ai for this date",
- "poster": "none",
- "reel": "none",
- "run": "https://github.com/NewCoderInc/panamalive-daily/actions/runs/48101425295",
- "at": "2026-12-08T16:05:46Z"
+ "date": "2026-12-10",
+ "result": "posted",
+ "reason": "",
+ "poster": "sent",
+ "reel": "sent",
+ "run": "https://github.com/NewCoderInc/panamalive-daily/actions/runs/48639758954",
+ "at": "2026-12-10T20:35:35Z"
 }
