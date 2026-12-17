@@ -178,7 +178,11 @@ def day(acc,date,name,rows):
     return 'vinyl',acc,b
 def cover(H,wk):
     acc='#ff2e7e'; b=Blk(); b.pill(wk["range"],acc)
-    b.text("PTY LIVE",HB,190,WHITE,1,1.04); b.text("MIX",HB,230,hx('#ffb020'),1,1.1); b.rule(acc)
+    b.text("PTY LIVE",HB,190,WHITE,1,1.04); b.text("MIX",HB,230,hx('#ffb020'),1,1.1)
+    if wk.get("edition"):
+        # A one-off name for a special week, e.g. "Holiday Edition".
+        b.text(wk["edition"].upper(),HB,92,hx('#ff2e7e'),1,1.15)
+    b.rule(acc)
     b.text(TXT[LG]['week'],RB,60,WHITE,1,1.25); b.text(TXT[LG]['city'],RR,50,(255,255,255,225),1,1.4)
     b.text(wk["cover_sub_reel"] if H>1500 else wk["cover_sub_carousel"],RR,46,(255,255,255,205),2,1.3)
     return 'vinyl',acc,b

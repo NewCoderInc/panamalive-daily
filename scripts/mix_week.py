@@ -446,6 +446,8 @@ def main():
     ap.add_argument("--date", required=True, help="first day to include, YYYY-MM-DD (Panama)")
     ap.add_argument("--out", default="build/week.json")
     ap.add_argument("--caption", default="build/caption.txt")
+    ap.add_argument("--edition", default="", help='one-off cover line, e.g. "Holiday Edition"')
+    ap.add_argument("--edition-es", default="", help="the same line for the Spanish half")
     a = ap.parse_args()
 
     rows, tx = load(a)
@@ -457,6 +459,18 @@ def main():
     # The same week again in Spanish: the reel and the carousel run through
     # every slide in English, then every slide in Spanish.
     wk["es"] = build(rows, tx, a.date, "es")[0][0]
+    if not a.edition:
+        # docs/mix/editions.json names one-off editions by first day, e.g.
+        # {"2026-12-17": {"en": "Holiday Edition", "es": "Edición de Fiestas"}}.
+        # Only that week gets the line; every other week is unchanged.
+        ed = pathlib.Path(__file__).resolve().parent.parent / "docs" / "mix" / "editions.json"
+        if ed.exists():
+            hit = json.loads(ed.read_text(encoding="utf-8")).get(a.date) or {}
+            a.edition, a.edition_es = hit.get("en", ""), hit.get("es", "")
+    if a.edition:
+        wk["edition"] = a.edition
+        wk["es"]["edition"] = a.edition_es or a.edition
+        caption = caption.replace("PTY Live Mix", "PTY Live Mix — " + a.edition, 1)
     if len(caption) > 2200 or caption.count("#") != 5:
         sys.exit("caption is malformed: %d chars, %d hashtags" % (len(caption), caption.count("#")))
     for p, body in ((a.out, json.dumps(wk, ensure_ascii=False, indent=1)), (a.caption, caption)):
