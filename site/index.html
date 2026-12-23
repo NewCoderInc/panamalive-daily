@@ -648,13 +648,13 @@ html{scroll-behavior:smooth}
     <button type="button" data-lang="es" aria-pressed="false">ES</button>
   </div>
   <span class="kicker">PTY LIVE WEEK'S EVENTS</span>
-  <h1>What's on in <em>Panama City</em><br>Dec 17–23, 2026</h1>
+  <h1>What's on in <em>Panama City</em><br>Dec 24–30, 2026</h1>
   <p class="dek">Live music, culture, nightlife and networking across Casco Viejo, Bella Vista, Obarrio, Albrook, Ancón and Amador. All times America/Panama.</p>
   <div class="stats">
     <span><b id="stTotal">0</b> events</span>
     <span><b id="stFree">0</b> free</span>
     <span><b id="stPick">0</b> editor's picks</span>
-    <span id="stCompiled">Compiled <b>Thu Dec 17, 2026</b></span>
+    <span id="stCompiled">Compiled <b data-en="Wed Dec 23, 2026" data-es="mié 23 dic, 2026">Wed Dec 23, 2026</b></span>
     <span id="stContact">Contact us via Email: <a href="mailto:Info@PanamaLive.AI">Info@PanamaLive.AI</a></span>
   </div>
 </header>
@@ -779,7 +779,23 @@ html{scroll-behavior:smooth}
 (function(){
 const EVENTS = [
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
+  "t": "12:00",
+  "title": "Furia X-Mas Eve",
+  "venue": "Furia",
+  "addr": "PH La Trona, Calle Rogelio Alfaro, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "Gratis a $20",
+  "pick": false,
+  "free": true,
+  "verify": false,
+  "desc": "",
+  "note": "",
+  "src": "MiEventos",
+  "url": ""
+ },
+ {
+  "d": "2026-12-24",
   "t": "12:00",
   "title": "Casco on Ice",
   "venue": "Plaza Boyacá, Casco Antiguo",
@@ -789,13 +805,13 @@ const EVENTS = [
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m.",
+  "desc": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m. El horario de los días feriados no ha sido publicado; confirma antes de ir.",
   "note": "Precio no publicado",
   "src": "holacasco.com",
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": "12:00",
   "title": "Happy Local Market",
   "venue": "Plaza Catedral, Casco Antiguo",
@@ -805,53 +821,37 @@ const EVENTS = [
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo.",
+  "desc": "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo. El horario de los días feriados no ha sido publicado; confirma antes de ir.",
   "note": "Precio no publicado",
   "src": "holacasco.com",
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-17",
-  "t": "12:00",
-  "title": "Pista de Patinaje: La Ruta del Tiempo",
-  "venue": "Town Center CDE",
-  "addr": "Puente Central, Nivel M3, Town Center CDE, Panamá",
-  "cat": "Community",
-  "price": "$7 general + ITBMS y cargos",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "¡Deslízate hacia la magia de la Navidad! Abre de 12:00 m.d. a 8:00 p.m.; se entra a cualquier hora dentro de ese horario.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "18:00",
-  "title": "Antes Muerta Que Arrugada",
-  "venue": "Teatro ABA",
-  "addr": "Vía Transístmica, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. Reservas 6615-2444.",
-  "note": "",
-  "src": "Teatro ABA",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "18:00",
-  "title": "Blackout: Edición Navidad",
-  "venue": "Social Experiences & Bar",
-  "addr": "Calle 47 Este, Ciudad de Panamá",
+  "d": "2026-12-24",
+  "t": "20:00",
+  "title": "La gran fiesta de los venezolanos en Panamá",
+  "venue": "Vybra Eventos",
+  "addr": "Vía Fernández de Córdoba, Ciudad de Panamá",
   "cat": "Nightlife",
-  "price": "$8 a $15",
+  "price": "Desde $17",
   "pick": false,
   "free": false,
+  "verify": false,
+  "desc": "Del 24 al 25 de diciembre.",
+  "note": "",
+  "src": "agendapanama.co",
+  "url": ""
+ },
+ {
+  "d": "2026-12-24",
+  "t": "22:00",
+  "title": "Xmas Party Hasta el Amanecer — DJ Joshua",
+  "venue": "Terraplén Rooftop",
+  "addr": "Edificio Brand Experience, Casco Antiguo, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "Gratis a $10",
+  "pick": false,
+  "free": true,
   "verify": false,
   "desc": "",
   "note": "",
@@ -859,92 +859,28 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-17",
-  "t": "18:00",
-  "title": "La Naviband",
-  "venue": "Plaza Ciudad del Saber",
-  "addr": "Ciudad del Saber, Clayton, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "Gratis",
-  "pick": true,
+  "d": "2026-12-24",
+  "t": "23:00",
+  "title": "Magic Christmas",
+  "venue": "Pa Vacilar Panamá",
+  "addr": "Calle de Teatro Amador, Casco Antiguo, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "Gratis a $20",
+  "pick": false,
   "free": true,
   "verify": false,
-  "desc": "Villancicos a ritmo de tambor para toda la familia, cerrando el año como se celebra en Luna Llena.",
-  "note": "",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "18:30",
-  "title": "Vitral: Christmas Edition",
-  "venue": "SR Hop Tap House",
-  "addr": "SR Hop Tap House, Ciudad de Panamá",
-  "cat": "Culture",
-  "price": "Desde $35",
-  "pick": false,
-  "free": false,
-  "verify": false,
   "desc": "",
   "note": "",
-  "src": "agendapanama.co",
+  "src": "MiEventos",
   "url": ""
  },
  {
-  "d": "2026-12-17",
-  "t": "19:00",
-  "title": "The Poetry Spot",
-  "venue": "T'Chaka La Guarida del Cangrejo, Mini Mall El Cangrejo",
-  "addr": "Calle Eusebio A. Morales, El Cangrejo, Ciudad de Panamá",
+  "d": "2026-12-24",
+  "t": "23:00",
+  "title": "Electronic Party en Hotel Riande Urban",
+  "venue": "Riande Urban Hotel",
+  "addr": "Riande Urban Hotel, Ciudad de Panamá",
   "cat": "Nightlife",
-  "price": "—",
-  "pick": true,
-  "free": false,
-  "verify": true,
-  "desc": "Noche semanal de spoken word y micrófono abierto, de 7:00 a 11:00 p.m., con música de DJ Panamá Red.",
-  "note": "Precio no publicado",
-  "src": "@thepoetryspot_panama",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "19:00",
-  "title": "Amor Flamenco, La Duquesa y El Bandolero",
-  "venue": "Teatro Pacific",
-  "addr": "Teatro Pacific, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Precio no publicado",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "Greeicy — Candela World Tour",
-  "venue": "Islas de Atlapa",
-  "addr": "ATLAPA, Vía Israel, Ciudad de Panamá",
-  "cat": "Festivals and Concerts",
-  "price": "Desde $30",
-  "pick": true,
-  "free": false,
-  "verify": false,
-  "desc": "La cantante colombiana Greeicy trae su Candela World Tour a Panamá. Cuatro secciones: Gold desde $39.59, Platinum desde $79.19, VIP desde $105.59 y Lounge desde $131.98.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": "https://ventas.ticketpluspty.com/event/candela-world-tour-i4zwt2"
- },
- {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "Dame Salsa: Edición Navideña",
-  "venue": "Teatro Amador",
-  "addr": "Avenida Central, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
   "price": "Desde $10",
   "pick": false,
   "free": false,
@@ -955,204 +891,60 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "El cuento del Cascanueces",
-  "venue": "Gran Teatro en Círculo",
-  "addr": "Teatro en Círculo, Ciudad de Panamá",
-  "cat": "Theatre",
+  "d": "2026-12-24",
+  "t": "23:45",
+  "title": "Atom by Eclipse: Christmas Eve Party",
+  "venue": "BierGarten",
+  "addr": "Calle Eusebio A. Morales, El Cangrejo, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "$10 a $30",
+  "pick": false,
+  "free": false,
+  "verify": false,
+  "desc": "",
+  "note": "",
+  "src": "MiEventos",
+  "url": ""
+ },
+ {
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Christmas Dinner: All That Glitters",
+  "venue": "Lazotea by Jorge Rausch",
+  "addr": "Casco Antiguo, Ciudad de Panamá",
+  "cat": "Community",
   "price": "—",
   "pick": false,
   "free": false,
   "verify": true,
   "desc": "",
-  "note": "Precio no publicado",
+  "note": "Hora no publicada · Precio no publicado",
   "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "Ruta por Casco",
-  "venue": "Casco Antiguo",
-  "addr": "Casco Antiguo, Ciudad de Panamá",
-  "cat": "Culture",
-  "price": "$12",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "Wild Night: An Exclusive Evening for Ladies",
-  "venue": "Bling Club",
-  "addr": "Frente a Megapolis Outlets, Avenida Balboa, Ciudad de Panamá",
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Navidad Late Night Music",
+  "venue": "The Venue At Soho Mall",
+  "addr": "Soho City Center, Nivel 2, Calle 50, Ciudad de Panamá",
   "cat": "Nightlife",
-  "price": "Desde $20.59",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "'Twas the Week Before Christmas — A Family Affair",
-  "venue": "The Club by American Trade Hotel",
-  "addr": "Plaza Herrera, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "$32.10",
+  "price": "—",
   "pick": true,
   "free": false,
-  "verify": false,
-  "desc": "Espectáculo musical navideño de Sergio Díaz con Judith Lorick, en el club del American Trade Hotel.",
-  "note": "",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "20:00",
-  "title": "Carlos Vallarino y La Mala Maña All Stars: Birthday Edition",
-  "venue": "Rock & Folk",
-  "addr": "Calle 49 Este con Calle Uruguay, Bella Vista, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "$20 preventa",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "21:00",
-  "title": "Live jazz at Les Mecs",
-  "venue": "Les Mecs",
-  "addr": "Calle 74 Este, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
   "verify": true,
-  "desc": "",
-  "note": "Precio no publicado · Patrón semanal, no confirmado para esta fecha",
-  "src": "pty.life",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "22:00",
-  "title": "Reggaetón de los 2000 con DJ Joseph",
-  "venue": "Tío Navaja El Cangrejo",
-  "addr": "Planta Baja, Calle A, El Cangrejo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $10",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "22:00",
-  "title": "Bebiembre Party",
-  "venue": "Terraplén Rooftop",
-  "addr": "Edificio Brand Experience, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $10",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "23:00",
-  "title": "The Boing 26",
-  "venue": "Terraplén Rooftop",
-  "addr": "Edificio Brand Experience, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $10",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": "23:00",
-  "title": "Santana Ladies Claus — DJ Dímelo Ache",
-  "venue": "El Viejo Santana",
-  "addr": "Calle 12 Este, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $20",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": null,
-  "title": "DJs at Altabar",
-  "venue": "Altabar",
-  "addr": "Calle Uruguay, Bella Vista, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "One of Panama's hottest dance clubs, Altabar has DJs from Wednesday to Saturday.",
-  "note": "Hora no publicada · Precio no publicado · Patrón semanal, no confirmado para esta fecha",
-  "src": "Fodor's",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": null,
-  "title": "Los patrones de la cumbia",
-  "venue": "Fantástic Casino Plaza Tocumen",
-  "addr": "Local 1, Av. Domingo Díaz, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "El listado del organizador dice «hora por confirmar», así que no se publica hora de inicio.",
+  "desc": "Noche de electrónica en dos escenarios, con Kotoe en el main stage, Charles Bell B2B Gerard R, SILMAN y KEENE. Puertas 11:59 p.m. La agenda lo lista siete veces con títulos distintos; es una sola noche.",
   "note": "Hora no publicada · Precio no publicado",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/navidad-late-night-music-c10bead7-bccb-4aab-9dba-ee89b8be40f4"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": null,
-  "title": "Eliaz: Una Canción a la Vez — Live Showcase",
-  "venue": "Rock & Folk",
-  "addr": "Calle 49 Este con Calle Uruguay, Bella Vista, Ciudad de Panamá",
-  "cat": "Live Music",
+  "title": "Jingle Bell Modafoka",
+  "venue": "Aurora At Soho Mall",
+  "addr": "Soho City Center, Nivel 2, Calle 50, Ciudad de Panamá",
+  "cat": "Nightlife",
   "price": "—",
   "pick": false,
   "free": false,
@@ -1160,62 +952,78 @@ const EVENTS = [
   "desc": "",
   "note": "Hora no publicada · Precio no publicado",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/jingle-bell-modafoka-4c54c478-6c94-4771-8613-4cc90e143618"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": null,
-  "title": "367 Panamá en concierto",
-  "venue": "El Ñeque Taproom",
-  "addr": "El Ñeque Taproom, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "Gratis",
+  "title": "Wonderland: The Last Dance",
+  "venue": "Salvaje Panamá",
+  "addr": "Salvaje, Costa del Este, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "—",
   "pick": false,
-  "free": true,
+  "free": false,
+  "verify": true,
+  "desc": "",
+  "note": "Hora no publicada · Precio no publicado",
+  "src": "Vamos",
+  "url": "https://www.vamoseventos.com/event/wonderland-the-last-dance-2994abc3-aea9-4de8-b72b-836dcaa19a07"
+ },
+ {
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Christmas Dinner en El Enemigo",
+  "venue": "El Enemigo",
+  "addr": "Avenida Central, San Felipe, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "$75",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "Menú de tres tiempos, música en vivo y DJ.",
+  "note": "Hora no publicada",
+  "src": "Vamos",
+  "url": "https://www.vamoseventos.com/event/christmas-dinner-34183302-a769-4160-a58b-63ffaa63fb4b"
+ },
+ {
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Cena de Navidad en el Hotel El Panamá",
+  "venue": "Salón Bella Vista, Hotel El Panamá",
+  "addr": "Vía España, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "—",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "La agenda lo lista también como La Magia de la Navidad y Celebra la Magia de la Navidad, con precios distintos ($50 y $52), así que no se publica precio.",
+  "note": "Hora no publicada · Precio no publicado",
+  "src": "Vamos",
+  "url": "https://www.vamoseventos.com/event/cena-de-navidad-03c604a5-6c2f-4cba-aebc-9f06e6853e7f"
+ },
+ {
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Cena Navideña y Celebración de Año Nuevo",
+  "venue": "AC Hotel Panamá",
+  "addr": "AC Hotel Panamá, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "$35",
+  "pick": false,
+  "free": false,
   "verify": true,
   "desc": "",
   "note": "Hora no publicada",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/cena-navidena-y-celebracion-de-ano-nuevo-97a29081-9a55-448e-9a33-528aff61d04b"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": null,
-  "title": "Pintas y Plenas",
-  "venue": "Cervecería Feroz",
-  "addr": "Cervecería Feroz, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": null,
-  "title": "Jhonathan Chávez y Los Triunfadores",
-  "venue": "Lelolay",
-  "addr": "Lelolay, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-17",
-  "t": null,
-  "title": "Un Regalo al Niño Dios",
-  "venue": "Parroquia San Lucas",
-  "addr": "Parroquia San Lucas, Ciudad de Panamá",
+  "title": "Cena de Nochebuena en Marula",
+  "venue": "Marula Cocina Boutique",
+  "addr": "Marula Cocina Boutique, Ciudad de Panamá",
   "cat": "Community",
   "price": "—",
   "pick": false,
@@ -1224,46 +1032,78 @@ const EVENTS = [
   "desc": "",
   "note": "Hora no publicada · Precio no publicado",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/cena-de-nochebuena-ec07e8fd-d2da-4b5c-9881-2af8f6c53812"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": null,
-  "title": "Rumba Navideña",
-  "venue": "Renaissance Hotel",
-  "addr": "Renaissance Hotel, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "$28",
+  "title": "Mercadito Navideño",
+  "venue": "Soho City Center",
+  "addr": "Soho City Center, Calle 50, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "—",
   "pick": false,
   "free": false,
   "verify": true,
   "desc": "",
-  "note": "Hora no publicada",
+  "note": "Hora no publicada · Precio no publicado",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/mercadito-navideno-db0d67fe-5926-42fb-b763-bc1c1cc7ea91"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": null,
-  "title": "After Party Oficial de Greeicy",
-  "venue": "Terraplén Rooftop",
-  "addr": "Edificio Brand Experience, Casco Antiguo, Ciudad de Panamá",
+  "title": "Holy Day Christmas",
+  "venue": "Vive Casco Viejo",
+  "addr": "Avenida A, Casco Antiguo, Ciudad de Panamá",
   "cat": "Nightlife",
   "price": "Gratis",
   "pick": false,
   "free": true,
   "verify": true,
-  "desc": "",
+  "desc": "Open bar toda la noche, según el propio listado.",
   "note": "Hora no publicada",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/holy-day-christmas-9c61b6da-b221-4c22-8e6e-35d4f38fe2df"
  },
  {
-  "d": "2026-12-17",
+  "d": "2026-12-24",
   "t": null,
-  "title": "Karaoke Otaku: Edición de Navidad",
-  "venue": "Perezoso Taproom",
-  "addr": "Perezoso Taproom, Ciudad de Panamá",
+  "title": "Lawless Christmas",
+  "venue": "Casa Catedral",
+  "addr": "Calle 5a Oeste, Casco Antiguo, Ciudad de Panamá",
+  "cat": "Live Music",
+  "price": "$5",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "Presentaciones en vivo de Andiex y varios DJs.",
+  "note": "Hora no publicada",
+  "src": "Vamos",
+  "url": "https://www.vamoseventos.com/event/lawless-christmas-c53b7640-386a-4eb7-b23b-1c7fcc5f3067"
+ },
+ {
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Xmas Party en Piano Bar",
+  "venue": "Piano Bar Panamá",
+  "addr": "PH La Trona, Calle Rogelio Alfaro, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "—",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "Con el DJ residente Ángel; el listado anuncia open gin y Cavarosa para ellas de 12:00 m.n. a 3:00 a.m.",
+  "note": "Hora no publicada · Precio no publicado",
+  "src": "Vamos",
+  "url": "https://www.vamoseventos.com/event/xmas-party-70b98844-1482-4730-98fa-788225cd183e"
+ },
+ {
+  "d": "2026-12-24",
+  "t": null,
+  "title": "Negroni Night en The 1920 Speakeasy",
+  "venue": "The 1920 Speakeasy",
+  "addr": "The 1920 Speakeasy, Ciudad de Panamá",
   "cat": "Nightlife",
   "price": "—",
   "pick": false,
@@ -1272,10 +1112,10 @@ const EVENTS = [
   "desc": "",
   "note": "Hora no publicada · Precio no publicado",
   "src": "Vamos",
-  "url": ""
+  "url": "https://www.vamoseventos.com/event/negroni-night-the-1920-speakeasy-bdd88530-126b-4588-b299-8797ccf00b8f"
  },
  {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "12:00",
   "title": "Casco on Ice",
   "venue": "Plaza Boyacá, Casco Antiguo",
@@ -1285,13 +1125,13 @@ const EVENTS = [
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m.",
+  "desc": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m. El horario de los días feriados no ha sido publicado; confirma antes de ir.",
   "note": "Precio no publicado",
   "src": "holacasco.com",
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "12:00",
   "title": "Happy Local Market",
   "venue": "Plaza Catedral, Casco Antiguo",
@@ -1301,181 +1141,37 @@ const EVENTS = [
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo.",
+  "desc": "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo. El horario de los días feriados no ha sido publicado; confirma antes de ir.",
   "note": "Precio no publicado",
   "src": "holacasco.com",
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-18",
-  "t": "12:00",
-  "title": "Pista de Patinaje: La Ruta del Tiempo",
-  "venue": "Town Center CDE",
-  "addr": "Puente Central, Nivel M3, Town Center CDE, Panamá",
-  "cat": "Community",
-  "price": "$7 general + ITBMS y cargos",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "¡Deslízate hacia la magia de la Navidad! Abre de 12:00 m.d. a 8:00 p.m.; se entra a cualquier hora dentro de ese horario.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "15:00",
-  "title": "Bazar de Emprendedores y Servicios",
-  "venue": "Isla Perico, Amador",
-  "addr": "Isla Perico, Calzada de Amador, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Del 18 al 20 de diciembre.",
-  "note": "Precio no publicado",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "17:30",
-  "title": "Concierto Navideño en el Este",
-  "venue": "Parque Segunda Rotonda, La Siesta de Tocumen",
-  "addr": "La Siesta de Tocumen, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Concierto navideño de la Alcaldía de Panamá.",
-  "note": "Precio no publicado",
-  "src": "telemetro.com",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "18:00",
-  "title": "Antes Muerta Que Arrugada",
-  "venue": "Teatro ABA",
-  "addr": "Vía Transístmica, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. Reservas 6615-2444.",
-  "note": "",
-  "src": "Teatro ABA",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "19:00",
-  "title": "Orquesta Sinfónica Nacional: Gira de Navidad",
-  "venue": "Soho City Center",
-  "addr": "Soho City Center, Calle 50, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "Gratis",
-  "pick": true,
-  "free": true,
-  "verify": false,
-  "desc": "Concierto navideño gratuito de la Orquesta Sinfónica Nacional, dentro de su Gira de Navidad 2026.",
-  "note": "",
-  "src": "MiCultura (vía ellas.pa)",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "19:00",
-  "title": "Ricardo Rodríguez en Hosanna Church",
-  "venue": "Hosanna Church",
-  "addr": "Hosanna Church, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Precio no publicado",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "19:00",
-  "title": "Friday jazz at Las Bóvedas",
-  "venue": "Las Bóvedas",
-  "addr": "Plaza de Francia, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Often features live jazz on Friday night.",
-  "note": "Precio no publicado · Patrón semanal, no confirmado para esta fecha",
-  "src": "Fodor's",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "20:00",
-  "title": "Vargas Band: Rocking Christmas Night",
-  "venue": "Teatro Escondido",
-  "addr": "Teatro Escondido, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
+  "title": "Navidad con Samy & Sandra Sandoval",
+  "venue": "Mi Pueblito Interiorano",
+  "addr": "Mi Pueblito, Avenida de los Mártires, Ciudad de Panamá",
+  "cat": "Festivals and Concerts",
+  "price": "General $12 + cargos (fase lanzamiento) · 2x1 $15",
   "pick": true,
   "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "21:00",
-  "title": "Cowboy Christmas Party",
-  "venue": "Teatro Amador",
-  "addr": "Calle 11 Este, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $10",
-  "pick": false,
-  "free": true,
   "verify": false,
-  "desc": "Open bar de 9:00 p.m. a 3:00 a.m.",
+  "desc": "Los Patrones de la Cumbia en Mi Pueblito, de 8:00 p.m. a 4:00 a.m. La fase de lanzamiento sube a $17.25 después.",
   "note": "",
   "src": "MiEventos",
   "url": ""
  },
  {
-  "d": "2026-12-18",
-  "t": "21:00",
-  "title": "Why? Christmas",
-  "venue": "Bling Club",
-  "addr": "Frente a Megapolis Outlets, Avenida Balboa, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $35",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "22:00",
-  "title": "Black Xmas: Dancehall Bashment",
-  "venue": "Mamba Casco Antiguo",
-  "addr": "Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $15",
-  "pick": false,
-  "free": true,
+  "title": "Christmas Party — Kafu Banton, Anyuri y Anubikiss",
+  "venue": "La Rosalía",
+  "addr": "Downtown Amador, Ciudad de Panamá",
+  "cat": "Live Music",
+  "price": "$10 a $20",
+  "pick": true,
+  "free": false,
   "verify": false,
   "desc": "",
   "note": "",
@@ -1483,13 +1179,13 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "22:00",
-  "title": "Road Christmas Chill 2k26",
+  "title": "Chill XMas Party 2k26",
   "venue": "Discoteca Chill Out",
   "addr": "Discoteca Chill Out, Ciudad de Panamá",
   "cat": "Nightlife",
-  "price": "$5",
+  "price": "$7 a $10",
   "pick": false,
   "free": false,
   "verify": false,
@@ -1499,45 +1195,13 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "22:00",
-  "title": "Friday Hop",
-  "venue": "Downtown Amador",
-  "addr": "Avenida Amador, Ciudad de Panamá",
+  "title": "Furia Christmas Special",
+  "venue": "Furia",
+  "addr": "PH La Trona, Calle Rogelio Alfaro, Ciudad de Panamá",
   "cat": "Nightlife",
-  "price": "$15",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "22:00",
-  "title": "Christmas Suite",
-  "venue": "Casa Jaguar",
-  "addr": "Avenida Central España, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $10",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "Fiesta con open bar.",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": "22:00",
-  "title": "R&B y Reggaetón Viejito Party",
-  "venue": "Terraplén Rooftop",
-  "addr": "Edificio Brand Experience, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $10",
+  "price": "Gratis a $20",
   "pick": false,
   "free": true,
   "verify": false,
@@ -1547,9 +1211,9 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": "23:00",
-  "title": "Santana Mamaclaus Party — Anyuri en vivo",
+  "title": "Santana Christmas Party — Jorkan en vivo",
   "venue": "El Viejo Santana",
   "addr": "Calle 12 Este, Casco Antiguo, Ciudad de Panamá",
   "cat": "Live Music",
@@ -1557,301 +1221,29 @@ const EVENTS = [
   "pick": false,
   "free": true,
   "verify": false,
-  "desc": "Open bar de 10:00 p.m. a 2:00 a.m.",
+  "desc": "Open bar de 10:00 p.m. a 2:00 a.m., con DJ Dímelo Ache.",
   "note": "",
   "src": "MiEventos",
   "url": ""
  },
  {
-  "d": "2026-12-18",
+  "d": "2026-12-25",
   "t": null,
-  "title": "Concierto navideño de la Red Nacional de Orquestas y Coros Juveniles",
-  "venue": "Parque Omar",
-  "addr": "Parque Omar, San Francisco, Ciudad de Panamá",
-  "cat": "Live Music",
+  "title": "El Topón de La Pintada",
+  "venue": "La Pintada",
+  "addr": "La Pintada, Coclé",
+  "cat": "Festivals and Concerts",
   "price": "—",
   "pick": false,
   "free": false,
   "verify": true,
   "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "MiCultura (vía metrolibre.com)",
+  "note": "Hora no publicada · Precio no publicado · Fuera de la ciudad de Panamá",
+  "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "DJs at Altabar",
-  "venue": "Altabar",
-  "addr": "Calle Uruguay, Bella Vista, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "One of Panama's hottest dance clubs, Altabar has DJs from Wednesday to Saturday.",
-  "note": "Hora no publicada · Precio no publicado · Patrón semanal, no confirmado para esta fecha",
-  "src": "Fodor's",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Salsa bands at Platea",
-  "venue": "Platea",
-  "addr": "Calle 1a, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "The club, open only on Friday and Saturday nights, books hot salsa bands.",
-  "note": "Hora no publicada · Precio no publicado · Patrón semanal, no confirmado para esta fecha",
-  "src": "Fodor's",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Cuentos y Cuerdas con Kafu Banton",
-  "venue": "La Manzana Panamá",
-  "addr": "La Manzana, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": true,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "El Roockie Unplugged",
-  "venue": "Diva Tropical",
-  "addr": "Diva Tropical, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "$10",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "La Colectiva en Vivo",
-  "venue": "Casa 25",
-  "addr": "Casa 25, Calle Enrique Genzier, El Cangrejo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "$10",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Amanecer Gaitero en las Alturas",
-  "venue": "El Faro del Casco Antiguo",
-  "addr": "Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "$5",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Rueda de Tambores",
-  "venue": "El Boticario",
-  "addr": "El Boticario, Ciudad de Panamá",
-  "cat": "Culture",
-  "price": "$10",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Jhonathan Chávez",
-  "venue": "Plaza Terminal VIP",
-  "addr": "Plaza Terminal VIP, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "$8",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Asalto Navideño",
-  "venue": "Royal Casino",
-  "addr": "Royal Casino, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "Gratis",
-  "pick": false,
-  "free": true,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Naviferia",
-  "venue": "Plaza Porras",
-  "addr": "Plaza Porras, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Malportados Christmas",
-  "venue": "Vive Casco Viejo",
-  "addr": "Avenida A, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Santa Tentación",
-  "venue": "KAOS Club Panamá",
-  "addr": "Calle 7a Este, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis",
-  "pick": false,
-  "free": true,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Gran Rumba Navideña After Office",
-  "venue": "Latitude 47",
-  "addr": "Latitude 47, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "$19.95",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Official Passa Passa Dancehall Party",
-  "venue": "Casa Club 876",
-  "addr": "Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "$10",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "ASERE White Party",
-  "venue": "Delirio Habanero",
-  "addr": "Delirio Habanero, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "$10",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Bebiembre Party Vol. 2",
-  "venue": "Furia",
-  "addr": "PH La Trona, Calle Rogelio Alfaro, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-18",
-  "t": null,
-  "title": "Reggaetón Viejito Party",
-  "venue": "Piano Bar Panamá",
-  "addr": "PH La Trona, Calle Rogelio Alfaro, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "Vamos",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": "11:00",
   "title": "El Tamborilero",
   "venue": "Teatro ABA",
@@ -1867,23 +1259,7 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-19",
-  "t": "11:00",
-  "title": "Yoga & Brunch",
-  "venue": "Terrazas Santa María Plaza",
-  "addr": "Terrazas Santa María Plaza, piso 1, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "Gratis",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": "12:00",
   "title": "Casco on Ice",
   "venue": "Plaza Boyacá, Casco Antiguo",
@@ -1899,7 +1275,7 @@ const EVENTS = [
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": "12:00",
   "title": "Happy Local Market",
   "venue": "Plaza Catedral, Casco Antiguo",
@@ -1915,39 +1291,7 @@ const EVENTS = [
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-19",
-  "t": "12:00",
-  "title": "Pista de Patinaje: La Ruta del Tiempo",
-  "venue": "Town Center CDE",
-  "addr": "Puente Central, Nivel M3, Town Center CDE, Panamá",
-  "cat": "Community",
-  "price": "$7 general + ITBMS y cargos",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "¡Deslízate hacia la magia de la Navidad! Abre de 12:00 m.d. a 8:00 p.m.; se entra a cualquier hora dentro de ese horario.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
-  "t": "13:00",
-  "title": "Alquimia Market",
-  "venue": "Calle Uruguay",
-  "addr": "Calle Uruguay, Bella Vista, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "Gratis a $3.75",
-  "pick": false,
-  "free": true,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": "13:00",
   "title": "Buceo navideño en el Biomuseo",
   "venue": "Biomuseo, Amador",
@@ -1963,167 +1307,71 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-19",
-  "t": "14:00",
-  "title": "Santa Fest",
-  "venue": "Boquete",
-  "addr": "Boquete, Chiriquí",
-  "cat": "Festivals and Concerts",
-  "price": "$20",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "",
-  "note": "Fuera de la ciudad de Panamá",
-  "src": "MiEventos",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
-  "t": "16:00",
-  "title": "Antes Muerta Que Arrugada",
-  "venue": "Teatro ABA",
-  "addr": "Vía Transístmica, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "Comedia en el Teatro ABA. Funciones a las 4:00, 6:00 y 8:00 p.m. Reservas 6615-2444.",
-  "note": "",
-  "src": "Teatro ABA",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
-  "t": "17:00",
-  "title": "Concierto Navideño Parque Norte",
-  "venue": "Parque Norte",
-  "addr": "Parque Norte, Ciudad de Panamá",
-  "cat": "Live Music",
+  "d": "2026-12-26",
+  "t": "15:00",
+  "title": "Bazar de Emprendedores y Servicios",
+  "venue": "Isla Perico, Amador",
+  "addr": "Isla Perico, Calzada de Amador, Ciudad de Panamá",
+  "cat": "Community",
   "price": "—",
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Concierto navideño de la Alcaldía de Panamá.",
+  "desc": "Del 25 al 27 de diciembre.",
   "note": "Precio no publicado",
-  "src": "telemetro.com",
+  "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-19",
-  "t": "18:00",
-  "title": "The Grinch Pre-Christmas",
-  "venue": "Vive Casco Viejo",
-  "addr": "Avenida A, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Nightlife",
-  "price": "Gratis a $7",
+  "d": "2026-12-26",
+  "t": "21:00",
+  "title": "Sabor de Marieta",
+  "venue": "Social Experiences & Bar",
+  "addr": "Calle 47 Este, Ciudad de Panamá",
+  "cat": "Live Music",
+  "price": "Gratis",
   "pick": false,
   "free": true,
   "verify": false,
-  "desc": "Open bar de 6:00 p.m. a medianoche.",
+  "desc": "",
   "note": "",
   "src": "MiEventos",
   "url": ""
  },
  {
-  "d": "2026-12-19",
-  "t": "19:00",
-  "title": "Candle Sessions: Navidad Mágica",
-  "venue": "Hotel Plaza Herrera",
-  "addr": "Plaza Herrera, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "Desde $35",
+  "d": "2026-12-26",
+  "t": "22:00",
+  "title": "The Last Night 2k26",
+  "venue": "Discoteca Chill Out",
+  "addr": "Discoteca Chill Out, Ciudad de Panamá",
+  "cat": "Nightlife",
+  "price": "Gratis a $5",
   "pick": false,
-  "free": false,
+  "free": true,
   "verify": false,
   "desc": "",
   "note": "",
-  "src": "agendapanama.co",
+  "src": "MiEventos",
   "url": ""
  },
  {
-  "d": "2026-12-19",
-  "t": "19:00",
-  "title": "Home Run Derby",
-  "venue": "Estadio Mariano Rivera",
-  "addr": "Estadio Mariano Rivera, La Chorrera",
-  "cat": "Sport",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Precio no publicado · Fuera de la ciudad de Panamá",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
-  "t": "21:00",
-  "title": "Live on Stage: Paulo Soto Band",
-  "venue": "Bodega Umami",
-  "addr": "Panama City",
-  "cat": "Live Music",
-  "price": "$15 preventa con reserva · $20 en la puerta",
-  "pick": true,
-  "free": false,
-  "verify": false,
-  "desc": "Soul, R&B y funk con la Paulo Soto Band y Victor Hill en la voz. Reservas 6155-0398.",
-  "note": "",
-  "src": "@umamibodegamusicclub",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
-  "t": "21:00",
-  "title": "LAVIERY en Cervecería Central Taproom",
-  "venue": "Cervecería Central Taproom",
-  "addr": "Cervecería Central Taproom, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "",
-  "note": "Precio no publicado",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": null,
-  "title": "El Cascanueces — Ballet Nacional de Panamá",
-  "venue": "Catedral Basílica Santa María la Antigua",
-  "addr": "Plaza de la Independencia, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "—",
+  "title": "Fonseca 2026",
+  "venue": "The Buenaventura Golf & Beach Resort",
+  "addr": "Buenaventura, Río Hato, Coclé",
+  "cat": "Festivals and Concerts",
+  "price": "AGOTADO",
   "pick": true,
   "free": false,
   "verify": true,
-  "desc": "Presentación del Ballet Nacional de Panamá dentro de la agenda navideña del Ministerio de Cultura.",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "MiCultura (vía metrolibre.com)",
-  "url": ""
+  "desc": "AGOTADO: eticket.pa marca el concierto como agotado. La propia página del vendedor imprime dos horas distintas — 7:00 p.m. en el encabezado y 9:00 p.m. en el detalle — así que no se publica hora de inicio.",
+  "note": "Hora no publicada · Fuera de la ciudad de Panamá",
+  "src": "eticket.pa",
+  "url": "https://www.eticket.pa/masinformacion.aspx?idevento=1742"
  },
  {
-  "d": "2026-12-19",
-  "t": null,
-  "title": "Candlelight by Fever",
-  "venue": "Teatro Amador",
-  "addr": "Avenida Central, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Conciertos a la luz de las velas en el Teatro Amador, presentados por Fever.",
-  "note": "Hora no publicada · Precio no publicado",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": null,
   "title": "DJs at Altabar",
   "venue": "Altabar",
@@ -2139,7 +1387,7 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": null,
   "title": "Salsa bands at Platea",
   "venue": "Platea",
@@ -2155,7 +1403,7 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-19",
+  "d": "2026-12-26",
   "t": null,
   "title": "Saturday salsa at Las Bóvedas",
   "venue": "Las Bóvedas",
@@ -2171,23 +1419,39 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-20",
-  "t": "10:00",
-  "title": "Feria Familiar Parque Omar",
-  "venue": "Parque Omar",
-  "addr": "Parque Omar, San Francisco, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "—",
+  "d": "2026-12-26",
+  "t": null,
+  "title": "Rebeldía Tour — Chitré",
+  "venue": "Estacionamiento del Centro de Convenciones Azuero",
+  "addr": "Chitré, Herrera",
+  "cat": "Festivals and Concerts",
+  "price": "$5",
   "pick": false,
   "free": false,
   "verify": true,
   "desc": "",
-  "note": "Precio no publicado",
+  "note": "Hora no publicada · Fuera de la ciudad de Panamá",
+  "src": "Ticketplus (ventas.ticketpluspty.com)",
+  "url": "https://ventas.ticketpluspty.com/event/rebeldia-tour-chitre-nf5by6"
+ },
+ {
+  "d": "2026-12-27",
+  "t": "10:00",
+  "title": "Bye Bye 2026",
+  "venue": "Bikini Beach Club",
+  "addr": "Nueva Gorgona, Panamá Oeste",
+  "cat": "Nightlife",
+  "price": "Desde $16.50",
+  "pick": false,
+  "free": false,
+  "verify": false,
+  "desc": "Del 27 al 28 de diciembre.",
+  "note": "Fuera de la ciudad de Panamá",
   "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-20",
+  "d": "2026-12-27",
   "t": "11:00",
   "title": "El Tamborilero",
   "venue": "Teatro ABA",
@@ -2203,7 +1467,23 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-20",
+  "d": "2026-12-27",
+  "t": "12:00",
+  "title": "Casco Peatonal",
+  "venue": "Casco Antiguo",
+  "addr": "Casco Antiguo, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "—",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "Calles peatonales en el Casco Antiguo, programa de la Alcaldía de Panamá.",
+  "note": "Precio no publicado",
+  "src": "telemetro.com",
+  "url": ""
+ },
+ {
+  "d": "2026-12-27",
   "t": "12:00",
   "title": "Casco on Ice",
   "venue": "Plaza Boyacá, Casco Antiguo",
@@ -2219,7 +1499,7 @@ const EVENTS = [
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-20",
+  "d": "2026-12-27",
   "t": "12:00",
   "title": "Happy Local Market",
   "venue": "Plaza Catedral, Casco Antiguo",
@@ -2235,39 +1515,7 @@ const EVENTS = [
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-20",
-  "t": "12:00",
-  "title": "Pista de Patinaje: La Ruta del Tiempo",
-  "venue": "Town Center CDE",
-  "addr": "Puente Central, Nivel M3, Town Center CDE, Panamá",
-  "cat": "Community",
-  "price": "$7 general + ITBMS y cargos",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "¡Deslízate hacia la magia de la Navidad! Abre de 12:00 m.d. a 8:00 p.m.; se entra a cualquier hora dentro de ese horario.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-20",
-  "t": "16:00",
-  "title": "Antes Muerta Que Arrugada",
-  "venue": "Teatro ABA",
-  "addr": "Vía Transístmica, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "Comedia en el Teatro ABA. Funciones a las 4:00, 6:00 y 8:00 p.m. Reservas 6615-2444.",
-  "note": "",
-  "src": "Teatro ABA",
-  "url": ""
- },
- {
-  "d": "2026-12-20",
+  "d": "2026-12-27",
   "t": null,
   "title": "DJ ATL Sunday Nights",
   "venue": "Daiquiri 23 Plus",
@@ -2283,9 +1531,9 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-21",
+  "d": "2026-12-28",
   "t": "09:00",
-  "title": "Taller de Navidad Musical",
+  "title": "Taller de Santa Musical",
   "venue": "Fundación Danilo Pérez",
   "addr": "Casco Antiguo, Ciudad de Panamá",
   "cat": "Culture",
@@ -2293,62 +1541,14 @@ const EVENTS = [
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Taller del 21 al 23 de diciembre.",
+  "desc": "Taller del 28 al 30 de diciembre.",
   "note": "Precio no publicado",
   "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-21",
-  "t": "12:00",
-  "title": "Pista de Patinaje: La Ruta del Tiempo",
-  "venue": "Town Center CDE",
-  "addr": "Puente Central, Nivel M3, Town Center CDE, Panamá",
-  "cat": "Community",
-  "price": "$7 general + ITBMS y cargos",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "¡Deslízate hacia la magia de la Navidad! Abre de 12:00 m.d. a 8:00 p.m.; se entra a cualquier hora dentro de ese horario.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-21",
-  "t": "16:00",
-  "title": "Casco on Ice",
-  "venue": "Plaza Boyacá, Casco Antiguo",
-  "addr": "Plaza Boyacá, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m.",
-  "note": "Precio no publicado",
-  "src": "holacasco.com",
-  "url": "https://www.holacasco.com/"
- },
- {
-  "d": "2026-12-21",
-  "t": "18:30",
-  "title": "Lámpara de Luna: Espíritu de la Navidad",
-  "venue": "Maral",
-  "addr": "Maral, Ciudad de Panamá",
-  "cat": "Culture",
-  "price": "Desde $49.99",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "",
-  "note": "",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-21",
-  "t": "19:00",
+  "d": "2026-12-28",
+  "t": "13:00",
   "title": "El Tamborilero",
   "venue": "Teatro ABA",
   "addr": "Vía Transístmica, frente al supermercado Riba Smith, Ciudad de Panamá",
@@ -2363,55 +1563,7 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-21",
-  "t": "19:30",
-  "title": "Orquesta Sinfónica Nacional en Plaza Catedral",
-  "venue": "Plaza Catedral, Casco Antiguo",
-  "addr": "Plaza de la Independencia, Casco Antiguo, Ciudad de Panamá",
-  "cat": "Live Music",
-  "price": "Gratis",
-  "pick": true,
-  "free": true,
-  "verify": false,
-  "desc": "Concierto navideño gratuito dirigido por Ricardo Risco y Alejandro Gutiérrez.",
-  "note": "",
-  "src": "MiCultura (vía ellas.pa)",
-  "url": ""
- },
- {
-  "d": "2026-12-22",
-  "t": "09:00",
-  "title": "Taller de Navidad Musical",
-  "venue": "Fundación Danilo Pérez",
-  "addr": "Casco Antiguo, Ciudad de Panamá",
-  "cat": "Culture",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Taller del 21 al 23 de diciembre.",
-  "note": "Precio no publicado",
-  "src": "agendapanama.co",
-  "url": ""
- },
- {
-  "d": "2026-12-22",
-  "t": "12:00",
-  "title": "Pista de Patinaje: La Ruta del Tiempo",
-  "venue": "Town Center CDE",
-  "addr": "Puente Central, Nivel M3, Town Center CDE, Panamá",
-  "cat": "Community",
-  "price": "$7 general + ITBMS y cargos",
-  "pick": false,
-  "free": false,
-  "verify": false,
-  "desc": "¡Deslízate hacia la magia de la Navidad! Abre de 12:00 m.d. a 8:00 p.m.; se entra a cualquier hora dentro de ese horario.",
-  "note": "",
-  "src": "Ticketplus (ventas.ticketpluspty.com)",
-  "url": ""
- },
- {
-  "d": "2026-12-22",
+  "d": "2026-12-28",
   "t": "16:00",
   "title": "Casco on Ice",
   "venue": "Plaza Boyacá, Casco Antiguo",
@@ -2427,39 +1579,55 @@ const EVENTS = [
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-22",
-  "t": "17:30",
-  "title": "Sinfonía Navideña",
-  "venue": "Parque Urracá",
-  "addr": "Parque Urracá, Bella Vista, Ciudad de Panamá",
-  "cat": "Live Music",
+  "d": "2026-12-29",
+  "t": "09:00",
+  "title": "Taller de Santa Musical",
+  "venue": "Fundación Danilo Pérez",
+  "addr": "Casco Antiguo, Ciudad de Panamá",
+  "cat": "Culture",
   "price": "—",
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Concierto navideño de la Alcaldía de Panamá.",
+  "desc": "Taller del 28 al 30 de diciembre.",
   "note": "Precio no publicado",
-  "src": "telemetro.com",
+  "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-22",
+  "d": "2026-12-29",
+  "t": "16:00",
+  "title": "Casco on Ice",
+  "venue": "Plaza Boyacá, Casco Antiguo",
+  "addr": "Plaza Boyacá, Casco Antiguo, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "—",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m.",
+  "note": "Precio no publicado",
+  "src": "holacasco.com",
+  "url": "https://www.holacasco.com/"
+ },
+ {
+  "d": "2026-12-29",
   "t": "18:00",
-  "title": "Antes Muerta Que Arrugada",
-  "venue": "Teatro ABA",
-  "addr": "Vía Transístmica, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla",
+  "title": "La Banda de Cheo",
+  "venue": "Rock & Folk",
+  "addr": "Calle 49 Este con Calle Uruguay, Bella Vista, Ciudad de Panamá",
+  "cat": "Live Music",
+  "price": "Desde $7",
   "pick": false,
   "free": false,
   "verify": false,
-  "desc": "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus. Reservas 6615-2444.",
+  "desc": "",
   "note": "",
-  "src": "Teatro ABA",
-  "url": ""
+  "src": "Ticketplus (ventas.ticketpluspty.com)",
+  "url": "https://ventas.ticketpluspty.com/event/la-banda-de-cheo-ff7oi8"
  },
  {
-  "d": "2026-12-22",
+  "d": "2026-12-29",
   "t": "21:00",
   "title": "Live jazz at Les Mecs",
   "venue": "Les Mecs",
@@ -2475,9 +1643,9 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-23",
+  "d": "2026-12-30",
   "t": "09:00",
-  "title": "Taller de Navidad Musical",
+  "title": "Taller de Santa Musical",
   "venue": "Fundación Danilo Pérez",
   "addr": "Casco Antiguo, Ciudad de Panamá",
   "cat": "Culture",
@@ -2485,13 +1653,29 @@ const EVENTS = [
   "pick": false,
   "free": false,
   "verify": true,
-  "desc": "Taller del 21 al 23 de diciembre.",
+  "desc": "Taller del 28 al 30 de diciembre.",
   "note": "Precio no publicado",
   "src": "agendapanama.co",
   "url": ""
  },
  {
-  "d": "2026-12-23",
+  "d": "2026-12-30",
+  "t": "10:00",
+  "title": "Bazar de Emprendedores",
+  "venue": "Signature Plaza, Brisas del Golf",
+  "addr": "Signature Plaza, Brisas del Golf, Ciudad de Panamá",
+  "cat": "Community",
+  "price": "—",
+  "pick": false,
+  "free": false,
+  "verify": true,
+  "desc": "",
+  "note": "Precio no publicado",
+  "src": "agendapanama.co",
+  "url": ""
+ },
+ {
+  "d": "2026-12-30",
   "t": "12:00",
   "title": "Casco on Ice",
   "venue": "Plaza Boyacá, Casco Antiguo",
@@ -2507,39 +1691,23 @@ const EVENTS = [
   "url": "https://www.holacasco.com/"
  },
  {
-  "d": "2026-12-23",
-  "t": "17:00",
-  "title": "Posada navideña",
-  "venue": "Mi Pueblito",
-  "addr": "Mi Pueblito, Avenida de los Mártires, Ciudad de Panamá",
-  "cat": "Community",
-  "price": "—",
-  "pick": false,
-  "free": false,
-  "verify": true,
-  "desc": "Posada navideña de la Alcaldía de Panamá.",
-  "note": "Precio no publicado",
-  "src": "telemetro.com",
-  "url": ""
- },
- {
-  "d": "2026-12-23",
-  "t": "18:00",
-  "title": "Antes Muerta Que Arrugada",
-  "venue": "Teatro ABA",
-  "addr": "Vía Transístmica, Ciudad de Panamá",
-  "cat": "Theatre",
-  "price": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla",
+  "d": "2026-12-30",
+  "t": "15:00",
+  "title": "Colors of Light",
+  "venue": "Selina Playa Venao",
+  "addr": "Playa Venao, Pedasí, Los Santos",
+  "cat": "Festivals and Concerts",
+  "price": "$65 a $75",
   "pick": false,
   "free": false,
   "verify": false,
-  "desc": "Última función de la temporada. Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus. Reservas 6615-2444.",
-  "note": "",
-  "src": "Teatro ABA",
+  "desc": "",
+  "note": "Fuera de la ciudad de Panamá",
+  "src": "MiEventos",
   "url": ""
  },
  {
-  "d": "2026-12-23",
+  "d": "2026-12-30",
   "t": "19:00",
   "title": "Soul Sessions (live band)",
   "venue": "Daiquiri 23 Plus",
@@ -2555,7 +1723,23 @@ const EVENTS = [
   "url": ""
  },
  {
-  "d": "2026-12-23",
+  "d": "2026-12-30",
+  "t": "20:00",
+  "title": "Dennis Cruz en Dunas Buenaventura",
+  "venue": "Dunas Buenaventura",
+  "addr": "Buenaventura, Río Hato, Coclé",
+  "cat": "Festivals and Concerts",
+  "price": "$25 a $3,500",
+  "pick": false,
+  "free": false,
+  "verify": false,
+  "desc": "",
+  "note": "Fuera de la ciudad de Panamá",
+  "src": "MiEventos",
+  "url": ""
+ },
+ {
+  "d": "2026-12-30",
   "t": null,
   "title": "DJs at Altabar",
   "venue": "Altabar",
@@ -2573,16 +1757,21 @@ const EVENTS = [
 ];
 
 const DAYS = [
-  ["2026-12-17", "Thu", "Thursday, December 17"],
-  ["2026-12-18", "Fri", "Friday, December 18"],
-  ["2026-12-19", "Sat", "Saturday, December 19"],
-  ["2026-12-20", "Sun", "Sunday, December 20"],
-  ["2026-12-21", "Mon", "Monday, December 21"],
-  ["2026-12-22", "Tue", "Tuesday, December 22"],
-  ["2026-12-23", "Wed", "Wednesday, December 23"],
+  ["2026-12-24", "Thu", "Thursday, December 24"],
+  ["2026-12-25", "Fri", "Friday, December 25"],
+  ["2026-12-26", "Sat", "Saturday, December 26"],
+  ["2026-12-27", "Sun", "Sunday, December 27"],
+  ["2026-12-28", "Mon", "Monday, December 28"],
+  ["2026-12-29", "Tue", "Tuesday, December 29"],
+  ["2026-12-30", "Wed", "Wednesday, December 30"],
 ];
 
-const TODAY = "2026-12-17";
+const BUILT_ON = "2026-12-24";
+const TODAY = (function () {
+  // America/Panama is UTC-5 year round, no DST.
+  var iso = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);
+  return DAYS.some(function (d) { return d[0] === iso; }) ? iso : BUILT_ON;
+})();
 
 // ─── Panel data ────────────────────────────────────────────────────────────
 // Generated by gen_artifact_data.py alongside EVENTS, from the same rows.
@@ -2600,18 +1789,46 @@ const LATER = [];
 const LATER_META = {};
 const BEYOND = [
  {
-  "title": "Santa Fest",
-  "d": "2026-12-19",
-  "venue": "Boquete",
-  "where": "Boquete, Chiriquí",
-  "price": "$20"
+  "title": "El Topón de La Pintada",
+  "d": "2026-12-25",
+  "venue": "La Pintada",
+  "where": "La Pintada, Coclé",
+  "price": "—"
  },
  {
-  "title": "Home Run Derby",
-  "d": "2026-12-19",
-  "venue": "Estadio Mariano Rivera",
-  "where": "Estadio Mariano Rivera, La Chorrera",
-  "price": "—"
+  "title": "Fonseca 2026",
+  "d": "2026-12-26",
+  "venue": "The Buenaventura Golf & Beach Resort",
+  "where": "Buenaventura, Río Hato, Coclé",
+  "price": "AGOTADO"
+ },
+ {
+  "title": "Rebeldía Tour — Chitré",
+  "d": "2026-12-26",
+  "venue": "Estacionamiento del Centro de Convenciones Azuero",
+  "where": "Chitré, Herrera",
+  "price": "$5"
+ },
+ {
+  "title": "Bye Bye 2026",
+  "d": "2026-12-27",
+  "venue": "Bikini Beach Club",
+  "where": "Nueva Gorgona, Panamá Oeste",
+  "price": "Desde $16.50"
+ },
+ {
+  "title": "Colors of Light",
+  "d": "2026-12-30",
+  "venue": "Selina Playa Venao",
+  "where": "Playa Venao, Pedasí, Los Santos",
+  "price": "$65 a $75"
+ },
+ {
+  "title": "Dennis Cruz en Dunas Buenaventura",
+  "d": "2026-12-30",
+  "venue": "Dunas Buenaventura",
+  "where": "Buenaventura, Río Hato, Coclé",
+  "price": "$25 a $3,500"
  }
 ];
 
@@ -3130,46 +2347,10 @@ const CIGARS = [
 // a hotel ballroom still belongs in this section.
 const CIGARS_MORE = [
  {
-  "title": "'Twas the Week Before Christmas — A Family Affair",
-  "d": "2026-12-17",
-  "venue": "The Club by American Trade Hotel",
-  "price": "$32.10"
- },
- {
-  "title": "Greeicy — Candela World Tour",
-  "d": "2026-12-17",
-  "venue": "Islas de Atlapa",
-  "price": "Desde $30"
- },
- {
-  "title": "Orquesta Sinfónica Nacional: Gira de Navidad",
-  "d": "2026-12-18",
-  "venue": "Soho City Center",
-  "price": "Gratis"
- },
- {
-  "title": "Vargas Band: Rocking Christmas Night",
-  "d": "2026-12-18",
-  "venue": "Teatro Escondido",
+  "title": "Navidad Late Night Music",
+  "d": "2026-12-24",
+  "venue": "The Venue At Soho Mall",
   "price": "Precio no publicado"
- },
- {
-  "title": "El Cascanueces — Ballet Nacional de Panamá",
-  "d": "2026-12-19",
-  "venue": "Catedral Basílica Santa María la Antigua",
-  "price": "Precio no publicado"
- },
- {
-  "title": "Live on Stage: Paulo Soto Band",
-  "d": "2026-12-19",
-  "venue": "Bodega Umami",
-  "price": "$15 preventa con reserva · $20 en la puerta"
- },
- {
-  "title": "Orquesta Sinfónica Nacional en Plaza Catedral",
-  "d": "2026-12-21",
-  "venue": "Plaza Catedral, Casco Antiguo",
-  "price": "Gratis"
  },
  {
   "title": "Navidad con Samy & Sandra Sandoval",
@@ -3178,16 +2359,46 @@ const CIGARS_MORE = [
   "price": "General $12 + cargos (fase lanzamiento) · 2x1 $15"
  },
  {
+  "title": "Christmas Party — Kafu Banton, Anyuri y Anubikiss",
+  "d": "2026-12-25",
+  "venue": "La Rosalía",
+  "price": "$10 a $20"
+ },
+ {
   "title": "Fonseca 2026",
   "d": "2026-12-26",
   "venue": "The Buenaventura Golf & Beach Resort",
   "price": "AGOTADO"
  },
  {
+  "title": "La Banda de Cheo",
+  "d": "2026-12-29",
+  "venue": "Rock & Folk",
+  "price": "Desde $7"
+ },
+ {
+  "title": "Dennis Cruz en Dunas Buenaventura",
+  "d": "2026-12-30",
+  "venue": "Dunas Buenaventura",
+  "price": "$25 a $3,500"
+ },
+ {
   "title": "Gran Fiesta de Fin de Año: La Doce",
   "d": "2026-12-31",
   "venue": "Mirador del Pacífico, Cinta Costera",
   "price": "Precio no publicado"
+ },
+ {
+  "title": "Año Nuevo con Orquesta Zafiro",
+  "d": "2026-12-31",
+  "venue": "Hotel El Panamá by Faranda Grand",
+  "price": "Desde $90"
+ },
+ {
+  "title": "Bohemia New Year's Day",
+  "d": "2027-01-01",
+  "venue": "La Palma Experience",
+  "price": "$20 a $350"
  }
 ];
 
@@ -3396,6 +2607,21 @@ function priceHTML(p){
   return `<b>${esc(lead)}</b>${rest ? `<small>${esc(rest)}</small>` : ""}`;
 }
 
+/* The controlled caveat vocabulary shorten_notes.py writes. Short enough for a
+   card, and the ones a reader must see before travelling. noteHTML() was never
+   called from anywhere, so these rendered nowhere at all. */
+const CAVEATS = [
+  "El local no ha confirmado su estado tras el terremoto",
+  "Función agotada", "Sólo para miembros", "Horarios en conflicto",
+  "Sede sin confirmar", "Fecha sin confirmar", "Artista sin anunciar",
+  "Sin confirmar con el local", "Sin exposición en cartel",
+  "Patrón semanal, no confirmado para esta fecha",
+];
+function caveatBits(e){
+  if (!e.note) return [];
+  return e.note.split(" · ").filter(p => CAVEATS.indexOf(p) !== -1).map(p => tr(p));
+}
+
 function cardHTML(e){
   const S = t(), i = EVENTS.indexOf(e);
   const priced = e.price && e.price !== "—";
@@ -3404,7 +2630,8 @@ function cardHTML(e){
     : `<span class="price tba">${S.priceTBA}</span>`;
   // Time and price already have their own cell in the strip; repeating them
   // underneath was noise. Only what has no cell of its own goes on this line.
-  const soon = tbaBits(e).filter(x => x !== S.priceTBA && x !== S.timeTBA);
+  const soon = [...new Set(tbaBits(e).filter(x => x !== S.priceTBA && x !== S.timeTBA)
+                        .concat(caveatBits(e)))];
   return `<article class="card ev" data-i="${i}">
     ${shotHTML(e, i)}
     <div class="facts">
@@ -3479,10 +2706,6 @@ const TX = {
   "en": "$10 to $30",
   "es": "$10 a $30"
  },
- "$10 a $400": {
-  "en": "$10 to $400",
-  "es": "$10 a $400"
- },
  "$10 preventa (más de 24 h antes) · $12 (menos de 24 h)": {
   "en": "$10 pre-sale (more than 24 h in advance) · $12 (less than 24 h)",
   "es": "$10 preventa (más de 24 h antes) · $12 (menos de 24 h)"
@@ -3492,7 +2715,7 @@ const TX = {
   "es": "$10 preventa (más de 24 h antes), $12 (menos de 24 h antes)"
  },
  "$10 preventa · $12 (menos de 24 h)": {
-  "en": "$10 pre-sale · $12 (under 24 h)",
+  "en": "$10 advance · $12 (under 24 h)",
   "es": "$10 preventa · $12 (menos de 24 h)"
  },
  "$10 preventa · $12 el día": {
@@ -3519,10 +2742,6 @@ const TX = {
   "en": "$10.37",
   "es": "$10.37"
  },
- "$12": {
-  "en": "$12",
-  "es": "$12"
- },
  "$12 Adulto · $5 Niños 3–12 (desde, más cargos)": {
   "en": "$12 Adult · $5 Children 3–12 (from, plus fees)",
   "es": "$12 Adulto · $5 Niños 3–12 (desde, más cargos)"
@@ -3536,7 +2755,7 @@ const TX = {
   "es": "$12 general (incluye cargo por servicio)"
  },
  "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla": {
-  "en": "$12 pre-sale (up to 24 h before) · $15 (under 24 h) · $20 at the box office",
+  "en": "$12 advance (up to 24 h before) · $15 (under 24 h) · $20 at the box office",
   "es": "$12 preventa (24 h antes) · $15 (menos de 24 h) · $20 en taquilla"
  },
  "$12 preventa (24 hrs antes), $15 (menos de 24 hrs antes), $20 en taquilla": {
@@ -3643,10 +2862,6 @@ const TX = {
   "en": "$17.36–$127.27 (full-festival range, no breakdown by performance)",
   "es": "$17.36–$127.27 (rango del festival completo, sin desglose por función)"
  },
- "$19.95": {
-  "en": "$19.95",
-  "es": "$19.95"
- },
  "$20": {
   "en": "$20",
   "es": "$20"
@@ -3659,10 +2874,6 @@ const TX = {
   "en": "$20 / $50 / $70 VIP",
   "es": "$20 / $50 / $70 VIP"
  },
- "$20 a $35": {
-  "en": "$20 to $35",
-  "es": "$20 a $35"
- },
  "$20 a $350": {
   "en": "$20 to $350",
   "es": "$20 a $350"
@@ -3674,10 +2885,6 @@ const TX = {
  "$20 en puerta; $10 en preventa hasta el 23 de octubre": {
   "en": "$20 at the door; $10 pre-sale until 23 October",
   "es": "$20 en puerta; $10 en preventa hasta el 23 de octubre"
- },
- "$20 preventa": {
-  "en": "$20 pre-sale",
-  "es": "$20 preventa"
  },
  "$20 preventa / $25 el día": {
   "en": "$20 pre-sale / $25 at the door",
@@ -3719,10 +2926,6 @@ const TX = {
   "en": "$25–$40",
   "es": "$25–$40"
  },
- "$28": {
-  "en": "$28",
-  "es": "$28"
- },
  "$3.00": {
   "en": "$3.00",
   "es": "$3.00"
@@ -3731,14 +2934,6 @@ const TX = {
   "en": "$3.75 to $56.65",
   "es": "$3.75 a $56.65"
  },
- "$30": {
-  "en": "$30",
-  "es": "$30"
- },
- "$32.10": {
-  "en": "$32.10",
-  "es": "$32.10"
- },
  "$33 a $54 según zona": {
   "en": "$33 to $54 by zone",
   "es": "$33 a $54 según zona"
@@ -3746,6 +2941,10 @@ const TX = {
  "$33 a $54 según zona (Fever); algunas zonas marcadas agotadas": {
   "en": "$33 to $54 by zone (Fever); some zones marked sold out",
   "es": "$33 a $54 según zona (Fever); algunas zonas marcadas agotadas"
+ },
+ "$35": {
+  "en": "$35",
+  "es": "$35"
  },
  "$35.00": {
   "en": "$35.00",
@@ -3783,10 +2982,6 @@ const TX = {
   "en": "$5.00 resident adults; $2.50 students, seniors and children 6-12; $15.00 non-resident adults; $7.50 non-residents with discount",
   "es": "$5.00 adultos residentes; $2.50 estudiantes, jubilados y niños 6-12; $15.00 adultos no residentes; $7.50 no residentes con descuento"
  },
- "$50.95": {
-  "en": "$50.95",
-  "es": "$50.95"
- },
  "$60 por persona + ITBMS": {
   "en": "$60 per person + ITBMS (sales tax)",
   "es": "$60 por persona + ITBMS"
@@ -3815,25 +3010,17 @@ const TX = {
   "en": "$7.00 Panamanian and resident adults; $5.00 seniors, children 6-17 and people with disabilities; $12.00 non-resident adults",
   "es": "$7.00 adultos panameños y residentes; $5.00 jubilados, niños 6-17 y personas con discapacidad; $12.00 adultos no residentes"
  },
+ "$75": {
+  "en": "$75",
+  "es": "$75"
+ },
  "$75 + cargo": {
   "en": "$75 + fee",
   "es": "$75 + cargo"
  },
- "$8": {
-  "en": "$8",
-  "es": "$8"
- },
- "$8 a $15": {
-  "en": "$8 to $15",
-  "es": "$8 a $15"
- },
  "$8 y $12 según área — AGOTADO": {
   "en": "$8 and $12 by section — SOLD OUT",
   "es": "$8 y $12 según área — AGOTADO"
- },
- "'Twas the Week Before Christmas — A Family Affair": {
-  "en": "'Twas the Week Before Christmas — A Family Affair",
-  "es": "'Twas the Week Before Christmas — A Family Affair"
  },
  "10th Global Health Conference of the Americas": {
   "en": "10th Global Health Conference of the Americas",
@@ -3866,10 +3053,6 @@ const TX = {
  "33 colegios y 18 bandas independientes; abanderados: campeones de los Juegos Codicader.": {
   "en": "33 schools and 18 independent bands; flag bearers: champions of the Codicader Games.",
   "es": "33 colegios y 18 bandas independientes; abanderados: campeones de los Juegos Codicader."
- },
- "367 Panamá en concierto": {
-  "en": "367 Panamá live in concert",
-  "es": "367 Panamá en concierto"
  },
  "40 Ponencias destacadas, 8 Masterclass intensivas y potente networking B2B. Conecta, actualiza y transforma tu visión del futuro + sostenible.": {
   "en": "40 keynote talks, 8 intensive masterclasses and serious B2B networking. Connect, catch up and reshape how you see a more sustainable future.",
@@ -3943,6 +3126,10 @@ const TX = {
   "en": "A stand-up competition in which a panel and the audience pick the winner, who takes a cash prize. Food and brewery service through the night. Runs every Wednesday in October, hosted by Istmo Cervecería with comedian Cedric Miró.",
   "es": "Competencia de stand-up en la que un jurado y el público eligen al ganador, que se lleva un premio en efectivo. Servicio de comida y cervecería durante toda la noche. Se realiza todos los miércoles de octubre, con Istmo Cervecería como anfitrión y el comediante Cedric Miró."
  },
+ "AC Hotel Panamá, Ciudad de Panamá": {
+  "en": "AC Hotel Panamá, Panama City",
+  "es": "AC Hotel Panamá, Ciudad de Panamá"
+ },
  "AGOTADO": {
   "en": "SOLD OUT",
   "es": "AGOTADO"
@@ -3958,14 +3145,6 @@ const TX = {
  "APE CHIMBA LIVE — 1 NOV · Ad Sidera Semper 2026": {
   "en": "APE CHIMBA LIVE — 1 NOV · Ad Sidera Semper 2026",
   "es": "APE CHIMBA LIVE — 1 NOV · Ad Sidera Semper 2026"
- },
- "ASERE White Party": {
-  "en": "ASERE White Party",
-  "es": "ASERE White Party"
- },
- "ATLAPA, Vía Israel, Ciudad de Panamá": {
-  "en": "ATLAPA, Vía Israel, Panama City",
-  "es": "ATLAPA, Vía Israel, Ciudad de Panamá"
  },
  "Abierto Para Todos - MAC Panamá": {
   "en": "Abierto Para Todos (Open to All) - MAC Panamá",
@@ -4003,10 +3182,6 @@ const TX = {
   "en": "We're switching on the retro music machine in Halloween mode this Friday, October 30, at the Hotel RIU on Calle 50.",
   "es": "Activamos la máquina musical retro en modo Halloween este viernes 30 de octubre en el Hotel RIU calle 50."
  },
- "Actividad de la agenda navideña del Ministerio de Cultura, el 2 y 3 de enero.": {
-  "en": "Part of the Ministry of Culture's Christmas programme, on 2 and 3 January.",
-  "es": "Actividad de la agenda navideña del Ministerio de Cultura, el 2 y 3 de enero."
- },
  "Actividad para identificar en el Mapa de la exposición los vínculos históricos entre Nicaragua y Costa Rica.": {
   "en": "Activity to identify, on the exhibition map, the historical ties between Nicaragua and Costa Rica.",
   "es": "Actividad para identificar en el Mapa de la exposición los vínculos históricos entre Nicaragua y Costa Rica."
@@ -4043,10 +3218,6 @@ const TX = {
   "en": "General admission USD 73.99",
   "es": "Admisión general USD 73.99"
  },
- "After Party Oficial de Greeicy": {
-  "en": "Official Greeicy After Party",
-  "es": "After Party Oficial de Greeicy"
- },
  "Ahora que soy Mamá, de nuevo": {
   "en": "Ahora que soy Mamá, de nuevo (Now That I'm a Mum, Again)",
   "es": "Ahora que soy Mamá, de nuevo"
@@ -4074,10 +3245,6 @@ const TX = {
  "Aliza Dance Studio presenta: Viva La Vida": {
   "en": "Aliza Dance Studio presents: Viva La Vida",
   "es": "Aliza Dance Studio presenta: Viva La Vida"
- },
- "Alquimia Market": {
-  "en": "Alquimia Market",
-  "es": "Alquimia Market"
  },
  "AmCham End of Year Cocktail & Members Recognition": {
   "en": "AmCham End of Year Cocktail & Members Recognition",
@@ -4111,17 +3278,9 @@ const TX = {
   "en": "Amanecer Gaitero 2026",
   "es": "Amanecer Gaitero 2026"
  },
- "Amanecer Gaitero en las Alturas": {
-  "en": "Amanecer Gaitero en las Alturas (a rooftop gaita sunrise session)",
-  "es": "Amanecer Gaitero en las Alturas"
- },
  "Ambassadors of Panama Mixer": {
   "en": "Ambassadors of Panama Mixer",
   "es": "Ambassadors of Panama Mixer"
- },
- "Amor Flamenco, La Duquesa y El Bandolero": {
-  "en": "Amor Flamenco, La Duquesa y El Bandolero (a flamenco show)",
-  "es": "Amor Flamenco, La Duquesa y El Bandolero"
  },
  "Amour Propre en Warma": {
   "en": "Amour Propre at Warma",
@@ -4167,12 +3326,8 @@ const TX = {
   "en": "Lineup not announced",
   "es": "Artista sin anunciar"
  },
- "Asalto Navideño": {
-  "en": "Asalto Navideño (a Christmas parranda)",
-  "es": "Asalto Navideño"
- },
  "Atardecer musical de Navidad presentado por La Ciudad de las Artes.": {
-  "en": "An early-evening Christmas concert presented by La Ciudad de las Artes.",
+  "en": "A Christmas musical evening presented by La Ciudad de las Artes.",
   "es": "Atardecer musical de Navidad presentado por La Ciudad de las Artes."
  },
  "Ateneo de Ciudad del Saber": {
@@ -4248,7 +3403,7 @@ const TX = {
   "es": "Av. de los Mártires, Ancón, Ciudad de Panamá"
  },
  "Avatar: Una Aventura Flamenca": {
-  "en": "Avatar: Una Aventura Flamenca (A Flamenco Adventure)",
+  "en": "Avatar: A Flamenco Adventure",
   "es": "Avatar: Una Aventura Flamenca"
  },
  "Ave. Cuba y Ecuador, Calle 33 A, Ciudad de Panamá": {
@@ -4303,10 +3458,6 @@ const TX = {
   "en": "Avenida Calle 50, Panama City",
   "es": "Avenida Calle 50, Ciudad de Panamá"
  },
- "Avenida Central España, Ciudad de Panamá": {
-  "en": "Avenida Central España, Panama City",
-  "es": "Avenida Central España, Ciudad de Panamá"
- },
  "Avenida Central entre C. 11 Este y 13, Casco Antiguo, Panamá": {
   "en": "Avenida Central between C. 11 Este and 13, Casco Antiguo (Old Town), Panama City",
   "es": "Avenida Central entre C. 11 Este y 13, Casco Antiguo, Ciudad de Panamá"
@@ -4331,13 +3482,13 @@ const TX = {
   "en": "Avenida Central at Calle 10 Este, Casco Antiguo (per Lonely Planet; the city hall publishes no address)",
   "es": "Avenida Central y Calle 10 Este, Casco Antiguo (según Lonely Planet; la Alcaldía no publica dirección)"
  },
- "Avenida Central, Casco Antiguo, Ciudad de Panamá": {
-  "en": "Avenida Central, Casco Antiguo, Panama City",
-  "es": "Avenida Central, Casco Antiguo, Ciudad de Panamá"
- },
  "Avenida Central, Casco Antiguo, Panamá": {
   "en": "Avenida Central, Casco Antiguo, Panama",
   "es": "Avenida Central, Casco Antiguo, Panamá"
+ },
+ "Avenida Central, San Felipe, Ciudad de Panamá": {
+  "en": "Avenida Central, San Felipe, Panama City",
+  "es": "Avenida Central, San Felipe, Ciudad de Panamá"
  },
  "Avenida Eloy Alfaro, Ciudad de Panamá": {
   "en": "Avenida Eloy Alfaro, Panama City",
@@ -4364,7 +3515,7 @@ const TX = {
   "es": "Avenida de los Mártires, Ancón, Ciudad de Panamá"
  },
  "Año Nuevo con Orquesta Zafiro": {
-  "en": "New Year's Eve with Orquesta Zafiro",
+  "en": "New Year with Orquesta Zafiro",
   "es": "Año Nuevo con Orquesta Zafiro"
  },
  "B/.10.00 adultos residentes; B/.6.00 niños 5-17 y estudiantes; B/.5.00 jubilados; no residentes desde B/.20.00": {
@@ -4471,14 +3622,6 @@ const TX = {
   "en": "Bazaar for entrepreneurs and service providers, with non-food product stalls (food and perfume not accepted). Organised by Eventos Inolvidables.",
   "es": "Bazar para emprendedores y prestadores de servicios, con stands de productos no alimenticios (no aplica para alimentos ni perfumes). Organiza Eventos Inolvidables."
  },
- "Bebiembre Party": {
-  "en": "Bebiembre Party",
-  "es": "Bebiembre Party"
- },
- "Bebiembre Party Vol. 2": {
-  "en": "Bebiembre Party Vol. 2",
-  "es": "Bebiembre Party Vol. 2"
- },
  "Belieber in Christmas": {
   "en": "Belieber in Christmas",
   "es": "Belieber in Christmas"
@@ -4496,7 +3639,7 @@ const TX = {
   "es": "Bella Vista, Panamá"
  },
  "Bendito Viernes": {
-  "en": "Bendito Viernes",
+  "en": "Bendito Viernes (Blessed Friday)",
   "es": "Bendito Viernes"
  },
  "Betania se ilumina": {
@@ -4539,14 +3682,6 @@ const TX = {
   "en": "Black Night Sunset",
   "es": "Black Night Sunset"
  },
- "Black Xmas: Dancehall Bashment": {
-  "en": "Black Xmas: Dancehall Bashment",
-  "es": "Black Xmas: Dancehall Bashment"
- },
- "Blackout: Edición Navidad": {
-  "en": "Blackout: Christmas Edition",
-  "es": "Blackout: Edición Navidad"
- },
  "Blues, jazz y funk en vivo": {
   "en": "Live blues, jazz and funk",
   "es": "Blues, jazz y funk en vivo"
@@ -4566,10 +3701,6 @@ const TX = {
  "Boiler Reggaetón — DJ Joshua": {
   "en": "Boiler Reggaetón — DJ Joshua",
   "es": "Boiler Reggaetón — DJ Joshua"
- },
- "Boquete": {
-  "en": "Boquete",
-  "es": "Boquete"
  },
  "Boquete, Chiriquí": {
   "en": "Boquete, Chiriquí",
@@ -4596,7 +3727,7 @@ const TX = {
   "es": "Bruno Mars - 18 de sep - Una sola presentación. Nuestros shows especiales tienen un costo aparte y se cobran mediante un consumo mínimo para reservar mesa y disfrutar del show."
  },
  "Buceo navideño en el Biomuseo": {
-  "en": "Christmas dive at the Biomuseo",
+  "en": "Christmas diving at the Biomuseo",
   "es": "Buceo navideño en el Biomuseo"
  },
  "Buenaventura, Río Hato, Coclé": {
@@ -4679,10 +3810,6 @@ const TX = {
   "en": "Calle 1, Casco Viejo (Old Town)",
   "es": "Calle 1, Casco Viejo"
  },
- "Calle 11 Este, Casco Antiguo, Ciudad de Panamá": {
-  "en": "Calle 11 Este, Casco Antiguo, Panama City",
-  "es": "Calle 11 Este, Casco Antiguo, Ciudad de Panamá"
- },
  "Calle 12 & Pablo Arosemena, Casco Antiguo, Panamá": {
   "en": "Calle 12 & Pablo Arosemena, Casco Antiguo, Panama",
   "es": "Calle 12 & Pablo Arosemena, Casco Antiguo, Panamá"
@@ -4750,6 +3877,10 @@ const TX = {
  "Calle 50, Panamá": {
   "en": "Calle 50, Panama City",
   "es": "Calle 50, Panamá"
+ },
+ "Calle 5a Oeste, Casco Antiguo, Ciudad de Panamá": {
+  "en": "Calle 5a Oeste, Casco Antiguo, Panama City",
+  "es": "Calle 5a Oeste, Casco Antiguo, Ciudad de Panamá"
  },
  "Calle 74 Este, Ciudad de Panamá": {
   "en": "Calle 74 Este, Panama City",
@@ -4836,7 +3967,7 @@ const TX = {
   "es": "Calle de los Diablicos"
  },
  "Calles peatonales en el Casco Antiguo, programa de la Alcaldía de Panamá.": {
-  "en": "Car-free streets in the Casco Antiguo, a City of Panama programme.",
+  "en": "Pedestrianised streets in the Casco Antiguo, a programme of the Alcaldía de Panamá.",
   "es": "Calles peatonales en el Casco Antiguo, programa de la Alcaldía de Panamá."
  },
  "Calzada de Amador, 136, Ciudad de Panamá": {
@@ -4879,10 +4010,6 @@ const TX = {
   "en": "Candle Sessions Jazz Night",
   "es": "Candle Sessions Jazz Night"
  },
- "Candle Sessions: Navidad Mágica": {
-  "en": "Candle Sessions: Navidad Mágica (Magical Christmas)",
-  "es": "Candle Sessions: Navidad Mágica"
- },
  "Candlelight by Fever": {
   "en": "Candlelight by Fever",
   "es": "Candlelight by Fever"
@@ -4915,16 +4042,12 @@ const TX = {
   "en": "Caras vemos y en la cama nos caemos (You Can't Judge a Book by Its Cover)",
   "es": "Caras vemos y en la cama nos caemos"
  },
- "Carlos Vallarino y La Mala Maña All Stars: Birthday Edition": {
-  "en": "Carlos Vallarino y La Mala Maña All Stars: Birthday Edition",
-  "es": "Carlos Vallarino y La Mala Maña All Stars: Birthday Edition"
- },
  "Carlos regresa a la puerta de Carla, dos años y un día después de separarse, para reconquistarla. Comedia con M&Ms parlantes y parodias de canciones de Pimpinela, Dyango y Rocío Jurado.": {
   "en": "Carlos returns to Carla's door, two years and a day after they split up, to win her back. Comedy with talking M&Ms and parodies of songs by Pimpinela, Dyango and Rocío Jurado.",
   "es": "Carlos regresa a la puerta de Carla, dos años y un día después de separarse, para reconquistarla. Comedia con M&Ms parlantes y parodias de canciones de Pimpinela, Dyango y Rocío Jurado."
  },
  "Carrera Navideña Penonomé": {
-  "en": "Carrera Navideña Penonomé (Penonomé Christmas Run)",
+  "en": "Penonomé Christmas Run",
   "es": "Carrera Navideña Penonomé"
  },
  "Carrera navideña de 5 kilómetros en Ciudad del Saber.": {
@@ -4934,10 +4057,6 @@ const TX = {
  "Cartel sin anunciar": {
   "en": "Lineup not announced",
   "es": "Cartel sin anunciar"
- },
- "Casa 25, Calle Enrique Genzier, El Cangrejo, Ciudad de Panamá": {
-  "en": "Casa 25, Calle Enrique Genzier, El Cangrejo, Panama City",
-  "es": "Casa 25, Calle Enrique Genzier, El Cangrejo, Ciudad de Panamá"
  },
  "Casa Blanca, Casco Antiguo": {
   "en": "Casa Blanca, Casco Antiguo",
@@ -5071,10 +4190,6 @@ const TX = {
   "en": "Cata de Libros (Book Tasting): guests of the month (Afrodisiaco group)",
   "es": "Cata de Libros: Invitadas del mes (grupo Afrodisiaco)"
  },
- "Catedral Basílica Santa María la Antigua": {
-  "en": "Catedral Basílica Santa María la Antigua",
-  "es": "Catedral Basílica Santa María la Antigua"
- },
  "Cedric Miró y Freddy Assaf presentan una nueva temporada: el público escribe confesiones anónimas sobre relaciones pasadas y presentes.": {
   "en": "Cedric Miró and Freddy Assaf are back for a new season: the audience writes anonymous confessions about relationships past and present.",
   "es": "Cedric Miró y Freddy Assaf presentan una nueva temporada: el público escribe confesiones anónimas sobre relaciones pasadas y presentes."
@@ -5090,6 +4205,18 @@ const TX = {
  "Celebra los 50 años de historia y una misma pasión con un run suave, música y pasta.": {
   "en": "Celebrates 50 years of history and a shared passion with an easy run, music and pasta.",
   "es": "Celebra los 50 años de historia y una misma pasión con un run suave, música y pasta."
+ },
+ "Cena Navideña y Celebración de Año Nuevo": {
+  "en": "Christmas Dinner and New Year Celebration",
+  "es": "Cena Navideña y Celebración de Año Nuevo"
+ },
+ "Cena de Navidad en el Hotel El Panamá": {
+  "en": "Christmas Dinner at the Hotel El Panamá",
+  "es": "Cena de Navidad en el Hotel El Panamá"
+ },
+ "Cena de Nochebuena en Marula": {
+  "en": "Christmas Eve Dinner at Marula",
+  "es": "Cena de Nochebuena en Marula"
  },
  "Centro Turístico Mi Pueblito (abierto en feriado)": {
   "en": "Centro Turístico Mi Pueblito (open on the holiday)",
@@ -5139,14 +4266,6 @@ const TX = {
   "en": "Cervecería Buena Vista, Panama City",
   "es": "Cervecería Buena Vista, Ciudad de Panamá"
  },
- "Cervecería Central Taproom, Ciudad de Panamá": {
-  "en": "Cervecería Central Taproom, Panama City",
-  "es": "Cervecería Central Taproom, Ciudad de Panamá"
- },
- "Cervecería Feroz, Ciudad de Panamá": {
-  "en": "Cervecería Feroz, Panama City",
-  "es": "Cervecería Feroz, Ciudad de Panamá"
- },
  "Champions Music Festival de Colón - Roberto Lugo en Concierto": {
   "en": "Champions Music Festival de Colón - Roberto Lugo in Concert",
   "es": "Champions Music Festival de Colón - Roberto Lugo en Concierto"
@@ -5163,9 +4282,17 @@ const TX = {
   "en": "Chill XMas Party 2k26",
   "es": "Chill XMas Party 2k26"
  },
+ "Chitré, Herrera": {
+  "en": "Chitré, Herrera",
+  "es": "Chitré, Herrera"
+ },
  "Christmas Among The Stars": {
   "en": "Christmas Among The Stars",
   "es": "Christmas Among The Stars"
+ },
+ "Christmas Dinner en El Enemigo": {
+  "en": "Christmas Dinner at El Enemigo",
+  "es": "Christmas Dinner en El Enemigo"
  },
  "Christmas Dinner: All That Glitters": {
   "en": "Christmas Dinner: All That Glitters",
@@ -5178,10 +4305,6 @@ const TX = {
  "Christmas Party — Kafu Banton, Anyuri y Anubikiss": {
   "en": "Christmas Party — Kafu Banton, Anyuri and Anubikiss",
   "es": "Christmas Party — Kafu Banton, Anyuri y Anubikiss"
- },
- "Christmas Suite": {
-  "en": "Christmas Suite",
-  "es": "Christmas Suite"
  },
  "Ciclo de 3 días: estudiantes $30, egresados Isthmus $50, profesionales $60": {
   "en": "3-day series: students $30, Isthmus graduates $50, professionals $60",
@@ -5206,10 +4329,6 @@ const TX = {
  "Cielo (Hotel Manrey)": {
   "en": "Cielo (Hotel Manrey)",
   "es": "Cielo (Hotel Manrey)"
- },
- "Cierre de la agenda navideña del Ministerio de Cultura. La sede no ha sido publicada.": {
-  "en": "The closing event of the Ministry of Culture's Christmas programme. No venue has been published.",
-  "es": "Cierre de la agenda navideña del Ministerio de Cultura. La sede no ha sido publicada."
  },
  "Cinco exhibiciones con más de 200 molas de colecciones privadas y de fundación: «Técnica y evolución de la Mola», «Cosmovisión y Protección» y «Molas Narrativas». Martes a viernes de 10:00am a 4:30pm; sábados y domingos de 10:00am a 5:00pm.": {
   "en": "Five exhibitions with more than 200 molas from private and foundation collections: “Técnica y evolución de la Mola”, “Cosmovisión y Protección” and “Molas Narrativas”. Tuesday to Friday from 10:00am to 4:30pm; Saturday and Sunday from 10:00am to 5:00pm.",
@@ -5355,21 +4474,9 @@ const TX = {
   "en": "A comedy at Teatro ABA. Performances at 4:00, 6:00 and 8:00 p.m.",
   "es": "Comedia en el Teatro ABA. Funciones a las 4:00, 6:00 y 8:00 p.m."
  },
- "Comedia en el Teatro ABA. Funciones a las 4:00, 6:00 y 8:00 p.m. Reservas 6615-2444.": {
-  "en": "A comedy at Teatro ABA. Performances at 4:00, 6:00 and 8:00 p.m. Bookings 6615-2444.",
-  "es": "Comedia en el Teatro ABA. Funciones a las 4:00, 6:00 y 8:00 p.m. Reservas 6615-2444."
- },
  "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m.": {
   "en": "A comedy at Teatro ABA. Performances at 6:00 p.m. and 8:00 p.m.",
   "es": "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m."
- },
- "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus. Reservas 6615-2444.": {
-  "en": "A comedy at Teatro ABA. Performances at 6:00 p.m. and 8:00 p.m. Teatro ABA's own calendar lists this date; it is not yet on sale at Ticketplus. Bookings 6615-2444.",
-  "es": "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus. Reservas 6615-2444."
- },
- "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. Reservas 6615-2444.": {
-  "en": "A comedy at Teatro ABA. Performances at 6:00 p.m. and 8:00 p.m. Bookings 6615-2444.",
-  "es": "Comedia en el Teatro ABA. Funciones a las 6:00 p.m. y 8:00 p.m. Reservas 6615-2444."
  },
  "Comedia escrita y dirigida por Renán Fernández, con seis actores en escena. Se presenta de miércoles a sábados a las 8:00 pm, en celebración del segundo aniversario del Teatro Estrellas.": {
   "en": "Comedy written and directed by Renán Fernández, with six actors on stage. Runs Wednesday to Saturday at 8:00 pm, celebrating the second anniversary of Teatro Estrellas.",
@@ -5403,17 +4510,13 @@ const TX = {
   "en": "Comedy competition to find the Isthmus's new comedian; the winner is chosen by a jury and the audience. Food, good atmosphere and cash prizes.",
   "es": "Competencia de comedia para encontrar al nuevo comediante del Istmo; el ganador lo eligen un jurado y el público. Comida, buen ambiente y premios en efectivo."
  },
+ "Con el DJ residente Ángel; el listado anuncia open gin y Cavarosa para ellas de 12:00 m.n. a 3:00 a.m.": {
+  "en": "With resident DJ Ángel; the listing advertises open gin and Cavarosa for women from midnight to 3:00 a.m.",
+  "es": "Con el DJ residente Ángel; el listado anuncia open gin y Cavarosa para ellas de 12:00 m.n. a 3:00 a.m."
+ },
  "Concert 'EFRAT - UNBOUND' listed for 26 de noviembre on the club's BAC Credomatic ticket page.": {
   "en": "Concert 'EFRAT - UNBOUND' listed for 26 de noviembre on the club's BAC Credomatic ticket page.",
   "es": "Concert 'EFRAT - UNBOUND' listed for 26 de noviembre on the club's BAC Credomatic ticket page."
- },
- "Concierto Navideño Parque Norte": {
-  "en": "Parque Norte Christmas Concert",
-  "es": "Concierto Navideño Parque Norte"
- },
- "Concierto Navideño en el Este": {
-  "en": "Christmas Concert in the East",
-  "es": "Concierto Navideño en el Este"
  },
  "Concierto a la luz de las velas con The Panama City String Quartet interpretando unos 60 minutos de éxitos de Ed Sheeran y Coldplay. Puertas 30 minutos antes; entrada restringida una vez iniciado el concierto. Edad mínima 8 años.": {
   "en": "Candlelit concert with The Panama City String Quartet playing around 60 minutes of Ed Sheeran and Coldplay hits. Doors 30 minutes before; entry is restricted once the concert has started. Minimum age 8.",
@@ -5428,7 +4531,7 @@ const TX = {
   "es": "Concierto a la luz de las velas dedicado a Queen y ABBA, dentro de la temporada Candlelight en el Teatro Amador."
  },
  "Concierto a la luz de las velas en el Teatro Amador; el programa de esta noche es un tributo a los Beatles.": {
-  "en": "A concert by candlelight at Teatro Amador; tonight's programme is a tribute to the Beatles.",
+  "en": "A candlelit concert at Teatro Amador; tonight's programme is a tribute to the Beatles.",
   "es": "Concierto a la luz de las velas en el Teatro Amador; el programa de esta noche es un tributo a los Beatles."
  },
  "Concierto a la luz de las velas: Ed Sheeran y Coldplay.": {
@@ -5462,22 +4565,6 @@ const TX = {
  "Concierto de preludio navideño en la Biblioteca Nacional.": {
   "en": "A Christmas prelude concert at the National Library.",
   "es": "Concierto de preludio navideño en la Biblioteca Nacional."
- },
- "Concierto navideño de la Alcaldía de Panamá.": {
-  "en": "A Christmas concert staged by the City of Panama.",
-  "es": "Concierto navideño de la Alcaldía de Panamá."
- },
- "Concierto navideño de la Red Nacional de Orquestas y Coros Juveniles": {
-  "en": "Christmas concert by the National Network of Youth Orchestras and Choirs",
-  "es": "Concierto navideño de la Red Nacional de Orquestas y Coros Juveniles"
- },
- "Concierto navideño gratuito de la Orquesta Sinfónica Nacional, dentro de su Gira de Navidad 2026.": {
-  "en": "A free Christmas concert by the National Symphony Orchestra, part of its 2026 Christmas tour.",
-  "es": "Concierto navideño gratuito de la Orquesta Sinfónica Nacional, dentro de su Gira de Navidad 2026."
- },
- "Concierto navideño gratuito dirigido por Ricardo Risco y Alejandro Gutiérrez.": {
-  "en": "A free Christmas concert conducted by Ricardo Risco and Alejandro Gutiérrez.",
-  "es": "Concierto navideño gratuito dirigido por Ricardo Risco y Alejandro Gutiérrez."
  },
  "Concierto tributo a Peter Gabriel con Gabriel Agudo, por los 40 años del álbum So.": {
   "en": "A Peter Gabriel tribute concert with Gabriel Agudo, marking 40 years of the album So.",
@@ -5555,21 +4642,9 @@ const TX = {
   "en": "Costa del Este, Panama",
   "es": "Costa del Este, Panamá"
  },
- "Courtyard by Marriott, Ciudad de Panamá": {
-  "en": "Courtyard by Marriott, Panama City",
-  "es": "Courtyard by Marriott, Ciudad de Panamá"
- },
- "Cowboy Christmas Party": {
-  "en": "Cowboy Christmas Party",
-  "es": "Cowboy Christmas Party"
- },
  "Cowboys - Open Bar at The Venue Soho": {
   "en": "Cowboys - Open Bar at The Venue Soho",
   "es": "Cowboys - Open Bar at The Venue Soho"
- },
- "Cuentos y Cuerdas con Kafu Banton": {
-  "en": "Cuentos y Cuerdas (Stories and Strings) with Kafu Banton",
-  "es": "Cuentos y Cuerdas con Kafu Banton"
  },
  "Cultura Profética": {
   "en": "Cultura Profética",
@@ -5679,10 +4754,6 @@ const TX = {
   "en": "Dame Salsa (Give Me Salsa) - Orquesta Sociedad Anónima",
   "es": "Dame Salsa - Orquesta Sociedad Anónima"
  },
- "Dame Salsa: Edición Navideña": {
-  "en": "Dame Salsa: Christmas Edition",
-  "es": "Dame Salsa: Edición Navideña"
- },
  "Dame Salsa: Noche de Salsa con Orquesta Sociedad Anónima y DJ Abdel Romano": {
   "en": "Dame Salsa: Salsa Night with Orquesta Sociedad Anónima and DJ Abdel Romano",
   "es": "Dame Salsa: Noche de Salsa con Orquesta Sociedad Anónima y DJ Abdel Romano"
@@ -5715,10 +4786,6 @@ const TX = {
   "en": "From 8:00 to 8:45 a.m.",
   "es": "De 8:00 a 8:45 a.m."
  },
- "De 9:00 p.m. a 2:00 a.m., con DJ Kali Krush de Atlanta, cena y brindis de champaña incluidos. Información por WhatsApp al +1 512 705 6568.": {
-  "en": "From 9:00 p.m. to 2:00 a.m., with Atlanta's DJ Kali Krush; dinner and a champagne toast included. Information by WhatsApp on +1 512 705 6568.",
-  "es": "De 9:00 p.m. a 2:00 a.m., con DJ Kali Krush de Atlanta, cena y brindis de champaña incluidos. Información por WhatsApp al +1 512 705 6568."
- },
  "De Tal Palo 3 Astillas": {
   "en": "De Tal Palo 3 Astillas",
   "es": "De Tal Palo 3 Astillas"
@@ -5727,25 +4794,17 @@ const TX = {
   "en": "Municipal Decree No. 8: amplified music and dancing are banned across Panama district on 2 November from 06:00 to 18:00",
   "es": "Decreto Alcaldicio N.º 8: el distrito de Panamá prohíbe música amplificada y baile el 2 de noviembre de 06:00 a 18:00"
  },
- "Del 18 al 20 de diciembre.": {
-  "en": "18 to 20 December.",
-  "es": "Del 18 al 20 de diciembre."
- },
  "Del 24 al 25 de diciembre.": {
-  "en": "24 to 25 December.",
+  "en": "Running 24 to 25 December.",
   "es": "Del 24 al 25 de diciembre."
  },
  "Del 25 al 27 de diciembre.": {
-  "en": "25 to 27 December.",
+  "en": "Running 25 to 27 December.",
   "es": "Del 25 al 27 de diciembre."
  },
  "Del 27 al 28 de diciembre.": {
-  "en": "27 to 28 December.",
+  "en": "Running 27 to 28 December.",
   "es": "Del 27 al 28 de diciembre."
- },
- "Delirio Habanero, Ciudad de Panamá": {
-  "en": "Delirio Habanero, Panama City",
-  "es": "Delirio Habanero, Ciudad de Panamá"
  },
  "Dennis Cruz en Dunas Buenaventura": {
   "en": "Dennis Cruz at Dunas Buenaventura",
@@ -5807,10 +4866,6 @@ const TX = {
   "en": "From $15",
   "es": "Desde $15"
  },
- "Desde $150": {
-  "en": "From $150",
-  "es": "Desde $150"
- },
  "Desde $16.50": {
   "en": "From $16.50",
   "es": "Desde $16.50"
@@ -5842,10 +4897,6 @@ const TX = {
  "Desde $20": {
   "en": "From $20",
   "es": "Desde $20"
- },
- "Desde $20.59": {
-  "en": "From $20.59",
-  "es": "Desde $20.59"
  },
  "Desde $21": {
   "en": "From $21",
@@ -5939,10 +4990,6 @@ const TX = {
   "en": "From $45",
   "es": "Desde $45"
  },
- "Desde $49.99": {
-  "en": "From $49.99",
-  "es": "Desde $49.99"
- },
  "Desde $5": {
   "en": "From $5",
   "es": "Desde $5"
@@ -6032,12 +5079,8 @@ const TX = {
   "es": "Desfiles patrios — Separación de Panamá de Colombia y Día de la Bandera"
  },
  "Despedida de año de Fyahband, con reggae y dancehall; la banda anuncia que toca a las 9:00 p.m. en punto. Reservas 6155-0398.": {
-  "en": "Fyahband's end-of-year show, reggae and dancehall; the band says it plays at 9:00 p.m. sharp. Reservations 6155-0398.",
+  "en": "Fyahband's end-of-year show, with reggae and dancehall; the band says it plays at 9:00 p.m. sharp. Reservations 6155-0398.",
   "es": "Despedida de año de Fyahband, con reggae y dancehall; la banda anuncia que toca a las 9:00 p.m. en punto. Reservas 6155-0398."
- },
- "Despide el año a lo grande: New Year's Eve": {
-  "en": "See the year out in style: New Year's Eve",
-  "es": "Despide el año a lo grande: New Year's Eve"
  },
  "Después de dos funciones completamente SOLD OUT, El Panameño No Quiere Trabajar regresa con su VOL. 3, esta vez en una edición especial de Halloween.": {
   "en": "After two completely SOLD OUT shows, El Panameño No Quiere Trabajar returns with its VOL. 3, this time in a special Halloween edition.",
@@ -6074,10 +5117,6 @@ const TX = {
  "Discoteca Chill Out, Ciudad de Panamá": {
   "en": "Discoteca Chill Out, Panama City",
   "es": "Discoteca Chill Out, Ciudad de Panamá"
- },
- "Diva Tropical, Ciudad de Panamá": {
-  "en": "Diva Tropical, Panama City",
-  "es": "Diva Tropical, Ciudad de Panamá"
  },
  "Documental en exhibición exclusiva": {
   "en": "Documentary in exclusive screening",
@@ -6139,10 +5178,6 @@ const TX = {
   "en": "Dunas Buenaventura",
   "es": "Dunas Buenaventura"
  },
- "Día de Reyes con Don Pablo Mures": {
-  "en": "Three Kings' Day with Don Pablo Mures",
-  "es": "Día de Reyes con Don Pablo Mures"
- },
  "Día del Niño en Parque Norte": {
   "en": "Children's Day at Parque Norte",
   "es": "Día del Niño en Parque Norte"
@@ -6162,14 +5197,6 @@ const TX = {
  "Early Dancer gratis · All Night Long $10": {
   "en": "Early Dancer free · All Night Long $10",
   "es": "Early Dancer gratis · All Night Long $10"
- },
- "Eclipse Boquete Fest Open Air: New Year's Eve": {
-  "en": "Eclipse Boquete Fest Open Air: New Year's Eve",
-  "es": "Eclipse Boquete Fest Open Air: New Year's Eve"
- },
- "Eclipse City New Year's Eve": {
-  "en": "Eclipse City New Year's Eve",
-  "es": "Eclipse City New Year's Eve"
  },
  "Edición de música electrónica de Casco Peatonal con los DJs Tom Sawyer, Monsi, Leo Perez, Jo.El, Koby y Klover Unique, desde las 3:00 pm. Open gin y sangría para ellas de 3:00 a 8:00 pm.": {
   "en": "The electronic music edition of Casco Peatonal with DJs Tom Sawyer, Monsi, Leo Perez, Jo.El, Koby and Klover Unique from 3:00 pm. Open gin and sangria for women from 3:00 to 8:00 pm.",
@@ -6207,10 +5234,6 @@ const TX = {
   "en": "Edificio BEC, Floor 3, Casco Antiguo (per a separate listing of the same venue)",
   "es": "Edificio BEC, piso 3, Casco Antiguo (per separate listing of same venue)"
  },
- "Edificio BEC, piso 3, Casco Antiguo, Ciudad de Panamá": {
-  "en": "Edificio BEC, 3rd floor, Casco Antiguo, Panama City",
-  "es": "Edificio BEC, piso 3, Casco Antiguo, Ciudad de Panamá"
- },
  "Edificio BEC, piso 3, Casco Antiguo, Panamá": {
   "en": "Edificio BEC, 3rd floor, Casco Antiguo, Panama",
   "es": "Edificio BEC, piso 3, Casco Antiguo, Panamá"
@@ -6239,17 +5262,9 @@ const TX = {
   "en": "Eighth edition of the Laguna Premium Boxing Promotions charity card, headlined by Kadir Macías and Leiner Rodríguez.",
   "es": "Octava edición de la cartelera benéfica de Laguna Premium Boxing Promotions, encabezada por Kadir Macías y Leiner Rodríguez."
  },
- "El Boticario, Ciudad de Panamá": {
-  "en": "El Boticario, Panama City",
-  "es": "El Boticario, Ciudad de Panamá"
- },
  "El Cangrejo, Ciudad de Panamá": {
   "en": "El Cangrejo, Panama City",
   "es": "El Cangrejo, Ciudad de Panamá"
- },
- "El Cascanueces — Ballet Nacional de Panamá": {
-  "en": "El Cascanueces (The Nutcracker) — Ballet Nacional de Panamá",
-  "es": "El Cascanueces — Ballet Nacional de Panamá"
  },
  "El Colegio II, Calle José D. de la Obaldía, Casco Antiguo, Panamá": {
   "en": "El Colegio II, Calle José D. de la Obaldía, Casco Antiguo, Panama",
@@ -6283,10 +5298,6 @@ const TX = {
   "en": "El Ritual del Jaguar (The Jaguar's Ritual)",
   "es": "El Ritual del Jaguar"
  },
- "El Roockie Unplugged": {
-  "en": "El Roockie Unplugged",
-  "es": "El Roockie Unplugged"
- },
  "El Show de SoyKleiii - 16 de Septiembre": {
   "en": "El Show de SoyKleiii - 16 September",
   "es": "El Show de SoyKleiii - 16 de Septiembre"
@@ -6304,11 +5315,11 @@ const TX = {
   "es": "El Tamborilero"
  },
  "El Terraplén programa esa misma noche Piso 002 · Jo! Jo! Jo! con DJ Joseph.": {
-  "en": "Terraplén also runs Piso 002 · Jo! Jo! Jo! with DJ Joseph the same night.",
+  "en": "Terraplén is also running Piso 002 · Jo! Jo! Jo! with DJ Joseph the same night.",
   "es": "El Terraplén programa esa misma noche Piso 002 · Jo! Jo! Jo! con DJ Joseph."
  },
  "El Topón de La Pintada": {
-  "en": "El Topón de La Pintada (a traditional folk gathering)",
+  "en": "El Topón de La Pintada",
   "es": "El Topón de La Pintada"
  },
  "El Tropicana Salsa Club, Ciudad de Panamá": {
@@ -6324,7 +5335,7 @@ const TX = {
   "es": "El creador de contenido familiar más viral de Venezuela llega al escenario con un espectáculo en vivo donde sus personajes más queridos cobran vida frente al público, Olga, Nohely y Andrea. Humor, música, interacción y momentos inolvidables se unen en una experiencia diseñada para toda la familia."
  },
  "El cuento del Cascanueces": {
-  "en": "El cuento del Cascanueces (The Nutcracker story)",
+  "en": "El cuento del Cascanueces (The Nutcracker)",
   "es": "El cuento del Cascanueces"
  },
  "El desfile navideño de la ciudad recorre la Cinta Costera desde las 3:00 p.m.; la Alcaldía anuncia cierres viales.": {
@@ -6334,10 +5345,6 @@ const TX = {
  "El desfile navideño de la ciudad recorre la Cinta Costera.": {
   "en": "The city's Christmas parade makes its way along the Cinta Costera.",
   "es": "El desfile navideño de la ciudad recorre la Cinta Costera."
- },
- "El listado del organizador dice «hora por confirmar», así que no se publica hora de inicio.": {
-  "en": "The organiser's listing says the time is still to be confirmed, so no start time is published.",
-  "es": "El listado del organizador dice «hora por confirmar», así que no se publica hora de inicio."
  },
  "El local no ha confirmado su estado tras el terremoto": {
   "en": "The venue has not confirmed its status since the earthquake",
@@ -6355,16 +5362,8 @@ const TX = {
   "en": "On October 31, be part of a magical night at the Hotel Plaza Herrera. Candle Sessions Halloween Night will be unforgettable!",
   "es": "El próximo 31 de octubre se parte de una noche mágica en el Hotel Plaza Herrera. ¡Candle Sessions Halloween Night será inolvidable!"
  },
- "El Ñeque Taproom, Ciudad de Panamá": {
-  "en": "El Ñeque Taproom, Panama City",
-  "es": "El Ñeque Taproom, Ciudad de Panamá"
- },
- "El Último Perreo: New Year Party": {
-  "en": "El Último Perreo: New Year Party",
-  "es": "El Último Perreo: New Year Party"
- },
  "Electronic Party en Hotel Riande Urban": {
-  "en": "Electronic Party at Hotel Riande Urban",
+  "en": "Electronic Party at the Hotel Riande Urban",
   "es": "Electronic Party en Hotel Riande Urban"
  },
  "Electronic Party • Soho Mall • Eclipse": {
@@ -6374,10 +5373,6 @@ const TX = {
  "Elefante de Venus improvise in Spanish at the Theatre Guild of Ancón on the eve of the ImprovMatch Gran Final that closes ImprovFest 2026.": {
   "en": "Elefante de Venus improvise in Spanish at the Theatre Guild of Ancón on the eve of the ImprovMatch Gran Final that closes ImprovFest 2026.",
   "es": "Elefante de Venus improvisa en español en el Theatre Guild of Ancón, en la víspera de la ImprovMatch Gran Final que cierra ImprovFest 2026."
- },
- "Eliaz: Una Canción a la Vez — Live Showcase": {
-  "en": "Eliaz: Una Canción a la Vez (One Song at a Time) — Live Showcase",
-  "es": "Eliaz: Una Canción a la Vez — Live Showcase"
  },
  "Emotions Dinner Show": {
   "en": "Emotions Dinner Show",
@@ -6515,10 +5510,6 @@ const TX = {
   "en": "Immersive multimedia show with more than 70 iconic Van Gogh works presented through large video projections accompanied by stirring soundtracks. Tuesday to Sunday from 12:00 noon to 7:00 pm (closed Monday).",
   "es": "Espectáculo multimedia inmersivo con más de 70 obras icónicas de Van Gogh presentadas mediante grandes proyecciones de video acompañadas de emocionantes bandas sonoras. Martes a domingo de 12:00 m hasta las 7:00 pm (lunes cerrado)."
  },
- "Espectáculo musical navideño de Sergio Díaz con Judith Lorick, en el club del American Trade Hotel.": {
-  "en": "A Christmas musical show by Sergio Díaz with Judith Lorick, at the American Trade Hotel's club.",
-  "es": "Espectáculo musical navideño de Sergio Díaz con Judith Lorick, en el club del American Trade Hotel."
- },
  "Espectáculo tributo con seis intérpretes, voces en vivo, coreografías y pantallas gigantes. Apto para todo el público.": {
   "en": "A tribute show with six performers, live vocals, choreography and giant screens. All ages.",
   "es": "Espectáculo tributo con seis intérpretes, voces en vivo, coreografías y pantallas gigantes. Apto para todo el público."
@@ -6542,10 +5533,6 @@ const TX = {
  "Estadio Emilio Royo, Ciudad Deportiva Irving Saladino": {
   "en": "Estadio Emilio Royo, Ciudad Deportiva Irving Saladino",
   "es": "Estadio Emilio Royo, Ciudad Deportiva Irving Saladino"
- },
- "Estadio Mariano Rivera, La Chorrera": {
-  "en": "Estadio Mariano Rivera, La Chorrera",
-  "es": "Estadio Mariano Rivera, La Chorrera"
  },
  "Estadio Rommel Fernández Gutiérrez": {
   "en": "Estadio Rommel Fernández Gutiérrez",
@@ -6651,10 +5638,6 @@ const TX = {
   "en": "Date, time and stadium confirmed by RPC (29 Nov and 2 Dec). Tickets through Ticketplus; parking $10. RPC reported the sell-out on 2 Dec.",
   "es": "Fecha, hora y sede confirmadas por RPC (29 nov y 2 dic). Entradas por Ticketplus; estacionamiento $10. RPC informó el lleno el 2 dic."
  },
- "Feria Familiar Parque Omar": {
-  "en": "Parque Omar Family Fair",
-  "es": "Feria Familiar Parque Omar"
- },
  "Feria Internacional de David": {
   "en": "Feria Internacional de David",
   "es": "Feria Internacional de David"
@@ -6731,21 +5714,9 @@ const TX = {
   "en": "FiddleJoe at Gold Coast Brewing Company",
   "es": "FiddleJoe at Gold Coast Brewing Company"
  },
- "Fiesta con open bar.": {
-  "en": "A party with an open bar.",
-  "es": "Fiesta con open bar."
- },
- "Fiesta de Año Nuevo con DJ": {
-  "en": "New Year party with a DJ",
-  "es": "Fiesta de Año Nuevo con DJ"
- },
  "Fiesta de Halloween en el rooftop con DJ Irving y DJ Joseph; premios en efectivo de $500 al mejor y al peor disfraz.": {
   "en": "Halloween party on the rooftop with DJ Irving and DJ Joseph; $500 cash prizes for the best and the worst costume.",
   "es": "Fiesta de Halloween en el rooftop con DJ Irving y DJ Joseph; premios en efectivo de $500 al mejor y al peor disfraz."
- },
- "Fiesta de fin de año con open bar.": {
-  "en": "An end-of-year party with an open bar.",
-  "es": "Fiesta de fin de año con open bar."
  },
  "Fiesta de reggaetón de los 2000 con Bailareggaetón Panamá y amigos, formato 'Boiler Style'.": {
   "en": "2000s reggaeton party with Bailareggaetón Panamá and friends, in 'Boiler Style' format.",
@@ -6762,10 +5733,6 @@ const TX = {
  "Fifth edition of the CCIAP's \"Entre Ideas\" series, run by its Dirección de Asuntos Gremiales with Grupo No. 11 de Publicidad y Comunicación. Myrja Ceballos Molinar, founder of Ceballos Molinar Consultores, on the overlooked factors that quietly erode a small business's profitability and how to detect and fix them. Held in the Salón Ernesto de la Guardia.": {
   "en": "Fifth edition of the CCIAP's \"Entre Ideas\" series, run by its Dirección de Asuntos Gremiales with Grupo No. 11 de Publicidad y Comunicación. Myrja Ceballos Molinar, founder of Ceballos Molinar Consultores, on the overlooked factors that quietly erode a small business's profitability and how to detect and fix them. Held in the Salón Ernesto de la Guardia.",
   "es": "Quinta edición de la serie «Entre Ideas» de la CCIAP, a cargo de su Dirección de Asuntos Gremiales con el Grupo No. 11 de Publicidad y Comunicación. Myrja Ceballos Molinar, fundadora de Ceballos Molinar Consultores, habla de los factores que suelen pasarse por alto y van desgastando la rentabilidad de una pequeña empresa, y de cómo detectarlos y corregirlos. Se realiza en el Salón Ernesto de la Guardia."
- },
- "Final Level 2026": {
-  "en": "Final Level 2026",
-  "es": "Final Level 2026"
  },
  "Final de la Liga Mayor de Fútbol Americano de Panamá. No se permite comida ni bebidas ni mascotas; niños menores de 12 no pagan.": {
   "en": "Final of the Liga Mayor de Fútbol Americano de Panamá (American football). No food, drinks or pets allowed; children under 12 don't pay.",
@@ -6811,10 +5778,6 @@ const TX = {
   "en": "Free (FreePartyGang) · $8 presale · $15 Combo Frenes",
   "es": "Free (FreePartyGang) · $8 preventa · $15 Combo Frenes"
  },
- "Frente a Megapolis Outlets, Avenida Balboa, Ciudad de Panamá": {
-  "en": "Opposite Megapolis Outlets, Avenida Balboa, Panama City",
-  "es": "Frente a Megapolis Outlets, Avenida Balboa, Ciudad de Panamá"
- },
  "Friday Hop": {
   "en": "Friday Hop",
   "es": "Friday Hop"
@@ -6848,7 +5811,7 @@ const TX = {
   "es": "Funciones a las 11:00 a.m. y a la 1:00 p.m."
  },
  "Funciones a las 11:00 a.m. y a la 1:00 p.m. Reservas 6867-7022.": {
-  "en": "Performances at 11:00 a.m. and 1:00 p.m. Bookings 6867-7022.",
+  "en": "Performances at 11:00 a.m. and 1:00 p.m. Reservations 6867-7022.",
   "es": "Funciones a las 11:00 a.m. y a la 1:00 p.m. Reservas 6867-7022."
  },
  "Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus.": {
@@ -6895,10 +5858,6 @@ const TX = {
   "en": "Furia Mansion Reggaetón: Bebiembre Edition",
   "es": "Furia Mansion Reggaetón: Bebiembre Edition"
  },
- "Furia NYE Party": {
-  "en": "Furia NYE Party",
-  "es": "Furia NYE Party"
- },
  "Furia X-Mas Eve": {
   "en": "Furia X-Mas Eve",
   "es": "Furia X-Mas Eve"
@@ -6931,10 +5890,6 @@ const TX = {
   "en": "Galera 200, Ciudad del Saber",
   "es": "Galera 200, Ciudad del Saber"
  },
- "Game Over 2026: 4th Edition": {
-  "en": "Game Over 2026: 4th Edition",
-  "es": "Game Over 2026: 4th Edition"
- },
  "General $12 + cargos (fase lanzamiento) · 2x1 $15": {
   "en": "General $12 + fees (launch phase) · 2-for-1 $15",
   "es": "General $12 + cargos (fase lanzamiento) · 2x1 $15"
@@ -6960,7 +5915,7 @@ const TX = {
   "es": "Gira Coral Chiriquí"
  },
  "Gira de Navidad 2026": {
-  "en": "Gira de Navidad 2026 (Christmas Tour 2026)",
+  "en": "Christmas Tour 2026",
   "es": "Gira de Navidad 2026"
  },
  "Gira por la exhibición La Huella Humana": {
@@ -7003,10 +5958,6 @@ const TX = {
   "en": "LPF Grand Final: Plaza Amador vs Deportivo Árabe Unido",
   "es": "Gran Final LPF: Plaza Amador vs Deportivo Árabe Unido"
  },
- "Gran Rumba Navideña After Office": {
-  "en": "Gran Rumba Navideña After Office (Christmas after-work party)",
-  "es": "Gran Rumba Navideña After Office"
- },
  "Gran gira de despedida de Andrés Parra con una noche de humor, verdades sin filtro y reflexión.": {
   "en": "Andrés Parra's big farewell tour with a night of humor, unfiltered truths and reflection.",
   "es": "Gran gira de despedida de Andrés Parra con una noche de humor, verdades sin filtro y reflexión."
@@ -7039,21 +5990,9 @@ const TX = {
   "en": "Free to $14",
   "es": "Gratis a $14"
  },
- "Gratis a $15": {
-  "en": "Free to $15",
-  "es": "Gratis a $15"
- },
  "Gratis a $20": {
   "en": "Free to $20",
   "es": "Gratis a $20"
- },
- "Gratis a $3.75": {
-  "en": "Free to $3.75",
-  "es": "Gratis a $3.75"
- },
- "Gratis a $35": {
-  "en": "Free to $35",
-  "es": "Gratis a $35"
  },
  "Gratis a $5": {
   "en": "Free to $5",
@@ -7074,10 +6013,6 @@ const TX = {
  "Gratis para nacionales y residentes; transporte interno B/.1.00": {
   "en": "Free for nationals and residents; internal transport B/.1.00",
   "es": "Gratis para nacionales y residentes; transporte interno B/.1.00"
- },
- "Greeicy — Candela World Tour": {
-  "en": "Greeicy — Candela World Tour",
-  "es": "Greeicy — Candela World Tour"
  },
  "Grinch vs. Santa — Livity Crew": {
   "en": "Grinch vs. Santa — Livity Crew",
@@ -7151,10 +6086,6 @@ const TX = {
   "en": "Haunted Routed - Candela Panamá (Pre Halloween)",
   "es": "Haunted Routed - Candela Panamá (Pre Halloween)"
  },
- "Hello 2027: Una Nueva Era": {
-  "en": "Hello 2027: Una Nueva Era (A New Era)",
-  "es": "Hello 2027: Una Nueva Era"
- },
  "Herrera F.C. vs Tauro F.C.": {
   "en": "Herrera F.C. vs Tauro F.C.",
   "es": "Herrera F.C. vs Tauro F.C."
@@ -7171,9 +6102,9 @@ const TX = {
   "en": "Histeriotipos",
   "es": "Histeriotipos"
  },
- "Home Run Derby": {
-  "en": "Home Run Derby",
-  "es": "Home Run Derby"
+ "Holy Day Christmas": {
+  "en": "Holy Day Christmas",
+  "es": "Holy Day Christmas"
  },
  "Homenaje al Día de las Madres: Marc Anthony, Wisin, Eddy Herrera y Los Rabanes": {
   "en": "Mother's Day Tribute: Marc Anthony, Wisin, Eddy Herrera and Los Rabanes",
@@ -7234,10 +6165,6 @@ const TX = {
  "Horarios en conflicto · Precio no publicado": {
   "en": "Sources disagree on the time · Price not published",
   "es": "Horarios en conflicto · Precio no publicado"
- },
- "Hosanna Church, Ciudad de Panamá": {
-  "en": "Hosanna Church, Panama City",
-  "es": "Hosanna Church, Ciudad de Panamá"
  },
  "Hotel Dann Carlton, Ciudad de Panamá": {
   "en": "Hotel Dann Carlton, Panama City",
@@ -7368,7 +6295,7 @@ const TX = {
   "es": "Investment Café"
  },
  "Isla Perico, Calzada de Amador, Ciudad de Panamá": {
-  "en": "Isla Perico, Amador Causeway, Panama City",
+  "en": "Isla Perico, Calzada de Amador, Panama City",
   "es": "Isla Perico, Calzada de Amador, Ciudad de Panamá"
  },
  "Islas de Atlapa": {
@@ -7435,13 +6362,9 @@ const TX = {
   "en": "Live jazz every Tuesday and Thursday.",
   "es": "Jazz en vivo todos los martes y jueves."
  },
- "Jhonathan Chávez": {
-  "en": "Jhonathan Chávez",
-  "es": "Jhonathan Chávez"
- },
- "Jhonathan Chávez y Los Triunfadores": {
-  "en": "Jhonathan Chávez y Los Triunfadores",
-  "es": "Jhonathan Chávez y Los Triunfadores"
+ "Jingle Bell Modafoka": {
+  "en": "Jingle Bell Modafoka",
+  "es": "Jingle Bell Modafoka"
  },
  "Join us in person for the Share The Joy Toy Drive Benefit Supper and spread smiles this season!": {
   "en": "Join us in person for the Share The Joy Toy Drive Benefit Supper and spread smiles this season!",
@@ -7519,10 +6442,6 @@ const TX = {
   "en": "Kaos Patria y Timbales - Dianas (dawn serenades) 2026 (+18)",
   "es": "Kaos Patria y Timbales - Dianas 2026 (+18)"
  },
- "Karaoke Otaku: Edición de Navidad": {
-  "en": "Otaku Karaoke: Christmas Edition",
-  "es": "Karaoke Otaku: Edición de Navidad"
- },
  "Karaoke night": {
   "en": "Karaoke night",
   "es": "Noche de karaoke"
@@ -7542,10 +6461,6 @@ const TX = {
  "LATIN AMERICAN FASHION WEEK - 20 SEPT, en Hotel Dann Carlton - Piscina.": {
   "en": "LATIN AMERICAN FASHION WEEK - 20 SEPT, at Hotel Dann Carlton - Pool.",
   "es": "LATIN AMERICAN FASHION WEEK - 20 SEPT, en Hotel Dann Carlton - Piscina."
- },
- "LAVIERY en Cervecería Central Taproom": {
-  "en": "LAVIERY at Cervecería Central Taproom",
-  "es": "LAVIERY en Cervecería Central Taproom"
  },
  "LPF Apertura 2026, jornada 15: Alianza FC vs Deportivo Árabe Unido": {
   "en": "LPF Apertura 2026, matchday 15: Alianza FC vs Deportivo Árabe Unido",
@@ -7603,10 +6518,6 @@ const TX = {
   "en": "La Chorrera, Panamá Oeste",
   "es": "La Chorrera, Panamá Oeste"
  },
- "La Colectiva en Vivo": {
-  "en": "La Colectiva live",
-  "es": "La Colectiva en Vivo"
- },
  "La Coralina Island House, Isla Colón, Bocas del Toro": {
   "en": "La Coralina Island House, Isla Colón, Bocas del Toro",
   "es": "La Coralina Island House, Isla Colón, Bocas del Toro"
@@ -7638,14 +6549,6 @@ const TX = {
  "La Mansión de las Almas Perdidas": {
   "en": "La Mansión de las Almas Perdidas (The Mansion of Lost Souls)",
   "es": "La Mansión de las Almas Perdidas"
- },
- "La Manzana, Ciudad de Panamá": {
-  "en": "La Manzana, Panama City",
-  "es": "La Manzana, Ciudad de Panamá"
- },
- "La Naviband": {
-  "en": "La Naviband",
-  "es": "La Naviband"
  },
  "La Noche del Dólar": {
   "en": "La Noche del Dólar (Dollar Night)",
@@ -7683,13 +6586,9 @@ const TX = {
   "en": "La Scène presents Mayito. Doors and vinyl DJ at 7:00 p.m.; show at 8:00 p.m.",
   "es": "La Scène presenta a Mayito. Puertas y DJ vinilo 7:00 p. m.; show 8:00 p. m."
  },
- "La Siesta de Tocumen, Ciudad de Panamá": {
-  "en": "La Siesta de Tocumen, Panama City",
-  "es": "La Siesta de Tocumen, Ciudad de Panamá"
- },
- "La banda de reggae Fyahband cierra el año con una despedida para Kiran David. Cover gratis. Reservas 6155-0398.": {
-  "en": "Reggae band Fyahband close out the year with a farewell for Kiran David. Free cover. Reservations 6155-0398.",
-  "es": "La banda de reggae Fyahband cierra el año con una despedida para Kiran David. Entrada libre. Reservas 6155-0398."
+ "La agenda lo lista también como La Magia de la Navidad y Celebra la Magia de la Navidad, con precios distintos ($50 y $52), así que no se publica precio.": {
+  "en": "The agenda also lists it as La Magia de la Navidad and Celebra la Magia de la Navidad, at different prices ($50 and $52), so no price is published.",
+  "es": "La agenda lo lista también como La Magia de la Navidad y Celebra la Magia de la Navidad, con precios distintos ($50 y $52), así que no se publica precio."
  },
  "La banda panameña de rock Los 33 en vivo en Rock&Folk PTY, sala de San Francisco dedicada al rock en directo.": {
   "en": "Panamanian rock band Los 33 live at Rock&Folk PTY, a San Francisco room dedicated to live rock.",
@@ -7707,16 +6606,8 @@ const TX = {
   "en": "The ticket seller announces \"NEW VENUE: PLAZA FIGALI\" and Telemetro confirms it (1 Dec). Show at 8:00 p.m.; doors time not published. Parking at Fosa Figali $10 through Ticketplus.",
   "es": "La boletería anuncia \"NUEVO RECINTO: PLAZA FIGALI\" y Telemetro lo confirma (1 dic). Show 8:00 p.m.; hora de puertas no publicada. Estacionamiento en Fosa Figali $10 por Ticketplus."
  },
- "La cantante colombiana Greeicy trae su Candela World Tour a Panamá. Cuatro secciones: Gold desde $39.59, Platinum desde $79.19, VIP desde $105.59 y Lounge desde $131.98.": {
-  "en": "Colombian singer Greeicy brings her Candela World Tour to Panama. Four sections: Gold from $39.59, Platinum from $79.19, VIP from $105.59 and Lounge from $131.98.",
-  "es": "La cantante colombiana Greeicy trae su Candela World Tour a Panamá. Cuatro secciones: Gold desde $39.59, Platinum desde $79.19, VIP desde $105.59 y Lounge desde $131.98."
- },
- "La fiesta de fin de año de la Alcaldía de Panamá, de 8:00 p.m. a 4:00 a.m. del 1 de enero, con artistas nacionales e internacionales y fuegos artificiales a la medianoche. Los artistas no han sido anunciados.": {
-  "en": "The City of Panama's end-of-year party, from 8:00 p.m. to 4:00 a.m. on 1 January, with national and international artists and fireworks at midnight. The line-up has not been announced.",
-  "es": "La fiesta de fin de año de la Alcaldía de Panamá, de 8:00 p.m. a 4:00 a.m. del 1 de enero, con artistas nacionales e internacionales y fuegos artificiales a la medianoche. Los artistas no han sido anunciados."
- },
  "La gran fiesta de los venezolanos en Panamá": {
-  "en": "La gran fiesta de los venezolanos en Panamá (the Venezuelan community's party)",
+  "en": "The big Venezuelan party in Panama",
   "es": "La gran fiesta de los venezolanos en Panamá"
  },
  "La obra expone la histórica rivalidad y relación entre las famosas e históricas monarcas María Estuardo de Escocia e Isabel I de Inglaterra.": {
@@ -7760,7 +6651,7 @@ const TX = {
   "es": "Las Totumas de Atlapa"
  },
  "Las puertas abren a las 5:00 p.m. La fecha fue reprogramada y las entradas compradas antes siguen siendo válidas; la primera localidad se agotó y se habilitó una nueva en el estadio, hasta $80 según Panatickets.": {
-  "en": "Doors open at 5:00 p.m. The date was rescheduled and tickets bought earlier remain valid; the first allocation sold out and a new one was released at the stadium, up to $80 according to Panatickets.",
+  "en": "Doors at 5:00 p.m. The date was rescheduled and tickets bought earlier remain valid; the first allocation sold out and a new one opened at the stadium, up to $80 according to Panatickets.",
   "es": "Las puertas abren a las 5:00 p.m. La fecha fue reprogramada y las entradas compradas antes siguen siendo válidas; la primera localidad se agotó y se habilitó una nueva en el estadio, hasta $80 según Panatickets."
  },
  "Latin American Fashion Week": {
@@ -7787,13 +6678,9 @@ const TX = {
   "en": "Latin jazz, rock or other live music",
   "es": "Latin jazz, rock u otra música en vivo"
  },
- "Latitude 47, Ciudad de Panamá": {
-  "en": "Latitude 47, Panama City",
-  "es": "Latitude 47, Ciudad de Panamá"
- },
- "Lelolay, Ciudad de Panamá": {
-  "en": "Lelolay, Panama City",
-  "es": "Lelolay, Ciudad de Panamá"
+ "Lawless Christmas": {
+  "en": "Lawless Christmas",
+  "es": "Lawless Christmas"
  },
  "Libia Montaño interviene como solista en la 'Misa Criolla' de Ariel Ramírez durante el concierto de clausura del encuentro.": {
   "en": "Libia Montaño appears as soloist in Ariel Ramírez's 'Misa Criolla' during the closing concert of the gathering.",
@@ -7839,17 +6726,9 @@ const TX = {
   "en": "Live shows from Wednesday to Saturday. Monday and Tuesday lounge area with an incredible atmosphere. Lineup: Caribbean Night 7:00 PM, Spotlight Talent Show 8:30 p.m., Jungle Fever 9:30 pm, Velvet Nights 10:30.",
   "es": "Shows en vivo de miércoles a sábado. Lunes y martes, zona lounge con un ambiente increíble. Cartelera: Caribbean Night 7:00 PM, Spotlight Talent Show 8:30 p.m., Jungle Fever 9:30 pm, Velvet Nights 10:30."
  },
- "Live soul band, meet-and-greet mixer and a pop-up game night - spades, dominoes and bid whist. Oxtails, jerk chicken, wings and cocktails.": {
-  "en": "Live soul band, meet-and-greet mixer and a pop-up game night - spades, dominoes and bid whist. Oxtails, jerk chicken, wings and cocktails.",
-  "es": "Banda de soul en vivo, mixer de meet-and-greet y una noche de juegos pop-up: spades, dominó y bid whist. Oxtails, jerk chicken, alitas y cócteles."
- },
  "Llego el momento de vivir la fiesta que une la noche de brujas con nuestras queens en una Iconic Experience.": {
   "en": "The time has come to live the party that joins Halloween night with our queens in an Iconic Experience.",
   "es": "Llegó el momento de vivir la fiesta que une la noche de brujas con nuestras queens en una Iconic Experience."
- },
- "Local 1, Av. Domingo Díaz, Ciudad de Panamá": {
-  "en": "Local 1, Av. Domingo Díaz, Panama City",
-  "es": "Local 1, Av. Domingo Díaz, Ciudad de Panamá"
  },
  "Located on the ground floor of a restored colonial building, Platea is open only on Friday and Saturday nights, with hot salsa bands on Fridays and Latin jazz, rock, and other types of live music on Saturdays.": {
   "en": "Located on the ground floor of a restored colonial building, Platea is open only on Friday and Saturday nights, with hot salsa bands on Fridays and Latin jazz, rock, and other types of live music on Saturdays.",
@@ -7888,20 +6767,12 @@ const TX = {
   "es": "Los Andes, Ciudad de Panamá"
  },
  "Los Patrones de la Cumbia en Mi Pueblito, de 8:00 p.m. a 4:00 a.m. La fase de lanzamiento sube a $17.25 después.": {
-  "en": "The Patrones de la Cumbia at Mi Pueblito, from 8:00 p.m. to 4:00 a.m. The launch-phase ticket rises to $17.25 afterwards.",
+  "en": "Los Patrones de la Cumbia at Mi Pueblito, 8:00 p.m. to 4:00 a.m. The launch price rises to $17.25 afterwards.",
   "es": "Los Patrones de la Cumbia en Mi Pueblito, de 8:00 p.m. a 4:00 a.m. La fase de lanzamiento sube a $17.25 después."
- },
- "Los patrones de la cumbia": {
-  "en": "Los patrones de la cumbia (the cumbia masters)",
-  "es": "Los patrones de la cumbia"
  },
  "Los sábados, latin jazz, rock u otra música en vivo. Llamar antes.": {
   "en": "On Saturdays, Latin jazz, rock or other live music. Call ahead.",
   "es": "Los sábados, latin jazz, rock u otra música en vivo. Llamar antes."
- },
- "Lámpara de Luna: Espíritu de la Navidad": {
-  "en": "Lámpara de Luna: Espíritu de la Navidad (Spirit of Christmas)",
-  "es": "Lámpara de Luna: Espíritu de la Navidad"
  },
  "MAC Panamá, Ancón": {
   "en": "MAC Panamá, Ancón",
@@ -7944,12 +6815,8 @@ const TX = {
   "es": "Magic Christmas"
  },
  "Mala Conducta": {
-  "en": "Mala Conducta",
+  "en": "Mala Conducta (Bad Behaviour)",
   "es": "Mala Conducta"
- },
- "Malportados Christmas": {
-  "en": "Malportados Christmas",
-  "es": "Malportados Christmas"
  },
  "Manicomio Salvaje | Casa Jaguar Halloween": {
   "en": "Manicomio Salvaje | Casa Jaguar Halloween",
@@ -7958,10 +6825,6 @@ const TX = {
  "Manny Papeleta": {
   "en": "Manny Papeleta",
   "es": "Manny Papeleta"
- },
- "Maral, Ciudad de Panamá": {
-  "en": "Maral, Panama City",
-  "es": "Maral, Ciudad de Panamá"
  },
  "Maratón Internacional de Panamá 2026": {
   "en": "Panama International Marathon 2026",
@@ -8003,6 +6866,10 @@ const TX = {
   "en": "Marketing Tech Summit Panamá 2026",
   "es": "Marketing Tech Summit Panamá 2026"
  },
+ "Marula Cocina Boutique, Ciudad de Panamá": {
+  "en": "Marula Cocina Boutique, Panama City",
+  "es": "Marula Cocina Boutique, Ciudad de Panamá"
+ },
  "Media Maratón Desafía tus límites Vol. 2": {
   "en": "Desafía tus límites Half Marathon Vol. 2",
   "es": "Media Maratón Desafía tus límites Vol. 2"
@@ -8031,16 +6898,24 @@ const TX = {
   "en": "Megapolis Outlet Mall, Avenida Balboa, Panama City",
   "es": "Megapolis Outlet Mall, Avenida Balboa, Ciudad de Panamá"
  },
+ "Menú de tres tiempos, música en vivo y DJ.": {
+  "en": "A three-course menu, live music and a DJ.",
+  "es": "Menú de tres tiempos, música en vivo y DJ."
+ },
  "Mercadito MAC": {
   "en": "MAC little market",
   "es": "Mercadito MAC"
+ },
+ "Mercadito Navideño": {
+  "en": "Christmas Market",
+  "es": "Mercadito Navideño"
  },
  "Mercadito del Biomuseo": {
   "en": "Biomuseo little market",
   "es": "Mercadito del Biomuseo"
  },
  "Mercadito del Casco: Bazar Navideño": {
-  "en": "Mercadito del Casco: Christmas Bazaar",
+  "en": "Casco Market: Christmas Bazaar",
   "es": "Mercadito del Casco: Bazar Navideño"
  },
  "Mercadito en el Museo de Arte Contemporáneo; se permite el ingreso de mascotas.": {
@@ -8060,11 +6935,11 @@ const TX = {
   "es": "Mercado de emprendedores dentro de la programación navideña del Casco Antiguo."
  },
  "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo.": {
-  "en": "A local makers' market in the Casco Christmas programme, Thursday to Sunday.",
+  "en": "A local makers' market within the Casco Christmas programme, Thursday to Sunday.",
   "es": "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo."
  },
  "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo. El horario de los días feriados no ha sido publicado; confirma antes de ir.": {
-  "en": "A local makers' market in the Casco Christmas programme, Thursday to Sunday. Holiday opening hours have not been published; check before going.",
+  "en": "A local makers' market within the Casco Christmas programme, Thursday to Sunday. Holiday hours have not been published; check before you go.",
   "es": "Mercado de emprendedores locales dentro del programa Casco Christmas, de jueves a domingo. El horario de los días feriados no ha sido publicado; confirma antes de ir."
  },
  "Mercado de emprendedores locales dentro del programa Casco Christmas.": {
@@ -8131,10 +7006,6 @@ const TX = {
   "en": "Millennium Plaza, Av. A. Waked, Colón",
   "es": "Millennium Plaza, Av. A. Waked, Colón"
  },
- "Ministerio de Cultura": {
-  "en": "Ministry of Culture",
-  "es": "Ministerio de Cultura"
- },
  "Ministerio de Cultura, Edificio Tula, piso M (Salón de Capacitación)": {
   "en": "Ministerio de Cultura, Edificio Tula, mezzanine floor (Training Room)",
   "es": "Ministerio de Cultura, Edificio Tula, piso M (Salón de Capacitación)"
@@ -8142,10 +7013,6 @@ const TX = {
  "Mirador del Pacífico, Cinta Costera": {
   "en": "Mirador del Pacífico, Cinta Costera",
   "es": "Mirador del Pacífico, Cinta Costera"
- },
- "Mirador del Pacífico, Cinta Costera, Ciudad de Panamá": {
-  "en": "Mirador del Pacífico, Cinta Costera, Panama City",
-  "es": "Mirador del Pacífico, Cinta Costera, Ciudad de Panamá"
  },
  "Miramar Plaza, Avenida Balboa, Ciudad de Panamá": {
   "en": "Miramar Plaza, Avenida Balboa, Panama City",
@@ -8315,24 +7182,20 @@ const TX = {
   "en": "NOSTALGIA: Calling All the Monsters",
   "es": "NOSTALGIA: Calling All the Monsters"
  },
- "NYE Dinner & Party": {
-  "en": "NYE Dinner & Party",
-  "es": "NYE Dinner & Party"
- },
- "NYE Party 2027": {
-  "en": "NYE Party 2027",
-  "es": "NYE Party 2027"
- },
  "Nature Rec. Halloween Edition": {
   "en": "Nature Rec. Halloween Edition",
   "es": "Nature Rec. Halloween Edition"
  },
+ "Navidad Late Night Music": {
+  "en": "Navidad Late Night Music",
+  "es": "Navidad Late Night Music"
+ },
  "Navidad Ochentera": {
-  "en": "Navidad Ochentera (Eighties Christmas)",
+  "en": "Eighties Christmas",
   "es": "Navidad Ochentera"
  },
  "Navidad a lo Latino": {
-  "en": "Navidad a lo Latino (Christmas, Latin style)",
+  "en": "Christmas, Latin style",
   "es": "Navidad a lo Latino"
  },
  "Navidad con Samy & Sandra Sandoval": {
@@ -8347,9 +7210,9 @@ const TX = {
   "en": "Christmas in Parque Omar: live music and a living nativity",
   "es": "Navidad en el Parque Omar: música en vivo y nacimiento viviente"
  },
- "Naviferia": {
-  "en": "Naviferia (Christmas fair)",
-  "es": "Naviferia"
+ "Negroni Night en The 1920 Speakeasy": {
+  "en": "Negroni Night at The 1920 Speakeasy",
+  "es": "Negroni Night en The 1920 Speakeasy"
  },
  "New Year's Eve in Panamá 2027": {
   "en": "New Year's Eve in Panamá 2027",
@@ -8384,7 +7247,7 @@ const TX = {
   "es": "Noche Carmesí: Third Moon"
  },
  "Noche Emo": {
-  "en": "Noche Emo (Emo Night)",
+  "en": "Emo Night",
   "es": "Noche Emo"
  },
  "Noche acústica con banda invitada": {
@@ -8406,6 +7269,10 @@ const TX = {
  "Noche de canto del Himno Santeño con vigilia.": {
   "en": "An evening of singing the Himno Santeño, with a vigil.",
   "es": "Noche de canto del Himno Santeño con vigilia."
+ },
+ "Noche de electrónica en dos escenarios, con Kotoe en el main stage, Charles Bell B2B Gerard R, SILMAN y KEENE. Puertas 11:59 p.m. La agenda lo lista siete veces con títulos distintos; es una sola noche.": {
+  "en": "A two-stage electronic night with Kotoe on the main stage, Charles Bell B2B Gerard R, SILMAN and KEENE. Doors 11:59 p.m. The agenda lists it seven times under different names; it is one night.",
+  "es": "Noche de electrónica en dos escenarios, con Kotoe en el main stage, Charles Bell B2B Gerard R, SILMAN y KEENE. Puertas 11:59 p.m. La agenda lo lista siete veces con títulos distintos; es una sola noche."
  },
  "Noche de jazz en Les Mecs": {
   "en": "Jazz night at Les Mecs",
@@ -8468,7 +7335,7 @@ const TX = {
   "es": "Noche semanal de spoken word y micrófono abierto, con música de DJ Panama Red."
  },
  "Noche semanal de spoken word y micrófono abierto, de 7:00 a 11:00 p.m., con música de DJ Panamá Red.": {
-  "en": "The weekly spoken-word and open-mic night, 7:00 to 11:00 p.m., with music by DJ Panamá Red.",
+  "en": "A weekly spoken-word and open-mic night, 7:00 to 11:00 p.m., with music from DJ Panamá Red.",
   "es": "Noche semanal de spoken word y micrófono abierto, de 7:00 a 11:00 p.m., con música de DJ Panamá Red."
  },
  "Noche underground de techno y house presentada por Tribal Gathering Sessions, con Fea, Mugrosa, Rucutum y Sam León, entre otros.": {
@@ -8487,16 +7354,12 @@ const TX = {
   "en": "Play by Santiago Serrano directed by Alex González. A story exploring relationships, memories and the decisions that stay with us over time.",
   "es": "Obra de teatro de Santiago Serrano dirigida por Alex González. Una historia que explora las relaciones, los recuerdos y las decisiones que permanecen en nosotros a través del tiempo."
  },
- "Official Passa Passa Dancehall Party": {
-  "en": "Official Passa Passa Dancehall Party",
-  "es": "Official Passa Passa Dancehall Party"
- },
  "Oficinas de AmCham Panamá": {
   "en": "AmCham Panama offices",
   "es": "Oficinas de AmCham Panamá"
  },
  "Oficinas de AmCham Panamá, Ciudad de Panamá": {
-  "en": "AmCham Panama offices, Panama City",
+  "en": "AmCham Panamá offices, Panama City",
   "es": "Oficinas de AmCham Panamá, Ciudad de Panamá"
  },
  "Ofrenda floral a los próceres de la Independencia (Colón)": {
@@ -8559,21 +7422,13 @@ const TX = {
   "en": "Open bar from 10:00 p.m. to 2:00 a.m., with DJ Dímelo Ache.",
   "es": "Open bar de 10:00 p.m. a 2:00 a.m., con DJ Dímelo Ache."
  },
- "Open bar de 6:00 p.m. a medianoche.": {
-  "en": "Open bar from 6:00 p.m. to midnight.",
-  "es": "Open bar de 6:00 p.m. a medianoche."
- },
- "Open bar de 9:00 p.m. a 3:00 a.m.": {
-  "en": "Open bar from 9:00 p.m. to 3:00 a.m.",
-  "es": "Open bar de 9:00 p.m. a 3:00 a.m."
- },
  "Open bar hasta las 3:00 a.m.": {
   "en": "Open bar until 3:00 a.m.",
   "es": "Open bar hasta las 3:00 a.m."
  },
- "Open bar toda la noche.": {
-  "en": "Open bar all night.",
-  "es": "Open bar toda la noche."
+ "Open bar toda la noche, según el propio listado.": {
+  "en": "Open bar all night, according to the listing itself.",
+  "es": "Open bar toda la noche, según el propio listado."
  },
  "Open-air Saturday morning yoga class on the beach.": {
   "en": "Open-air Saturday morning yoga class on the beach.",
@@ -8595,17 +7450,9 @@ const TX = {
   "en": "Strategic opportunity to connect with decision-makers, generate qualified leads and strengthen your presence.",
   "es": "Oportunidad estratégica para conectar con decisores, generar leads calificados y fortalecer su presencia."
  },
- "Orquesta Sinfónica Nacional en Plaza Catedral": {
-  "en": "National Symphony Orchestra at Plaza Catedral",
-  "es": "Orquesta Sinfónica Nacional en Plaza Catedral"
- },
  "Orquesta Sinfónica Nacional presenta: Muestra de Compositores Panameños": {
   "en": "National Symphony Orchestra presents: Panamanian Composers Showcase",
   "es": "Orquesta Sinfónica Nacional presenta: Muestra de Compositores Panameños"
- },
- "Orquesta Sinfónica Nacional: Gira de Navidad": {
-  "en": "National Symphony Orchestra: Christmas Tour",
-  "es": "Orquesta Sinfónica Nacional: Gira de Navidad"
  },
  "Orquesta Sociedad Anónima plays salsa with brass and timbales, with DJ sets by Abdel Romano before and after the show.": {
   "en": "Orquesta Sociedad Anónima plays salsa with brass and timbales, with DJ sets by Abdel Romano before and after the show.",
@@ -8632,7 +7479,7 @@ const TX = {
   "es": "PBC Penonomé Brew Co., Vía Argentina, El Cangrejo, Ciudad de Panamá"
  },
  "PECA Diciembre": {
-  "en": "PECA Diciembre",
+  "en": "PECA December",
   "es": "PECA Diciembre"
  },
  "PH Dream Plaza, Av. Centenario, Ciudad de Panamá": {
@@ -8795,10 +7642,6 @@ const TX = {
   "en": "Parque Los Ángeles, Betania",
   "es": "Parque Los Ángeles, Betania"
  },
- "Parque Norte, Ciudad de Panamá": {
-  "en": "Parque Norte, Panama City",
-  "es": "Parque Norte, Ciudad de Panamá"
- },
  "Parque Omar, Ciudad de Panamá": {
   "en": "Parque Omar, Panama City",
   "es": "Parque Omar, Ciudad de Panamá"
@@ -8811,10 +7654,6 @@ const TX = {
   "en": "Parque Rufina Alfaro, La Villa de Los Santos, Los Santos",
   "es": "Parque Rufina Alfaro, La Villa de Los Santos, Los Santos"
  },
- "Parque Urracá, Bella Vista, Ciudad de Panamá": {
-  "en": "Parque Urracá, Bella Vista, Panama City",
-  "es": "Parque Urracá, Bella Vista, Ciudad de Panamá"
- },
  "Parques y plazas de los corregimientos": {
   "en": "Parks and plazas across the city districts",
   "es": "Parques y plazas de los corregimientos"
@@ -8822,10 +7661,6 @@ const TX = {
  "Parroquia Nuestra Señora del Carmen, David": {
   "en": "Parroquia Nuestra Señora del Carmen, David",
   "es": "Parroquia Nuestra Señora del Carmen, David"
- },
- "Parroquia San Lucas, Ciudad de Panamá": {
-  "en": "Parroquia San Lucas, Panama City",
-  "es": "Parroquia San Lucas, Ciudad de Panamá"
  },
  "Partido de la Liga Panameña de Fútbol (LPF Tigo), Torneo Apertura 2026.": {
   "en": "Liga Panameña de Fútbol (LPF Tigo) match, Torneo Apertura 2026.",
@@ -8875,10 +7710,6 @@ const TX = {
   "en": "Pepe Bahía in concert",
   "es": "Pepe Bahía en concierto"
  },
- "Perezoso Taproom, Ciudad de Panamá": {
-  "en": "Perezoso Taproom, Panama City",
-  "es": "Perezoso Taproom, Ciudad de Panamá"
- },
  "Perpetua Halloween 2026 (open bar hasta las 3am)": {
   "en": "Perpetua Halloween 2026 (open bar until 3am)",
   "es": "Perpetua Halloween 2026 (open bar hasta las 3am)"
@@ -8919,10 +7750,6 @@ const TX = {
   "en": "Piece by the KOMOCO company (Italy), 20 min, at the 15th edition of PRISMA.",
   "es": "Pieza de la compañía KOMOCO (Italia), 20 min, en la 15.ª edición de PRISMA."
  },
- "Pink Dust: Venao PsyTrance New Year's Eve Gathering": {
-  "en": "Pink Dust: Venao PsyTrance New Year's Eve Gathering",
-  "es": "Pink Dust: Venao PsyTrance New Year's Eve Gathering"
- },
  "Pink Obsession Open Bar hasta las 3am": {
   "en": "Pink Obsession Open Bar until 3am",
   "es": "Pink Obsession Open Bar hasta las 3am"
@@ -8932,12 +7759,8 @@ const TX = {
   "es": "Pinta tu Panameña"
  },
  "Pinta tu Taza: Christmas Edition": {
-  "en": "Pinta tu Taza: Christmas Edition (paint your own mug)",
+  "en": "Paint Your Mug: Christmas Edition",
   "es": "Pinta tu Taza: Christmas Edition"
- },
- "Pintas y Plenas": {
-  "en": "Pintas y Plenas (pints and plena)",
-  "es": "Pintas y Plenas"
  },
  "Piso 12, Calle 50, Panamá": {
   "en": "12th floor, Calle 50, Panama",
@@ -8960,16 +7783,12 @@ const TX = {
   "es": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero)."
  },
  "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m.": {
-  "en": "An open-air ice rink in the Casco, part of the Casco Christmas programme (29 November to 10 January). Hours: Monday and Tuesday 4:00 to 10:00 p.m., Wednesday to Sunday 12:00 noon to 10:00 p.m.",
+  "en": "An open-air ice rink in the Casco, within the Casco Christmas programme (29 November to 10 January). Hours: Monday and Tuesday 4:00 to 10:00 p.m., Wednesday to Sunday noon to 10:00 p.m.",
   "es": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m."
  },
  "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m. El horario de los días feriados no ha sido publicado; confirma antes de ir.": {
-  "en": "An open-air ice rink in the Casco, part of the Casco Christmas programme (29 November to 10 January). Hours: Monday and Tuesday 4:00 to 10:00 p.m., Wednesday to Sunday 12:00 noon to 10:00 p.m. Holiday opening hours have not been published; check before going.",
+  "en": "An open-air ice rink in the Casco, within the Casco Christmas programme (29 November to 10 January). Hours: Monday and Tuesday 4:00 to 10:00 p.m., Wednesday to Sunday noon to 10:00 p.m. Holiday hours have not been published; check before you go.",
   "es": "Pista de hielo al aire libre en el Casco, dentro del programa Casco Christmas (29 de noviembre al 10 de enero). Horario: lunes y martes de 4:00 a 10:00 p.m., miércoles a domingo de 12:00 m.d. a 10:00 p.m. El horario de los días feriados no ha sido publicado; confirma antes de ir."
- },
- "Planta Baja, Calle A, El Cangrejo, Ciudad de Panamá": {
-  "en": "Ground floor, Calle A, El Cangrejo, Panama City",
-  "es": "Planta Baja, Calle A, El Cangrejo, Ciudad de Panamá"
  },
  "Planta baja del antiguo Hotel Colombia, Plaza Bolívar, Casco Viejo": {
   "en": "Ground floor of the former Hotel Colombia, Plaza Bolívar, Casco Viejo",
@@ -9079,10 +7898,6 @@ const TX = {
   "en": "Plaza Herrera, Calle 9na Oeste, Casco Viejo, Panama City",
   "es": "Plaza Herrera, Calle 9na Oeste, Casco Viejo, Panamá"
  },
- "Plaza Herrera, Casco Antiguo, Ciudad de Panamá": {
-  "en": "Plaza Herrera, Casco Antiguo, Panama City",
-  "es": "Plaza Herrera, Casco Antiguo, Ciudad de Panamá"
- },
  "Plaza Herrera, Casco Viejo": {
   "en": "Plaza Herrera, Casco Viejo",
   "es": "Plaza Herrera, Casco Viejo"
@@ -9090,10 +7905,6 @@ const TX = {
  "Plaza Palmeira": {
   "en": "Plaza Palmeira",
   "es": "Plaza Palmeira"
- },
- "Plaza Porras, Ciudad de Panamá": {
-  "en": "Plaza Porras, Panama City",
-  "es": "Plaza Porras, Ciudad de Panamá"
  },
  "Plaza Terminal VIP, Ciudad de Panamá": {
   "en": "Plaza Terminal VIP, Panama City",
@@ -9131,14 +7942,6 @@ const TX = {
   "en": "For Mother's Day the Casco ice rink is free for every mother.",
   "es": "Por el Día de las Madres, la pista de hielo del Casco abre gratis para todas las mamás."
  },
- "Posada navideña": {
-  "en": "Posada navideña (a Christmas posada)",
-  "es": "Posada navideña"
- },
- "Posada navideña de la Alcaldía de Panamá.": {
-  "en": "A Christmas posada staged by the City of Panama.",
-  "es": "Posada navideña de la Alcaldía de Panamá."
- },
  "Pre Halloween Yemil": {
   "en": "Pre Halloween Yemil",
   "es": "Pre Halloween Yemil"
@@ -9175,13 +7978,13 @@ const TX = {
   "en": "POPAI Central America & Caribbean Awards",
   "es": "Premios POPAI Centroamérica & el Caribe"
  },
+ "Presentaciones en vivo de Andiex y varios DJs.": {
+  "en": "Live sets from Andiex and several DJs.",
+  "es": "Presentaciones en vivo de Andiex y varios DJs."
+ },
  "Presentación de PRISMA LAB Profesional junto a Isela Quintana, «Mientras Pertenecemos» (30 min), dentro del XV Festival PRISMA de danza contemporánea. Entrada gratis.": {
   "en": "Presentation by PRISMA LAB Profesional with Isela Quintana, “Mientras Pertenecemos” (30 min), part of the XV Festival PRISMA of contemporary dance. Free entry.",
   "es": "Presentación de PRISMA LAB Profesional junto a Isela Quintana, «Mientras Pertenecemos» (30 min), dentro del XV Festival PRISMA de danza contemporánea. Entrada gratis."
- },
- "Presentación del Ballet Nacional de Panamá dentro de la agenda navideña del Ministerio de Cultura.": {
-  "en": "A Ballet Nacional de Panamá performance in the Ministry of Culture's Christmas programme.",
-  "es": "Presentación del Ballet Nacional de Panamá dentro de la agenda navideña del Ministerio de Cultura."
  },
  "Presentación del libro que recoge los 15 años del festival PRISMA.": {
   "en": "Presentation of the book that gathers 15 years of the PRISMA festival.",
@@ -9246,10 +8049,6 @@ const TX = {
  "Proyección de películas ganadoras de los Premios Goya 2026": {
   "en": "Screenings of the 2026 Goya Award winners",
   "es": "Proyección de películas ganadoras de los Premios Goya 2026"
- },
- "Proyección del Live Session de Mar María antes de su estreno en YouTube, con el DJ de la casa y dinámicas junto a XmistryClub. Entrada libre. Reservas 6155-0398.": {
-  "en": "A screening of Mar María's Live Session ahead of its YouTube premiere, with the house DJ and games alongside XmistryClub. Free entry. Reservations 6155-0398.",
-  "es": "Proyección del Live Session de Mar María antes de su estreno en YouTube, con el DJ de la casa y dinámicas junto a XmistryClub. Entrada libre. Reservas 6155-0398."
  },
  "Prácticas de karting": {
   "en": "Karting practice sessions",
@@ -9328,7 +8127,7 @@ const TX = {
   "es": "Rawayana en el Estadio Rommel Fernández"
  },
  "Raúl Aparicio y Alejandro Torres": {
-  "en": "Raúl Aparicio y Alejandro Torres",
+  "en": "Raúl Aparicio and Alejandro Torres",
   "es": "Raúl Aparicio y Alejandro Torres"
  },
  "Realidad virtual, luces y sonidos que cautivan tus sentidos.": {
@@ -9351,6 +8150,10 @@ const TX = {
   "en": "Rebeldía Tour – Benefit (Samy y Sandra Sandoval, Panamá Este)",
   "es": "Rebeldía Tour – Solidario (Samy y Sandra Sandoval, Panamá Este)"
  },
+ "Rebeldía Tour — Chitré": {
+  "en": "Rebeldía Tour — Chitré",
+  "es": "Rebeldía Tour — Chitré"
+ },
  "Rebeldía Tour — Samy y Sandra Sandoval": {
   "en": "Rebeldía Tour — Samy and Sandra Sandoval",
   "es": "Rebeldía Tour — Samy y Sandra Sandoval"
@@ -9367,21 +8170,9 @@ const TX = {
   "en": "Reggaeton Society: Christmas Edition",
   "es": "Reggaeton Society: Christmas Edition"
  },
- "Reggaetón Viejito Party": {
-  "en": "Old-School Reggaetón Party",
-  "es": "Reggaetón Viejito Party"
- },
- "Reggaetón de los 2000 con DJ Joseph": {
-  "en": "2000s Reggaetón with DJ Joseph",
-  "es": "Reggaetón de los 2000 con DJ Joseph"
- },
  "Registro $400 general / $250 estudiantes; transmisión en vivo gratis con registro": {
   "en": "Registration $400 general / $250 students; free live broadcast with registration",
   "es": "Registro $400 general / $250 estudiantes; transmisión en vivo gratis con registro"
- },
- "Renaissance Hotel, Ciudad de Panamá": {
-  "en": "Renaissance Hotel, Panama City",
-  "es": "Renaissance Hotel, Ciudad de Panamá"
  },
  "República Dominicana vs. Costa Rica a las 6:00 p.m. y Honduras vs. Nicaragua a las 8:30 p.m., según el calendario oficial de FIBA.": {
   "en": "The Dominican Republic vs. Costa Rica at 6:00 p.m. and Honduras vs. Nicaragua at 8:30 p.m., per FIBA's official schedule.",
@@ -9400,7 +8191,7 @@ const TX = {
   "es": "Restaurante francés en la Plaza Francia; una reseña menciona salsa los sábados."
  },
  "Reunión de Diciembre: Parque del Biomuseo x SBC": {
-  "en": "December Meet-Up: Parque del Biomuseo x SBC",
+  "en": "December Meet-Up: Biomuseo Park x SBC",
   "es": "Reunión de Diciembre: Parque del Biomuseo x SBC"
  },
  "Reunión de Noviembre: Menti x SBC (lectura silenciosa)": {
@@ -9419,10 +8210,6 @@ const TX = {
   "en": "Rewind Music Retro – Halloween",
   "es": "Rewind Music Retro – Halloween"
  },
- "Rewind: New Year Eve 2027": {
-  "en": "Rewind: New Year's Eve 2027",
-  "es": "Rewind: New Year Eve 2027"
- },
  "Reúne a tu gente y asegura tus entradas en Tickea. Almirante, Kafu Banton, Mr. Fox, DJ Terco, La Secta, Livity Crew, El Hogar y Búho de Oro, entre otros.": {
   "en": "Gather your crew and secure your tickets on Tickea. Almirante, Kafu Banton, Mr. Fox, DJ Terco, La Secta, Livity Crew, El Hogar and Búho de Oro, among others.",
   "es": "Reúne a tu gente y asegura tus entradas en Tickea. Almirante, Kafu Banton, Mr. Fox, DJ Terco, La Secta, Livity Crew, El Hogar y Búho de Oro, entre otros."
@@ -9434,14 +8221,6 @@ const TX = {
  "Riande Urban Hotel, Ciudad de Panamá": {
   "en": "Riande Urban Hotel, Panama City",
   "es": "Riande Urban Hotel, Ciudad de Panamá"
- },
- "Ricardo Rodríguez en Hosanna Church": {
-  "en": "Ricardo Rodríguez at Hosanna Church",
-  "es": "Ricardo Rodríguez en Hosanna Church"
- },
- "Road Christmas Chill 2k26": {
-  "en": "Road Christmas Chill 2k26",
-  "es": "Road Christmas Chill 2k26"
  },
  "Rock & Folk": {
   "en": "Rock & Folk",
@@ -9467,18 +8246,6 @@ const TX = {
   "en": "Roundabout between Chanis and Costa del Este, Panama",
   "es": "Rotonda entre Chanis y Costa del Este, Panamá"
  },
- "Royal Casino, Ciudad de Panamá": {
-  "en": "Royal Casino, Panama City",
-  "es": "Royal Casino, Ciudad de Panamá"
- },
- "Rueda de Tambores": {
-  "en": "Rueda de Tambores (drum circle)",
-  "es": "Rueda de Tambores"
- },
- "Rumba Navideña": {
-  "en": "Rumba Navideña (Christmas party)",
-  "es": "Rumba Navideña"
- },
  "Runs 27-29 Nov.": {
   "en": "Runs 27-29 Nov.",
   "es": "Runs 27-29 Nov."
@@ -9487,10 +8254,6 @@ const TX = {
   "en": "Runs 28-29 Nov.",
   "es": "Runs 28-29 Nov."
  },
- "Ruta por Casco": {
-  "en": "Ruta por Casco (a Casco Antiguo bar route)",
-  "es": "Ruta por Casco"
- },
  "Réplicas de pueblos tradicionales panameños; la Alcaldía confirma horario de Fiestas Patrias.": {
   "en": "Replicas of traditional Panamanian towns; the Alcaldía (city hall) confirms Fiestas Patrias (Panama's national holidays) hours.",
   "es": "Réplicas de pueblos tradicionales panameños; la Alcaldía confirma horario de Fiestas Patrias."
@@ -9498,10 +8261,6 @@ const TX = {
  "SAMY Y SANDRA SANDOVAL.": {
   "en": "SAMY Y SANDRA SANDOVAL.",
   "es": "SAMY Y SANDRA SANDOVAL."
- },
- "SR Hop Tap House, Ciudad de Panamá": {
-  "en": "SR Hop Tap House, Panama City",
-  "es": "SR Hop Tap House, Ciudad de Panamá"
  },
  "Sabor de Marieta": {
   "en": "Sabor de Marieta",
@@ -9567,6 +8326,10 @@ const TX = {
   "en": "Salsa music on Saturdays.",
   "es": "Salsa music on Saturdays."
  },
+ "Salvaje, Costa del Este, Ciudad de Panamá": {
+  "en": "Salvaje, Costa del Este, Panama City",
+  "es": "Salvaje, Costa del Este, Ciudad de Panamá"
+ },
  "Samy & Sandra Sandoval": {
   "en": "Samy & Sandra Sandoval",
   "es": "Samy & Sandra Sandoval"
@@ -9595,17 +8358,9 @@ const TX = {
   "en": "Sand Diamond Hotel, Colón",
   "es": "Sand Diamond Hotel, Colón"
  },
- "Santa Fest": {
-  "en": "Santa Fest",
-  "es": "Santa Fest"
- },
  "Santa María Plaza, Terrazas, Piso 1": {
   "en": "Santa María Plaza, Terrazas, 1st floor",
   "es": "Santa María Plaza, Terrazas, Piso 1"
- },
- "Santa Tentación": {
-  "en": "Santa Tentación",
-  "es": "Santa Tentación"
  },
  "Santa's Race 5K": {
   "en": "Santa's Race 5K",
@@ -9630,10 +8385,6 @@ const TX = {
  "Santana Ladies Night - DJ Dímelo Ache": {
   "en": "Santana Ladies Night - DJ Dímelo Ache",
   "es": "Santana Ladies Night - DJ Dímelo Ache"
- },
- "Santana Mamaclaus Party — Anyuri en vivo": {
-  "en": "Santana Mamaclaus Party — Anyuri live",
-  "es": "Santana Mamaclaus Party — Anyuri en vivo"
  },
  "Santana Pre Halloween Party (open bar)": {
   "en": "Santana Pre Halloween Party (open bar)",
@@ -9700,7 +8451,7 @@ const TX = {
   "es": "She Deserves to Dream by Wine and Brush"
  },
  "Show de fin de año; las puertas abren a las 6:30 p.m.": {
-  "en": "An end-of-year show; doors open at 6:30 p.m.",
+  "en": "An end-of-year show; doors at 6:30 p.m.",
   "es": "Show de fin de año; las puertas abren a las 6:30 p.m."
  },
  "Show de improvisación (Ghetto vs Yeyesada). Temporada hasta el vie 4 dic; solo el martes 1 dic 20:00 está publicado.": {
@@ -9743,10 +8494,6 @@ const TX = {
   "en": "No exhibition currently running",
   "es": "Sin exposición en cartel"
  },
- "Sinfonía Navideña": {
-  "en": "Sinfonía Navideña (Christmas Symphony)",
-  "es": "Sinfonía Navideña"
- },
  "Sintoniza el Pasado y Revive la Magia. 🚨 Atención Retro Lovers 📻 Ya tenemos fecha para la 4ta edición de REWIND \"music retro machine\".": {
   "en": "Tune Into the Past and Relive the Magic. 🚨 Attention Retro Lovers 📻 We have a date for the 4th edition of REWIND \"music retro machine\".",
   "es": "Sintoniza el Pasado y Revive la Magia. 🚨 Atención Retro Lovers 📻 Ya tenemos fecha para la 4ta edición de REWIND \"music retro machine\"."
@@ -9774,10 +8521,6 @@ const TX = {
  "Sofía Cohen en concierto": {
   "en": "Sofía Cohen in concert",
   "es": "Sofía Cohen en concierto"
- },
- "Soho City Center": {
-  "en": "Soho City Center",
-  "es": "Soho City Center"
  },
  "Soho City Center Nivel 2, C. 50 1, Ciudad de Panamá": {
   "en": "Soho City Center Level 2, C. 50 1, Panama City",
@@ -9822,10 +8565,6 @@ const TX = {
  "Soul Sessions — banda en vivo": {
   "en": "Soul Sessions — live band",
   "es": "Soul Sessions — banda en vivo"
- },
- "Soul, R&B y funk con la Paulo Soto Band y Victor Hill en la voz. Reservas 6155-0398.": {
-  "en": "Soul, R&B and funk with the Paulo Soto Band and Victor Hill on vocals. Reservations 6155-0398.",
-  "es": "Soul, R&B y funk con la Paulo Soto Band y Victor Hill en la voz. Reservas 6155-0398."
  },
  "Spanish singer Pasión Vega performs a programme drawing on sounds and traditions from both sides of the Atlantic.": {
   "en": "Spanish singer Pasión Vega performs a programme drawing on sounds and traditions from both sides of the Atlantic.",
@@ -9883,24 +8622,16 @@ const TX = {
   "en": "Cinematic Poster Workshop: Designing and Thinking in Dialogue",
   "es": "Taller Afiche Cinematográfico: Diseñar y pensar en diálogo"
  },
- "Taller de Navidad Musical": {
-  "en": "Musical Christmas Workshop",
-  "es": "Taller de Navidad Musical"
- },
  "Taller de Santa Musical": {
-  "en": "Musical Santa Workshop",
+  "en": "Musical Santa's Workshop",
   "es": "Taller de Santa Musical"
  },
  "Taller de mix media: Una mirada de otro mundo": {
   "en": "Mixed-media workshop: Una mirada de otro mundo (A Look from Another World)",
   "es": "Taller de mix media: Una mirada de otro mundo"
  },
- "Taller del 21 al 23 de diciembre.": {
-  "en": "Workshop runs 21 to 23 December.",
-  "es": "Taller del 21 al 23 de diciembre."
- },
  "Taller del 28 al 30 de diciembre.": {
-  "en": "Workshop runs 28 to 30 December.",
+  "en": "A workshop running 28 to 30 December.",
   "es": "Taller del 28 al 30 de diciembre."
  },
  "Taller para imaginar, dibujar, escribir y crear. Para mayores de 6 años, con 30 cupos.": {
@@ -9955,14 +8686,6 @@ const TX = {
   "en": "Teatro Balboa",
   "es": "Teatro Balboa"
  },
- "Teatro Escondido": {
-  "en": "Teatro Escondido",
-  "es": "Teatro Escondido"
- },
- "Teatro Escondido, Ciudad de Panamá": {
-  "en": "Teatro Escondido, Panama City",
-  "es": "Teatro Escondido, Ciudad de Panamá"
- },
  "Teatro Estrellas": {
   "en": "Teatro Estrellas",
   "es": "Teatro Estrellas"
@@ -9995,10 +8718,6 @@ const TX = {
   "en": "Teatro Nacional takes its anniversary musical on a free tour of the provinces, closing in Changuinola.",
   "es": "El Teatro Nacional lleva su musical de aniversario en una gira gratuita por las provincias, con cierre en Changuinola."
  },
- "Teatro Pacific, Ciudad de Panamá": {
-  "en": "Teatro Pacific, Panama City",
-  "es": "Teatro Pacific, Ciudad de Panamá"
- },
  "Teatro en Círculo, Ciudad de Panamá": {
   "en": "Teatro en Círculo, Panama City",
   "es": "Teatro en Círculo, Ciudad de Panamá"
@@ -10012,7 +8731,7 @@ const TX = {
   "es": "Techno Lab 2.0"
  },
  "Temporada del 13 al 16 de diciembre.": {
-  "en": "Runs 13 to 16 December.",
+  "en": "Running 13 to 16 December.",
   "es": "Temporada del 13 al 16 de diciembre."
  },
  "Temporada del 15 de octubre al 22 de noviembre 2026.": {
@@ -10047,10 +8766,6 @@ const TX = {
   "en": "Terraplén, Piso 002",
   "es": "Terraplén, Piso 002"
  },
- "Terrazas Santa María Plaza, piso 1, Ciudad de Panamá": {
-  "en": "Terrazas Santa María Plaza, 1st floor, Panama City",
-  "es": "Terrazas Santa María Plaza, piso 1, Ciudad de Panamá"
- },
  "Terronal, David, Chiriquí": {
   "en": "Terronal, David, Chiriquí",
   "es": "Terronal, David, Chiriquí"
@@ -10063,6 +8778,10 @@ const TX = {
   "en": "The 10th Global Health Conference of the Americas takes place 11-13 November 2026 in Panama City; topics include artificial intelligence, immunization, health equity, emerging technologies and sustainable health systems. Organised by FIU's Global Health Consortium with PAHO/WHO.",
   "es": "The 10th Global Health Conference of the Americas takes place 11-13 November 2026 in Panama City; topics include artificial intelligence, immunization, health equity, emerging technologies and sustainable health systems. Organised by FIU's Global Health Consortium with PAHO/WHO."
  },
+ "The 1920 Speakeasy, Ciudad de Panamá": {
+  "en": "The 1920 Speakeasy, Panama City",
+  "es": "The 1920 Speakeasy, Ciudad de Panamá"
+ },
  "The Alcaldía de Panamá closes the Casco Antiguo to traffic for a day of stages, markets and food, this edition built around solidarity with the areas hit by the earthquake.": {
   "en": "The Alcaldía de Panamá closes the Casco Antiguo to traffic for a day of stages, markets and food, this edition built around solidarity with the areas hit by the earthquake.",
   "es": "La Alcaldía de Panamá cierra el Casco Antiguo al tráfico para una jornada de tarimas, mercados y comida; esta edición se organiza en torno a la solidaridad con las zonas afectadas por el terremoto."
@@ -10070,10 +8789,6 @@ const TX = {
  "The Art of Influence & Persuasion: Essential Skills for Achieving Your Goals": {
   "en": "The Art of Influence & Persuasion: Essential Skills for Achieving Your Goals",
   "es": "El arte de la influencia y la persuasión: habilidades esenciales para alcanzar tus metas"
- },
- "The Boing 26": {
-  "en": "The Boing 26",
-  "es": "The Boing 26"
  },
  "The British-Guyanese dub producer and DJ Mad Professor plays Panama City. Tiki bills him as one of the most influential figures in the evolution of dub, reggae and global electronic music, and the creative heir to King Tubby.": {
   "en": "The British-Guyanese dub producer and DJ Mad Professor plays Panama City. Tiki bills him as one of the most influential figures in the evolution of dub, reggae and global electronic music, and the creative heir to King Tubby.",
@@ -10087,10 +8802,6 @@ const TX = {
   "en": "The Clasico Nacional, Panamanian football's biggest rivalry, in jornada 13 of the Torneo Apertura 2026 at the national stadium.",
   "es": "El Clásico Nacional, la mayor rivalidad del fútbol panameño, en la jornada 13 del Torneo Apertura 2026, en el estadio nacional."
  },
- "The Club by American Trade Hotel": {
-  "en": "The Club by American Trade Hotel",
-  "es": "The Club by American Trade Hotel"
- },
  "The Finnish rock band brings its Weirdo Tour 2026 to Panama.": {
   "en": "The Finnish rock band brings its Weirdo Tour 2026 to Panama.",
   "es": "La banda finlandesa de rock trae su Weirdo Tour 2026 a Panamá."
@@ -10102,10 +8813,6 @@ const TX = {
  "The Goat Session": {
   "en": "The Goat Session",
   "es": "The Goat Session"
- },
- "The Grinch Pre-Christmas": {
-  "en": "The Grinch Pre-Christmas",
-  "es": "The Grinch Pre-Christmas"
  },
  "The Horror Room": {
   "en": "The Horror Room",
@@ -10154,6 +8861,10 @@ const TX = {
  "The Thursday club night at Pa Vacilar in the Casco Viejo, ticketed through the Last Night 507 promoter page. The promoter publishes no billing beyond the date and the door time.": {
   "en": "The Thursday club night at Pa Vacilar in the Casco Viejo, ticketed through the Last Night 507 promoter page. The promoter publishes no billing beyond the date and the door time.",
   "es": "La noche de club de los jueves en Pa Vacilar, en el Casco Viejo, con boletos a través de la página del promotor Last Night 507. El promotor no publica más información que la fecha y la hora de apertura."
+ },
+ "The Venue At Soho Mall": {
+  "en": "The Venue At Soho Mall",
+  "es": "The Venue At Soho Mall"
  },
  "The Village, Coronado, Panamá Oeste": {
   "en": "The Village, Coronado, Panamá Oeste",
@@ -10275,10 +8986,6 @@ const TX = {
   "en": "US$150 (US$130 early payment until 11 September)",
   "es": "US$150 (US$130 pago temprano hasta el 11 de septiembre)"
  },
- "Un Regalo al Niño Dios": {
-  "en": "Un Regalo al Niño Dios (A Gift for the Christ Child)",
-  "es": "Un Regalo al Niño Dios"
- },
  "Un ciclo especial de películas ganadoras de los Premios Goya: Los domingos, Sirat, La cena, Ciudad sin sueño, Maspalomas.": {
   "en": "A special series of Goya Award-winning films: On Sundays, Sirat, La cena, Ciudad sin sueño, Maspalomas.",
   "es": "Un ciclo especial de películas ganadoras de los Premios Goya: Los domingos, Sirat, La cena, Ciudad sin sueño, Maspalomas."
@@ -10368,7 +9075,7 @@ const TX = {
   "es": "VI Festival Gastronómico Cultural Foodie Fest. Sabores de Asia."
  },
  "VI Torneo de Golf de Teletón 20-30": {
-  "en": "VI Teletón 20-30 Golf Tournament",
+  "en": "6th Teletón 20-30 Golf Tournament",
   "es": "VI Torneo de Golf de Teletón 20-30"
  },
  "Valentino GRM and Friends": {
@@ -10378,10 +9085,6 @@ const TX = {
  "Van Gogh – Una Expo de Arte Inmersivo": {
   "en": "Van Gogh – An Immersive Art Expo",
   "es": "Van Gogh – Una Expo de Arte Inmersivo"
- },
- "Vargas Band: Rocking Christmas Night": {
-  "en": "Vargas Band: Rocking Christmas Night",
-  "es": "Vargas Band: Rocking Christmas Night"
  },
  "Varied live music on Saturdays, such as Latin jazz or rock.": {
   "en": "Varied live music on Saturdays, such as Latin jazz or rock.",
@@ -10427,10 +9130,6 @@ const TX = {
   "en": "A Christmas village with local traders on Plaza Herrera; it opens the Casco Christmas circuit and the Christmas edition of Nuestra Calle Latina. The circuit runs to 10 January 2027.",
   "es": "Villa navideña con comercios locales en la Plaza Herrera; abre el circuito Casco Christmas y la versión navideña de Nuestra Calle Latina. El circuito sigue hasta el 10 de enero de 2027."
  },
- "Villancicos a ritmo de tambor para toda la familia, cerrando el año como se celebra en Luna Llena.": {
-  "en": "Carols to a drum beat for the whole family, closing the year the way it is celebrated in Luna Llena.",
-  "es": "Villancicos a ritmo de tambor para toda la familia, cerrando el año como se celebra en Luna Llena."
- },
  "Villancicos y colecta de juguetes": {
   "en": "Carols and a toy drive",
   "es": "Villancicos y colecta de juguetes"
@@ -10450,10 +9149,6 @@ const TX = {
  "Vista Hermosa, Panamá (sede exacta por confirmar)": {
   "en": "Vista Hermosa, Panama City (exact venue unconfirmed)",
   "es": "Vista Hermosa, Panamá (sede exacta por confirmar)"
- },
- "Vitral: Christmas Edition": {
-  "en": "Vitral: Christmas Edition",
-  "es": "Vitral: Christmas Edition"
  },
  "Vive Casco Open Bar 10-2 - Por si mañana no estoy": {
   "en": "Vive Casco Open Bar 10-2 - Por si mañana no estoy (In Case I'm Not Here Tomorrow)",
@@ -10579,10 +9274,6 @@ const TX = {
   "en": "Walk-in immersive projection show built from Van Gogh's paintings.",
   "es": "Espectáculo inmersivo de proyecciones, de libre recorrido, a partir de las pinturas de Van Gogh."
  },
- "Watch Party: Mar María Live Session": {
-  "en": "Watch Party: Mar María Live Session",
-  "es": "Watch Party: Mar María Live Session"
- },
  "We contact with your soul and we wanna to DANCE! Nuestro formato de sábados vuelve a la pista de baile, donde la magia sucede, los cuerpos se conectan y la mente viaja a través del sonido!": {
   "en": "We contact with your soul and we wanna to DANCE! Our Saturday format is back on the dance floor, where the magic happens, bodies connect and the mind travels through sound!",
   "es": "We contact with your soul and we wanna to DANCE! Nuestro formato de sábados vuelve a la pista de baile, donde la magia sucede, los cuerpos se conectan y la mente viaja a través del sonido!"
@@ -10615,13 +9306,9 @@ const TX = {
   "en": "Welcome to Bebiembre — DJ Joshua",
   "es": "Welcome to Bebiembre — DJ Joshua"
  },
- "Why? Christmas": {
-  "en": "Why? Christmas",
-  "es": "Why? Christmas"
- },
- "Wild Night: An Exclusive Evening for Ladies": {
-  "en": "Wild Night: An Exclusive Evening for Ladies",
-  "es": "Wild Night: An Exclusive Evening for Ladies"
+ "Wonderland: The Last Dance": {
+  "en": "Wonderland: The Last Dance",
+  "es": "Wonderland: The Last Dance"
  },
  "World of Coffee Panamá 2026": {
   "en": "World of Coffee Panamá 2026",
@@ -10655,9 +9342,9 @@ const TX = {
   "en": "Xmas Party Till Dawn — DJ Joshua",
   "es": "Xmas Party Hasta el Amanecer — DJ Joshua"
  },
- "Yoga & Brunch": {
-  "en": "Yoga & Brunch",
-  "es": "Yoga & Brunch"
+ "Xmas Party en Piano Bar": {
+  "en": "Xmas Party at Piano Bar",
+  "es": "Xmas Party en Piano Bar"
  },
  "Zarkoz @ El Ñeque Taproom": {
   "en": "Zarkoz @ El Ñeque Taproom",
@@ -10832,20 +9519,12 @@ const TX = {
   "es": "«Wiwa: 30 años de carrera en concierto. Prepárate para una noche cargada de música, energía y grandes recuerdos.» Con Almirante, Aldo Ranks, Kafu Banton, RD Maravilla, DJ Tommy Team y DJ Terco, animado por Delano."
  },
  "¿Dónde es el after del after?": {
-  "en": "¿Dónde es el after del after? (Where's the after-after-party?)",
+  "en": "Where's the after-after party?",
   "es": "¿Dónde es el after del after?"
  },
  "¿Quién mató a Lalo?": {
   "en": "¿Quién mató a Lalo? (Who Killed Lalo?)",
   "es": "¿Quién mató a Lalo?"
- },
- "Última función de la temporada. Funciones a las 11:00 a.m. y a la 1:00 p.m. Reservas 6867-7022.": {
-  "en": "The season's last performance. Shows at 11:00 a.m. and 1:00 p.m. Bookings 6867-7022.",
-  "es": "Última función de la temporada. Funciones a las 11:00 a.m. y a la 1:00 p.m. Reservas 6867-7022."
- },
- "Última función de la temporada. Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus. Reservas 6615-2444.": {
-  "en": "The season's last performance. Shows at 6:00 p.m. and 8:00 p.m. Teatro ABA's own calendar lists this date; it is not yet on sale at Ticketplus. Bookings 6615-2444.",
-  "es": "Última función de la temporada. Funciones a las 6:00 p.m. y 8:00 p.m. El calendario del propio Teatro ABA anuncia esta función; aún no aparece a la venta en Ticketplus. Reservas 6615-2444."
  },
  "Última función: «el sábado 19 y domingo 20, a las 3:00 p.m.»": {
   "en": "Final performances: “Saturday 19 and Sunday 20 at 3:00 p.m.”",
@@ -10912,7 +9591,7 @@ const STRINGS = {
     typeLbl: "Type", allEvents: "All Events",
     picksBtn: "★ Editor's picks", freeBtn: "Free entry", resetBtn: "Reset",
     viewEvent: "View Event", save: "Save event", saved: "Saved",
-    timeTBA: "Time TBA", priceTBA: "Price TBA", lineupTBA: "Lineup TBA",
+    timeTBA: "Time not published", priceTBA: "Price not published", lineupTBA: "Lineup not announced",
     soonMore: "Details coming soon", closeLbl: "Close",
     movieJump: "Movies playing in English \u2193",
     empty:   "No events match these filters.",
@@ -10964,8 +9643,8 @@ const STRINGS = {
     typeLbl: "Tipo", allEvents: "Todos los Eventos",
     picksBtn: "★ Recomendados", freeBtn: "Entrada gratis", resetBtn: "Restablecer",
     viewEvent: "Ver evento", save: "Guardar evento", saved: "Guardado",
-    timeTBA: "Hora por confirmar", priceTBA: "Precio por confirmar",
-    lineupTBA: "Cartel por confirmar", soonMore: "Más detalles pronto",
+    timeTBA: "Hora no publicada", priceTBA: "Precio no publicado",
+    lineupTBA: "Cartel sin anunciar", soonMore: "Más detalles pronto",
     closeLbl: "Cerrar",
     movieJump: "Películas en inglés \u2193",
     empty:   "Ningún evento coincide con estos filtros.",
@@ -10991,7 +9670,7 @@ const STRINGS = {
       "Cigar Aficionado":"Cigar Aficionado",
       "Festivals and Concerts":"Festivales y Conciertos",
     },
-    watchH:  "Eventos por Confirmar",
+    watchH:  "Eventos sin hora o precio",
     watchDek: () => "",
     gaps: { time: "sin hora de inicio publicada", price: "sin precio publicado",
             venue: "sin lugar confirmado",       detail: "detalles sin confirmar" },
@@ -11124,10 +9803,11 @@ function renderDirectory(){
     extra.classList.toggle("hide", !CIGARS_MORE.length);
     extra.innerHTML = CIGARS_MORE.length
       ? `<h3>${S.cigarMoreH}</h3><ul>` + CIGARS_MORE.map(e => {
-          const bits = [shortDate(e.d)];
+          const bits = [dateSpan(e.d, e.d2)];
           if (e.t) bits.push(esc(tr(e.t)));
           if (e.venue) bits.push(esc(tr(e.venue)));
-          if (e.price) bits.push(esc(tr(e.price)));
+          if (e.price && e.price !== "\u2014") bits.push(esc(tr(e.price)));
+      else bits.push(t().priceTBA);
           return `<li><b>${esc(tr(e.title))}</b> — ${bits.join(", ")}</li>`;
         }).join("") + "</ul>"
       : "";
@@ -11595,7 +10275,7 @@ document.addEventListener("click", ev=>{
 
 document.getElementById("stTotal").textContent = EVENTS.length;
 document.getElementById("stFree").textContent  = EVENTS.filter(e=>e.free).length;
-document.getElementById("stPick").textContent  = EVENTS.filter(e=>e.pick).length;
+document.getElementById("stPick").textContent  = CIGARS_MORE.length || EVENTS.filter(e=>e.pick).length;
 
 // English is the default; a saved choice wins on return visits.
 try{
@@ -11650,6 +10330,7 @@ function openSheet(i){
           (e.price && e.price !== "—" ? esc(tr(e.price)) : S.priceTBA) + '</dd>' +
       '</dl>' +
       (e.desc ? '<p class="desc">' + esc(tr(e.desc)) + '</p>' : '') +
+      noteHTML(e) +
       (tba.length ? '<p class="soon" style="padding:0;color:var(--ink-3)">' +
                     tba.join(" · ") + '</p>' : '') +
       (contact ? '<p class="contact">' + linkifyPhones(contact) + '</p>' : '') +
@@ -11706,1765 +10387,17 @@ applyLang();   // builds the pills, syncs controls and renders
 <script>
 (function(){
 var SNAPSHOT = {
-  weekStartISO: "2026-12-17",
-  weekEndISO: "2026-12-23",
-  weekLabel: "Dec 17–23, 2026",
-  weekLabelEs: "17–23 dic, 2026",
-  updatedISO: "2026-12-17T15:00:00-05:00",
-  compiledEn: "Thu Dec 17, 2026",
-  compiledEs: "jue 17 dic, 2026",
-  venues: [
-  {
-    "id": "multiplaza",
-    "name": "Multiplaza Pacific",
-    "hood": "Punta Pacífica",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "multiplaza-vip",
-    "name": "Multiplaza Pacific VIP",
-    "hood": "Punta Pacífica",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "soho-vip",
-    "name": "Soho VIP",
-    "hood": "Obarrio",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "towncenter",
-    "name": "Town Center",
-    "hood": "Costa del Este",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "towncenter-vip",
-    "name": "Town Center VIP",
-    "hood": "Costa del Este",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "altaplaza",
-    "name": "Altaplaza",
-    "hood": "Betania",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "altaplaza-vip",
-    "name": "Altaplaza VIP",
-    "hood": "Betania",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "eldorado",
-    "name": "El Dorado",
-    "hood": "El Dorado",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "metromall",
-    "name": "Metromall",
-    "hood": "Juan Díaz",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "brisas",
-    "name": "Brisas",
-    "hood": "Brisas del Golf, San Miguelito",
-    "dataDate": "Dec 17",
-    "stale": false
-  },
-  {
-    "id": "westland",
-    "name": "Westland",
-    "hood": "Arraiján, Panamá Oeste",
-    "dataDate": "Dec 17",
-    "stale": false
-  }
-],
-  complexes: 8,
-  films: {
-  "duna-parte-tres": {
-    "en": "Dune: Part Three",
-    "es": "Duna: Parte tres",
-    "rating": "B",
-    "mins": 150,
-    "lang": "English",
-    "released": "2026-12-17"
-  },
-  "avengers-doomsday": {
-    "en": "Avengers: Doomsday",
-    "es": "Avengers: Doomsday",
-    "rating": "A",
-    "mins": 150,
-    "lang": "English",
-    "released": "2026-12-17"
-  },
-  "avengers-doomsday-ifv": {
-    "en": "Avengers: Doomsday (Infinity Vision)",
-    "es": "Avengers: Doomsday IFV",
-    "rating": "A",
-    "mins": 150,
-    "lang": "English",
-    "released": "2026-12-17"
-  }
-},
-  showings: [
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "11:15",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "12:00",
-    "DOB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "12:30",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "13:00",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "13:30",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "14:00",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "14:30",
-    "DOB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "15:15",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "15:30",
-    "DOB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "16:00",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "16:30",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "17:30",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "18:00",
-    "SUB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "18:45",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "19:00",
-    "DOB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "19:30",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "20:00",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "21:00",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "21:30",
-    "SUB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "22:15",
-    "SUB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "22:30",
-    "DOB|3D"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday",
-    "22:45",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday-ifv",
-    "11:45",
-    "DOB|4DX"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "DOB|4DX"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "SUB|4DX"
-  ],
-  [
-    "altaplaza",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "DOB|4DX"
-  ],
-  [
-    "altaplaza",
-    "duna-parte-tres",
-    "11:30",
-    "DOB|IMAX"
-  ],
-  [
-    "altaplaza",
-    "duna-parte-tres",
-    "14:45",
-    "SUB|IMAX"
-  ],
-  [
-    "altaplaza",
-    "duna-parte-tres",
-    "17:00",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "duna-parte-tres",
-    "18:15",
-    "SUB|IMAX"
-  ],
-  [
-    "altaplaza",
-    "duna-parte-tres",
-    "20:30",
-    "DOB"
-  ],
-  [
-    "altaplaza",
-    "duna-parte-tres",
-    "21:45",
-    "SUB|IMAX"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "11:35",
-    "SUB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "12:20",
-    "SUB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "14:50",
-    "SUB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "15:30",
-    "DOB|3D"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "18:40",
-    "SUB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "19:15",
-    "SUB|3D"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "22:20",
-    "DOB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "avengers-doomsday",
-    "22:50",
-    "SUB|3D"
-  ],
-  [
-    "altaplaza-vip",
-    "duna-parte-tres",
-    "14:10",
-    "SUB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "duna-parte-tres",
-    "18:00",
-    "SUB|VIP"
-  ],
-  [
-    "altaplaza-vip",
-    "duna-parte-tres",
-    "21:30",
-    "SUB|VIP"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "11:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "12:30",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "13:30",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "14:30",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "16:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "18:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "19:30",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "21:30",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "23:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday",
-    "23:45",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "10:30",
-    "DOB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "11:30",
-    "DOB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "12:00",
-    "DOB|3D"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "14:00",
-    "DOB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "15:30",
-    "SUB|3D"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "17:30",
-    "DOB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "19:00",
-    "DOB|3D"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "21:00",
-    "DOB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "avengers-doomsday-ifv",
-    "22:30",
-    "DOB|3D"
-  ],
-  [
-    "brisas",
-    "duna-parte-tres",
-    "17:00",
-    "SUB"
-  ],
-  [
-    "brisas",
-    "duna-parte-tres",
-    "20:30",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "11:30",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "11:45",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "12:15",
-    "DOB|3D"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "12:45",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "13:15",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "13:45",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "15:00",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "15:15",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "15:45",
-    "DOB|3D"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "16:15",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "16:45",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "17:15",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "18:30",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "18:45",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "19:15",
-    "DOB|3D"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "19:45",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "20:15",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "20:45",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "22:00",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "22:15",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "22:50",
-    "DOB|3D"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday",
-    "23:00",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "11:00",
-    "DOB|XE"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "12:00",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "14:30",
-    "DOB|XE"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "15:30",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "18:00",
-    "DOB|XE"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "19:00",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "21:40",
-    "SUB|XE"
-  ],
-  [
-    "eldorado",
-    "avengers-doomsday-ifv",
-    "22:40",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "duna-parte-tres",
-    "11:15",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "duna-parte-tres",
-    "14:45",
-    "DOB"
-  ],
-  [
-    "eldorado",
-    "duna-parte-tres",
-    "18:15",
-    "SUB"
-  ],
-  [
-    "eldorado",
-    "duna-parte-tres",
-    "21:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "11:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "11:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "11:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "11:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "12:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "12:20",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "12:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "12:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "13:25",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "13:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "14:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "15:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "15:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "15:45",
-    "DOB|3D"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "16:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "16:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "16:35",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "17:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "18:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "18:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "19:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "19:15",
-    "DOB|3D"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "19:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "19:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "19:50",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "20:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "21:30",
-    "SUB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "22:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "22:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "22:45",
-    "DOB|3D"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "22:55",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "23:00",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "23:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday",
-    "23:30",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "DOB|3D"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "DOB|3D"
-  ],
-  [
-    "metromall",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "DOB|3D"
-  ],
-  [
-    "metromall",
-    "duna-parte-tres",
-    "14:45",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "duna-parte-tres",
-    "18:15",
-    "DOB"
-  ],
-  [
-    "metromall",
-    "duna-parte-tres",
-    "21:45",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "11:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "11:45",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "12:20",
-    "DOB|3D"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "12:40",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "13:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "13:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "14:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "14:40",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "15:15",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "15:45",
-    "SUB|3D"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "16:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "16:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "17:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "17:30",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "18:00",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "18:45",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "19:15",
-    "SUB|3D"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "19:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "20:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "20:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "21:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "21:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "22:15",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "22:45",
-    "DOB|3D"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday",
-    "23:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "12:00",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "SUB|XE"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "15:30",
-    "DOB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "SUB|XE"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "19:00",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "DOB|XE"
-  ],
-  [
-    "multiplaza",
-    "avengers-doomsday-ifv",
-    "22:30",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "duna-parte-tres",
-    "14:45",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "duna-parte-tres",
-    "18:15",
-    "SUB"
-  ],
-  [
-    "multiplaza",
-    "duna-parte-tres",
-    "21:45",
-    "SUB"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "11:55",
-    "DOB|3D"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "13:55",
-    "DOB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "14:30",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "15:20",
-    "SUB|3D"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "17:50",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "18:30",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "19:10",
-    "SUB|3D"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "21:50",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "22:30",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "avengers-doomsday",
-    "23:00",
-    "SUB|3D"
-  ],
-  [
-    "multiplaza-vip",
-    "duna-parte-tres",
-    "13:25",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "duna-parte-tres",
-    "17:15",
-    "SUB|VIP"
-  ],
-  [
-    "multiplaza-vip",
-    "duna-parte-tres",
-    "21:10",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "11:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "12:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "13:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "13:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "13:30",
-    "DOB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "16:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "16:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "17:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "17:30",
-    "DOB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "19:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "20:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "20:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "21:20",
-    "DOB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "23:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday",
-    "23:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "11:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "12:00",
-    "DOB|3D"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "15:30",
-    "SUB|3D"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "19:00",
-    "SUB|3D"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "avengers-doomsday-ifv",
-    "22:30",
-    "SUB|3D"
-  ],
-  [
-    "soho-vip",
-    "duna-parte-tres",
-    "14:30",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "duna-parte-tres",
-    "18:00",
-    "SUB|VIP"
-  ],
-  [
-    "soho-vip",
-    "duna-parte-tres",
-    "21:40",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday",
-    "12:30",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday",
-    "14:00",
-    "DOB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday",
-    "16:00",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday",
-    "19:30",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday",
-    "23:00",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "11:30",
-    "SUB|XE"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "12:00",
-    "DOB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "14:30",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "SUB|XE"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "15:30",
-    "DOB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "18:00",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "SUB|XE"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "19:00",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "21:30",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "SUB|XE"
-  ],
-  [
-    "towncenter",
-    "avengers-doomsday-ifv",
-    "22:30",
-    "DOB"
-  ],
-  [
-    "towncenter",
-    "duna-parte-tres",
-    "17:30",
-    "SUB"
-  ],
-  [
-    "towncenter",
-    "duna-parte-tres",
-    "21:00",
-    "SUB"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "11:30",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "14:00",
-    "SUB|3D"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "15:00",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "18:00",
-    "SUB|3D"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "19:00",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "21:00",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "22:00",
-    "SUB|3D"
-  ],
-  [
-    "towncenter-vip",
-    "avengers-doomsday",
-    "23:00",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter-vip",
-    "duna-parte-tres",
-    "13:00",
-    "SUB|VIP"
-  ],
-  [
-    "towncenter-vip",
-    "duna-parte-tres",
-    "17:00",
-    "SUB|VIP"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "11:00",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "11:15",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "11:45",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "12:15",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "13:00",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "13:35",
-    "SUB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "14:30",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "15:15",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "15:45",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "16:35",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "17:05",
-    "SUB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "18:00",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "18:45",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "19:15",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "20:00",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "20:45",
-    "SUB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "21:30",
-    "SUB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "21:45",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "22:15",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "22:45",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday",
-    "23:10",
-    "DOB"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "11:30",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "12:00",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "15:00",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "15:30",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "18:30",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "19:00",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "22:00",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "avengers-doomsday-ifv",
-    "22:30",
-    "DOB|3D"
-  ],
-  [
-    "westland",
-    "duna-parte-tres",
-    "14:45",
-    "DOB"
-  ],
-  [
-    "westland",
-    "duna-parte-tres",
-    "18:15",
-    "DOB"
-  ]
-],
+  weekStartISO: "2026-12-24",
+  weekEndISO: "2026-12-30",
+  weekLabel: "Dec 24–30, 2026",
+  weekLabelEs: "24–30 dic, 2026",
+  updatedISO: "2026-12-23T15:00:00-05:00",
+  compiledEn: "Wed Dec 23, 2026",
+  compiledEs: "mié 23 dic, 2026",
+  venues: [],
+  complexes: 0,
+  films: {},
+  showings: [],
   upcoming: []
 };
 
@@ -13666,7 +10599,7 @@ function render(){
   });
 }
 
-var DAYS=[["thu","17",132],["fri","18",132],["sat","19",132],["sun","20",132],["mon","21",132],["tue","22",132],["wed","23",132]];
+var DAYS=[["thu","24",null],["fri","25",null],["sat","26",null],["sun","27",null],["mon","28",null],["tue","29",null],["wed","30",null]];
 var DAYS_ES={wed:"mié",thu:"jue",fri:"vie",sat:"sáb",sun:"dom",mon:"lun",tue:"mar"};
 
 /* Only the compiled day carries a grid, and it is not always the first day of
