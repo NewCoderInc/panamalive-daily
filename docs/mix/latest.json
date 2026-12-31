@@ -1,8 +1,8 @@
 {
- "date": "2026-12-24",
- "range": "Dec 24 \u2013 30",
- "result": "posted",
- "reason": "",
- "run": "https://github.com/NewCoderInc/panamalive-daily/actions/runs/51583399443",
- "at": "2026-12-24T12:27:01Z"
+ "date": "2026-12-31",
+ "range": "",
+ "result": "skipped",
+ "reason": "the site shows 2026-12-24 to 2026-12-30, which does not include 2026-12-31",
+ "run": "https://github.com/NewCoderInc/panamalive-daily/actions/runs/52968788739",
+ "at": "2026-12-31T12:58:49Z"
 }
