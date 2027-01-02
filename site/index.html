@@ -9672,6 +9672,7 @@ const STRINGS = {
     timeTBA: "Not published", priceTBA: "Not published", lineupTBA: "Line-up not announced",
     soonMore: "Details coming soon", closeLbl: "Close",
     movieJump: "Movies playing in English \u2193",
+    navPick: "Editor's Pick", navMovies: "Movies",
     empty:   "No events match these filters.",
     nothingYet: (d) => `Nothing published yet for ${d}. Organisers usually post a few days ahead — check back closer to the date.`,
     today:   "Today",
@@ -9725,6 +9726,7 @@ const STRINGS = {
     lineupTBA: "Cartel no anunciado", soonMore: "Más detalles pronto",
     closeLbl: "Cerrar",
     movieJump: "Películas en inglés \u2193",
+    navPick: "Recomendados", navMovies: "Cine",
     empty:   "Ningún evento coincide con estos filtros.",
     nothingYet: (d) => `Aún no hay nada publicado para ${d}. Los organizadores suelen publicar con pocos días de antelación.`,
     today:   "Hoy",
@@ -10168,6 +10170,14 @@ function applyLang(){
   const S = t();
   const mj = document.getElementById("movieJump");
   if (mj) mj.textContent = S.movieJump;
+  /* The top nav was the one row left in English when the page turned over.
+     Rooftops is written by the rooftops module from S.roofNav, which stays
+     "Rooftops" in both languages on purpose -- that is the word Panama uses.
+     "Cigar Aficionado" is the section's own name and stays as written too. */
+  const navPick = document.querySelector('.sitebar a[href="#tastingsPanel"]');
+  if (navPick) navPick.textContent = S.navPick;
+  const navMov = document.querySelector('.sitebar a[href="#movies"]');
+  if (navMov) navMov.textContent = S.navMovies;
   const h1 = document.querySelector("h1");
   if (h1) h1.innerHTML = S.headline + "<br>" + headlineRange();
   document.title = "PTY Live — " + headlineRange();
@@ -10353,12 +10363,22 @@ function restore(){
 
 catSel.addEventListener("change", ()=>{ state.cat = catSel.value; syncControls(); render(); save(); });
 
+/* One control for the whole page. The Movies panel keeps its own language in
+   its own IIFE, so it hands out window.mvSetLang and this is the only caller;
+   the panel's EN/ES buttons come back through here too. Before this the two
+   were independent and the page could sit half in English, half in Spanish. */
+function setPageLang(l){
+  if (l !== "en" && l !== "es") return;
+  LANG = l;
+  applyLang();
+  if (window.mvSetLang) window.mvSetLang(l);
+}
+window.setPageLang = setPageLang;
+
 document.addEventListener("click", ev=>{
   const lang = ev.target.closest("#langToggle button");
   if(lang){
-    LANG = lang.dataset.lang;
-    try{ localStorage.setItem("ptylang", LANG); }catch(_){}
-    applyLang();
+    setPageLang(lang.dataset.lang);
     return;
   }
   const pill = ev.target.closest(".pill");
@@ -10381,11 +10401,9 @@ document.getElementById("stTotal").textContent = EVENTS.length;
 document.getElementById("stFree").textContent  = EVENTS.filter(e=>e.free).length;
 document.getElementById("stPick").textContent  = EVENTS.filter(e=>e.pick).length;
 
-// English is the default; a saved choice wins on return visits.
-try{
-  const saved = localStorage.getItem("ptylang");
-  if(saved === "es" || saved === "en") LANG = saved;
-}catch(_){}
+// English every visit. The choice used to be kept in localStorage, so a reader
+// who once tapped ES met Spanish on every later visit. The page is English
+// first by house rule, so nothing is restored here and nothing is saved.
 
 
 /* ============ save + detail sheet ============ */
@@ -11590,8 +11608,13 @@ function setLang(l){
   document.documentElement.lang=l;
   renderShell();render();
 }
-document.getElementById("mv-lnEN").onclick=function(){setLang("en");};
-document.getElementById("mv-lnES").onclick=function(){setLang("es");};
+/* setLang only dresses this panel. Clicking the panel's own buttons goes
+   through the page-wide setter so the masthead moves with it; setPageLang
+   calls mvSetLang straight back, which is why that is not recursive. */
+window.mvSetLang = setLang;
+function mvPick(l){ (window.setPageLang || setLang)(l); }
+document.getElementById("mv-lnEN").onclick=function(){mvPick("en");};
+document.getElementById("mv-lnES").onclick=function(){mvPick("es");};
 document.getElementById("mv-expandBtn").onclick=function(){state.newOnly=!state.newOnly;render();};
 
 renderShell();
