@@ -66,6 +66,10 @@ jobs:
           # carousel takes its order from filename sort -- digits sort before
           # letters, so a bare PTYLIVE_ name would fall behind 01_event.jpg.
           echo "poster=00_PTYLIVE_$(date -d "$D" +%d_%Y)" >> "$GITHUB_OUTPUT"
+          # The Sky Line renderer numbers the whole carousel itself (00_, 01_,
+          # ... across both languages), so it takes the house name without the
+          # prefix and adds its own.
+          echo "stem=PTYLIVE_$(date -d "$D" +%d_%Y)" >> "$GITHUB_OUTPUT"
           echo "Building for $D"
 
       - name: Fetch this week's events from the live site
@@ -98,16 +102,20 @@ jobs:
               --date "${{ steps.d.outputs.date }}" --out build/today.json --max 8
           echo "skip=false" >> "$GITHUB_OUTPUT"
 
-      - name: Render the agenda poster and the carousel
+      - name: Render the carousel in the PTY Sky Line template
         if: steps.sel.outputs.skip != 'true'
         run: |
-          # 00_agenda.jpg is the post in agenda format and slide one in
-          # carousel format, so it is always built.
-          python3 scripts/build_brand_poster.py build/poster.json \
-              --out "docs/${{ steps.d.outputs.date }}/${{ steps.d.outputs.poster }}.jpg" \
-              --tx tx.json
-          python3 scripts/render_cards.py build/today.json \
-              --out "docs/${{ steps.d.outputs.date }}" --tx tx.json --no-cover
+          # PTY Sky Line is the house template for the daily post -- the
+          # client's standing instruction, 2 January 2027. One renderer now
+          # produces the whole carousel: English slides, then Spanish, each
+          # numbered in sequence so the publisher's filename sort is the
+          # reading order. It replaces build_brand_poster.py (the old pink
+          # day-poster) and render_cards.py (one slide per event); both
+          # scripts stay in the repo for the weekly mix and for reference.
+          python3 scripts/render_skyline.py build/poster.json \
+              --out "docs/${{ steps.d.outputs.date }}" \
+              --stem "${{ steps.d.outputs.stem }}" \
+              --photo assets/skyline.jpg --tx tx.json
           # The caption is built from the poster selection, not the carousel
           # one: it no longer lists events, so what it needs from the day is
           # the true event count and the full set of categories for hashtags.
@@ -151,7 +159,7 @@ jobs:
           python3 scripts/build_post_page.py build/today.json \
               --images "docs/${{ steps.d.outputs.date }}" \
               --caption build/caption.txt \
-              --format "${{ vars.POST_FORMAT || 'agenda' }}" \
+              --format "${{ vars.POST_FORMAT || 'carousel' }}" \
               --out "docs/${{ steps.d.outputs.date }}/index.html"
           python3 scripts/update_index.py --docs docs
 
@@ -194,14 +202,17 @@ jobs:
           IG_USER_ID:      ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
-          # POST_FORMAT (repo variable): "agenda" posts the single day-poster,
-          # "carousel" posts the poster plus a slide per event, "reel" posts
-          # the scrolling video. Default agenda.
+          # POST_FORMAT (repo variable): "carousel" posts every slide the
+          # renderer wrote, "agenda" posts only the 00_ one, "reel" posts the
+          # video. Default carousel -- a Sky Line day is a bilingual set, and
+          # "agenda" would publish the English first slide alone and silently
+          # drop the rest. If the repo variable is explicitly set to "agenda"
+          # it still wins, so clear it or set it to "carousel".
           python3 scripts/publish_instagram.py "docs/${{ steps.d.outputs.date }}" \
               --caption build/caption.txt \
               --base-url "${{ vars.PAGES_BASE_URL }}/${{ steps.d.outputs.date }}" \
               --state "build/published-${{ steps.d.outputs.date }}.json" \
-              --format "${{ vars.POST_FORMAT || 'agenda' }}" \
+              --format "${{ vars.POST_FORMAT || 'carousel' }}" \
               --wait-for-urls 300 \
               --summary "$GITHUB_STEP_SUMMARY"
 
@@ -218,7 +229,7 @@ jobs:
               --caption build/caption.txt \
               --base-url "${{ vars.PAGES_BASE_URL }}/${{ steps.d.outputs.date }}" \
               --state "build/published-${{ steps.d.outputs.date }}.json" \
-              --format "${{ vars.POST_FORMAT || 'agenda' }}" \
+              --format "${{ vars.POST_FORMAT || 'carousel' }}" \
               --wait-for-urls 300 \
               --summary "$GITHUB_STEP_SUMMARY"
 
