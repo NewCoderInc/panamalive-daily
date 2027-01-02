@@ -68,8 +68,9 @@ jobs:
 
       - name: Playwright Chromium
         run: |
-          # Pillow is what build_reel.py scales the tall render with; the
-          # runner has no system PIL, and the reel step dies at import.
+          # Pillow is what build_skyline_poster.py resamples the skyline
+          # band with; the runner has no system PIL and the render step would
+          # die at import.
           pip install --quiet playwright pillow
           python -m playwright install --with-deps chromium
 
@@ -172,13 +173,19 @@ jobs:
         if: steps.sel.outputs.skip != 'true'
         continue-on-error: true
         run: |
-          # The reel carries EVERY event -- it scrolls, so it has room the 4:5
-          # poster does not. Length is not fixed any more: build_reel.py
-          # sizes it from the scroll distance so the speed stays readable,
-          # and trims the bed itself, since only it knows the length.
-          python3 scripts/select_today.py events.json \
-              --date "${{ steps.d.outputs.date }}" --out build/reel.json \
-              --max 30 --cap-per-cat 99
+          # The reel is the carousel as a video: hold each slide, swipe to the
+          # next, no scrolling. The client's call, 26 November.
+          #
+          # This is why build_reel.py is not used here any more. It renders a
+          # tall scrolling canvas off build_brand_poster, so leaving it in
+          # would have put the old pink design out every night as a second
+          # post, right beside a Sky Line carousel.
+          #
+          # It reads the slides the render step just wrote, in the same order
+          # the carousel is read in, so the two can never disagree. That also
+          # means the reel now carries exactly what the carousel carries,
+          # rather than the old --max 30 sweep of the whole day.
+          #
           # Two licensed beds, alternating by day-of-year so consecutive
           # days never sound the same. Odd days take A (reel-bed.mp3),
           # even days take B -- Oct 20 2026 is day 293, hence A.
@@ -188,10 +195,10 @@ jobs:
             BED=assets/reel-bed-b.mp3
           fi
           echo "backing track: $BED"
-          python3 scripts/build_reel.py build/reel.json \
-              --out "docs/${{ steps.d.outputs.date }}/${{ steps.d.outputs.poster }}_REEL.mp4" \
-              --tx tx.json --audio "$BED" \
-              --cta "FOLLOW & LIKE | @thepanamalive.ai · daily"
+          bash scripts/make_carousel_video.sh \
+              $(ls docs/${{ steps.d.outputs.date }}/[0-9][0-9]_*.jpg | sort) \
+              --audio "$BED" \
+              --out "docs/${{ steps.d.outputs.date }}/${{ steps.d.outputs.poster }}_REEL.mp4"
 
       - name: Build the phone page for manual posting
         if: steps.sel.outputs.skip != 'true'
