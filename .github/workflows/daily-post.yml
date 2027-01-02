@@ -1,17 +1,35 @@
 name: Daily Instagram post
 
 # 05:00 UTC = 00:00 in Panama -- the agenda goes out as the day starts.
-# Panama does not observe DST, so this one line is correct all year.
+# Panama does not observe DST, so these lines are correct all year.
 #
-# Two things follow from posting at midnight rather than in the morning.
 # The date must be resolved in America/Panama, never in the runner's UTC: at
 # 05:00 UTC the runner already calls it tomorrow, and a UTC date here would
-# post the wrong day's agenda every single night. And GitHub's scheduler runs
-# late under load -- usually a few minutes, occasionally longer -- so treat
-# 00:00 as "first thing", not as a guaranteed timestamp.
+# post the wrong day's agenda every single night. Nothing here may fire before
+# 05:00 UTC for the same reason -- at 04:59 it is still yesterday in Panama.
+#
+# WHY THREE SCHEDULES. A single "0 5 * * *" did not hold. Through December the
+# run landed between 10:25 and 13:56 UTC -- five to nine hours after the hour
+# it asked for, every day, which is GitHub's scheduler shedding load rather
+# than anything in this repo. Two changes follow:
+#
+#   * The times are off the hour. Minute 0 is the most contended slot on the
+#     platform; GitHub's own advice is not to use it.
+#   * There are three of them. If the first firing is dropped or held, the
+#     next one picks the day up. They cannot double-post: the first thing the
+#     run does is read docs/daily-status.json, which the previous run committed
+#     and pushed, and stop if today is already out.
+#
+# All three sit inside the first hour of the Panama day, and deliberately
+# BEFORE 01:00 Panama, when the owner's standby task runs. That task is the
+# last line of defence and decides what to do by reading the same
+# daily-status.json, so every automated attempt this repo makes has to have
+# happened, and recorded itself, before it looks.
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "7 5 * * *"        # 00:07 Panama -- first thing
+    - cron: "27 5 * * *"       # 00:27 Panama -- catch-up
+    - cron: "51 5 * * *"       # 00:51 Panama -- last try before the standby
   workflow_dispatch:
     inputs:
       date:
@@ -88,6 +106,28 @@ jobs:
         id: sel
         run: |
           mkdir -p build
+          # Already out? Stop here. This is what makes the catch-up schedules
+          # safe: docs/daily-status.json is committed and pushed at the end of
+          # every run, so a later firing reads the earlier one's outcome on
+          # checkout. The publisher's own --state file cannot do this job -- it
+          # is written under build/, which does not survive the run. Without
+          # this guard a second firing would queue a second Buffer post for the
+          # same day, which is how the account got two posts in November.
+          # A dry run publishes nothing, so it is allowed past the guard --
+          # otherwise there would be no way to preview a day that already went.
+          python3 - "${{ steps.d.outputs.date }}" "${{ github.event.inputs.dry_run }}" <<'PY' || { echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; }
+          import json, pathlib, sys
+          date, dry = sys.argv[1], sys.argv[2] == "true"
+          p = pathlib.Path("docs/daily-status.json")
+          d = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+          out = (not dry) and d.get("date") == date and (
+              d.get("result") in ("posted", "queued_unverified")
+              or d.get("poster") in ("sent", "queued"))
+          if out:
+              print("::notice::%s already posted (%s) -- nothing to do"
+                    % (date, d.get("result")))
+          sys.exit(1 if out else 0)
+          PY
           set +e
           # Two densities from one day. The poster carries more rows than the
           # carousel because a reader scans it rather than swiping it.
